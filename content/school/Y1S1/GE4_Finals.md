@@ -1,7 +1,7 @@
 # GE4 Mathematics in the Modern World — Finals
 **Covers:** Unit 5 (Statistics Basics & Levels of Measurement) · Unit 6 (Measures of Central Tendency, Ungrouped Data) · Unit 7 (Grouped Data) · Unit 8 (Graph Theory) · Unit 9 (Linear Programming, Corner-Point Method)
 
-> **How to use this:** Every math topic has 3 parts: **① the idea in plain words → ② the rule/formula → ③ a worked example, step by step.** The actual exam items are worked out in full and marked **📌 (exam item)**. Each unit ends with a practice quiz, and there is a mixed **Mock Exam** at the very end. Do the quizzes without looking, then read the explanations for the ones you missed.
+> **How to use this:** Every math topic has 3 parts: **① the idea in plain words → ② the rule/formula → ③ a worked example, step by step.** The actual exam items are worked out in full and marked **📌 (exam item)**. There is one mixed **Practice Quiz** covering all units at the very end. Do the quiz without looking, then read the explanations for the ones you missed.
 
 ---
 
@@ -42,84 +42,6 @@ Data can be measured at 4 levels. Each level has **everything the level below it
 
 > ⚠️ A jersey number (#23) is a **number** but it is **nominal**. It is only a label. You can't say #23 is "better" than #10.
 > ⚠️ 20 °C is NOT "twice as hot" as 10 °C (interval: no true zero, so ratios mean nothing). But 20 kg IS twice 10 kg (ratio).
-
----
-
-## 📝 UNIT 5 QUIZ
-
-```quiz
-Q: The whole group of people or things you want to study is called the:
-* Population
-- Sample
-- Parameter
-- Statistic
-
-Q: A number that describes a SAMPLE is called a:
-* Statistic
-- Parameter
-- Population
-- Variable
-> Parameter goes with Population; Statistic goes with Sample.
-
-Q: "The average allowance of ALL 3,000 students in the school is ₱150." The ₱150 is a:
-* Parameter
-- Statistic
-- Sample
-- Nominal value
-> It describes the whole population, so it is a parameter.
-
-Q: A researcher surveys 100 out of 3,000 students. The 100 students are the:
-* Sample
-- Population
-- Parameter
-- Statistic
-
-Q: Which level of measurement has values with a specific order but unequal gaps?
-* Ordinal
-- Nominal
-- Interval
-- Ratio
-
-Q: Blood type (A, B, AB, O) is measured at what level?
-* Nominal
-- Ordinal
-- Interval
-- Ratio
-> Labels only, no order.
-
-Q: Temperature in degrees Celsius is measured at what level?
-* Interval
-- Ratio
-- Ordinal
-- Nominal
-> Equal gaps, but 0 °C does not mean "no temperature."
-
-Q: Weight in kilograms is measured at what level?
-* Ratio
-- Interval
-- Ordinal
-- Nominal
-> 0 kg means no weight at all, so it has a true zero.
-
-Q: A customer rates service as poor, fair, good, or excellent. This is:
-* Ordinal
-- Nominal
-- Interval
-- Ratio
-
-Q: A basketball player's jersey number is measured at what level?
-* Nominal
-- Ordinal
-- Interval
-- Ratio
-> It is a number, but only a label.
-
-Q: Which level is the ONLY one with a true zero?
-* Ratio
-- Interval
-- Ordinal
-- Nominal
-```
 
 ---
 
@@ -228,93 +150,6 @@ A **measure of central tendency** is **one number that represents the "center" o
 
 ---
 
-## 📝 UNIT 6 QUIZ
-
-```quiz
-Q: A shoe store wants to know which shoe size to stock the most. Which measure should it use?
-* Mode
-- Mean
-- Median
-- Weighted mean
-> The most saleable size is the one that appears most often.
-
-Q: Which measure of central tendency is greatly affected by extreme scores?
-* Mean
-- Median
-- Mode
-- None of them
-> Every value is added into the mean, so one extreme value pulls it.
-
-Q: What is the mean of 70, 72, 77, 78, 86, 84, 79?
-* 78
-- 77
-- 79
-- 78.5
-> 546 / 7 = 78.
-
-Q: What is the median of 135, 121, 119, 116, 130, 121, 131?
-* 121
-- 116
-- 130
-- 125
-> Sorted: 116, 119, 121, 121, 130, 131, 135. The 4th value is 121.
-
-Q: For the data 8, 8, 9, 10, 10, which statement is true?
-* The mean equals the median
-- The mean is greater than the median
-- The mode is 9
-- There is no mode
-> Mean = 9, median = 9, modes = 8 and 10.
-
-Q: What is the median of 4, 8, 10, 12?
-* 9
-- 8
-- 10
-- 8.5
-> Even count: (8 + 10) / 2 = 9.
-
-Q: For 5, 7, 7, 9, 12, what are the mean, median, and mode?
-* Mean 8, median 7, mode 7
-- Mean 7, median 7, mode 7
-- Mean 8, median 8, mode 7
-- Mean 8, median 7, mode 12
-
-Q: A student has 3 units with a grade of 90, 2 units with 85, and 1 unit with 80. What is the weighted mean?
-* 86.67
-- 85.00
-- 87.50
-- 86.00
-> 520 / 6 = 86.67. The plain average of 90, 85, 80 is 85, which ignores the units.
-
-Q: A store sold 1,000 items at ₱10, 500 at ₱20, 500 at ₱25, and 100 at ₱30. What is the weighted mean price?
-* ₱16.90
-- ₱21.25
-- ₱17.75
-- ₱15.50
-> 35,500 / 2,100 = 16.90.
-
-Q: The data set 3, 6, 6, 8, 8, 11 is:
-* Bimodal
-- Unimodal
-- Has no mode
-- Multimodal with three modes
-
-Q: Which measure is best for a data set with an extreme outlier?
-* Median
-- Mean
-- Weighted mean
-- Range
-
-Q: What is the median of 12, 5, 9, 20, 3?
-* 9
-- 5
-- 12
-- 9.8
-> Sorted: 3, 5, 9, 12, 20. The middle value is 9. 9.8 is the mean.
-```
-
----
-
 ## UNIT 7 — GROUPED DATA (FREQUENCY DISTRIBUTION)
 
 When there are many values, we group them into **classes** in a **frequency distribution table**.
@@ -397,93 +232,6 @@ The table is given **highest-first**. N = 40, i = 3.
 - **Mean** = 425 / 20 = **21.25**
 - **Median:** N/2 = 10 → median class 20–24 (<cf 15 is the first ≥ 10). Md = 19.5 + [(10 − 7)/8] · 5 = 19.5 + 1.875 = **21.375 ≈ 21.38**
 - **Mode:** modal class 20–24. d1 = 8 − 5 = 3, d2 = 8 − 4 = 4. Mo = 19.5 + [3/7] · 5 = 19.5 + 2.14 = **≈ 21.64**
-
----
-
-## 📝 UNIT 7 QUIZ
-
-```quiz
-Q: What is the class mark of the class 39–41?
-* 40
-- 39.5
-- 41.5
-- 3
-> (39 + 41) / 2 = 40.
-
-Q: What are the class boundaries of the class 39–41?
-* 38.5 – 41.5
-- 39 – 41
-- 39.5 – 40.5
-- 38 – 42
-> Subtract 0.5 from the lower limit and add 0.5 to the upper limit.
-
-Q: What is the class size of a table with classes 27–29, 30–32, 33–35, ...?
-* 3
-- 2
-- 2.5
-- 30
-> 30 − 27 = 3. Using 29 − 27 = 2 is the common mistake.
-
-Q: What is the formula for the mean of grouped data?
-* Σfx / N
-- Σx / N
-- Σf / n
-- Σfx / i
-
-Q: In a grouped table, the modal class is the class with the:
-* Highest frequency
-- Highest class mark
-- Highest cumulative frequency
-- Middle position
-
-Q: A table is listed from the highest class at the top to the lowest at the bottom. Where do you start counting the less-than cumulative frequency?
-* From the lowest class
-- From the highest class
-- From the middle class
-- From the modal class
-
-Q: In the exam table (N = 40, Σfx = 1,624), what is the mean?
-* 40.6
-- 40.5
-- 40.38
-- 41.6
-> 1,624 / 40 = 40.6.
-
-Q: In the exam table, the modal class 39–41 has f = 8. The class below it (36–38) has f = 4 and the class above it (42–44) has f = 6. What is the mode?
-* 40.5
-- 40.0
-- 40.6
-- 41.0
-> 38.5 + (4 / 6)(3) = 40.5.
-
-Q: In the exam table, N/2 = 20, the median class is 39–41, the cf before it is 15, and f = 8. What is the median?
-* 40.38
-- 40.50
-- 40.60
-- 39.88
-> 38.5 + ((20 − 15) / 8)(3) = 40.375.
-
-Q: For the table 10–14:2, 15–19:5, 20–24:8, 25–29:4, 30–34:1, what is the mean?
-* 21.25
-- 22.00
-- 21.38
-- 20.00
-> Σfx = 425, N = 20, so 425 / 20 = 21.25.
-
-Q: For the same table (10–14:2, 15–19:5, 20–24:8, 25–29:4, 30–34:1), what is the median?
-* 21.38
-- 21.25
-- 22.00
-- 21.64
-> 19.5 + ((10 − 7) / 8)(5) = 21.375.
-
-Q: For the same table, which is the modal class, and about what is the mode?
-* 20–24, about 21.64
-- 20–24, exactly 22
-- 15–19, about 18.5
-- 25–29, about 26.2
-> 19.5 + (3 / 7)(5) ≈ 21.64.
-```
 
 ---
 
@@ -575,94 +323,6 @@ A **graph** G is a **triple** made of:
 - 🔑 **Four-Color Theorem:** **every map can be colored with at most 4 colors** so that no two neighboring regions share a color.
 
 > ⚠️ Regions that only touch at a **single point** (a corner) are NOT considered adjacent.
-
----
-
-## 📝 UNIT 8 QUIZ
-
-```quiz
-Q: A graph is defined as a triple consisting of:
-* A vertex set, an edge set, and a relation linking each edge to a pair of vertices
-- A vertex set, a color set, and a region set
-- An x-axis, a y-axis, and plotted points
-- A set of numbers, an operation, and an identity
-
-Q: An edge whose two endpoints are the same vertex is called a:
-* Loop
-- Multiple edge
-- Cycle
-- Path
-
-Q: A simple graph is a graph with:
-* No loops and no multiple edges
-- No edges at all
-- Exactly one cycle
-- All vertices adjacent to each other
-
-Q: A graph whose vertex set and edge set are both empty is called a:
-* Null graph
-- Simple graph
-- Disconnected graph
-- Finite graph
-
-Q: A graph has 6 edges. What is the sum of the degrees of all its vertices?
-* 12
-- 6
-- 3
-- 36
-> Handshake theorem: sum of degrees = 2 × edges.
-
-Q: A list of distinct vertices in which consecutive vertices are adjacent is called a:
-* Path
-- Clique
-- Loop
-- Map
-
-Q: A graph is connected if:
-* There is a path between any two vertices
-- Every vertex has a loop
-- Every pair of vertices is adjacent
-- It has no edges
-
-Q: A set of vertices that are pairwise adjacent is called a:
-* Clique
-- Independent set
-- Null graph
-- Cycle
-
-Q: A set of vertices where no two are adjacent is called a(n):
-* Independent set
-- Clique
-- Path
-- Complete graph
-
-Q: What is the chromatic number of the complete graph K5?
-* 5
-- 4
-- 3
-- 2
-> In K_n every vertex touches every other, so it needs n colors.
-
-Q: What is the chromatic number of a cycle with 6 vertices (C6)?
-* 2
-- 3
-- 6
-- 4
-> Even cycles alternate two colors.
-
-Q: What is the chromatic number of a cycle with 5 vertices (C5)?
-* 3
-- 2
-- 5
-- 4
-> Odd cycles need a third color.
-
-Q: According to the Four-Color Theorem, what is the most number of colors needed to color any map?
-* 4
-- 3
-- 5
-- It depends on the number of regions
-```
 
 ---
 
@@ -768,9 +428,347 @@ The feasible region stays **under both lines**, so on the x-axis use the smaller
 
 ---
 
-## 📝 UNIT 9 QUIZ
+## ⚠️ EXAM TRAPS / EASY-TO-CONFUSE
+| Confusing pair | How to tell them apart |
+|---|---|
+| Parameter vs Statistic | **P**arameter = **P**opulation · **S**tatistic = **S**ample |
+| Ordinal vs Nominal | Ordinal has **order** (rank). Nominal is **labels only** |
+| Interval vs Ratio | Ratio has a **true zero** (0 = none). °C is interval, kg is ratio |
+| Mean vs Median with outliers | Mean is **pulled** by extreme scores; median is **resistant** |
+| Median of even n | **Average the two middle** values (after sorting!) |
+| Bimodal vs no mode | Bimodal = **two** values tie for most frequent; no mode = **nothing repeats** |
+| Weighted mean vs plain mean | Weighted divides by **Σw**, not by the number of categories |
+| Class size | Difference of consecutive **lower limits** (3 for 27–29, 30–32), not UL − LL |
+| Class boundary vs class limit | Boundary = limit **± 0.5** |
+| <cf in a highest-first table | **Always count from the LOWEST class** |
+| d1 and d2 in the mode formula | d1 = modal f − f of the class **below** (lower values); d2 = modal f − f of the class **above** |
+| Clique vs independent set | Clique: **all** pairs adjacent. Independent: **no** pairs adjacent |
+| Even vs odd cycle coloring | Even cycle **2**, odd cycle **3**, K_n **n** |
+| Loop vs cycle | A loop is **one edge** from a vertex to itself; a cycle is a **closed path** |
+| LP intercepts vs corners | An intercept is a corner only if it satisfies **every** constraint |
+
+
+---
+
+## 📝 PRACTICE QUIZ
 
 ```quiz
+Q: The whole group of people or things you want to study is called the:
+* Population
+- Sample
+- Parameter
+- Statistic
+
+Q: A number that describes a SAMPLE is called a:
+* Statistic
+- Parameter
+- Population
+- Variable
+> Parameter goes with Population; Statistic goes with Sample.
+
+Q: "The average allowance of ALL 3,000 students in the school is ₱150." The ₱150 is a:
+* Parameter
+- Statistic
+- Sample
+- Nominal value
+> It describes the whole population, so it is a parameter.
+
+Q: A researcher surveys 100 out of 3,000 students. The 100 students are the:
+* Sample
+- Population
+- Parameter
+- Statistic
+
+Q: Which level of measurement has values with a specific order but unequal gaps?
+* Ordinal
+- Nominal
+- Interval
+- Ratio
+
+Q: Blood type (A, B, AB, O) is measured at what level?
+* Nominal
+- Ordinal
+- Interval
+- Ratio
+> Labels only, no order.
+
+Q: Temperature in degrees Celsius is measured at what level?
+* Interval
+- Ratio
+- Ordinal
+- Nominal
+> Equal gaps, but 0 °C does not mean "no temperature."
+
+Q: Weight in kilograms is measured at what level?
+* Ratio
+- Interval
+- Ordinal
+- Nominal
+> 0 kg means no weight at all, so it has a true zero.
+
+Q: A customer rates service as poor, fair, good, or excellent. This is:
+* Ordinal
+- Nominal
+- Interval
+- Ratio
+
+Q: A basketball player's jersey number is measured at what level?
+* Nominal
+- Ordinal
+- Interval
+- Ratio
+> It is a number, but only a label.
+
+Q: Which level is the ONLY one with a true zero?
+* Ratio
+- Interval
+- Ordinal
+- Nominal
+
+Q: A shoe store wants to know which shoe size to stock the most. Which measure should it use?
+* Mode
+- Mean
+- Median
+- Weighted mean
+> The most saleable size is the one that appears most often.
+
+Q: Which measure of central tendency is greatly affected by extreme scores?
+* Mean
+- Median
+- Mode
+- None of them
+> Every value is added into the mean, so one extreme value pulls it.
+
+Q: What is the mean of 70, 72, 77, 78, 86, 84, 79?
+* 78
+- 77
+- 79
+- 78.5
+> 546 / 7 = 78.
+
+Q: What is the median of 135, 121, 119, 116, 130, 121, 131?
+* 121
+- 116
+- 130
+- 125
+> Sorted: 116, 119, 121, 121, 130, 131, 135. The 4th value is 121.
+
+Q: For the data 8, 8, 9, 10, 10, which statement is true?
+* The mean equals the median
+- The mean is greater than the median
+- The mode is 9
+- There is no mode
+> Mean = 9, median = 9, modes = 8 and 10.
+
+Q: What is the median of 4, 8, 10, 12?
+* 9
+- 8
+- 10
+- 8.5
+> Even count: (8 + 10) / 2 = 9.
+
+Q: For 5, 7, 7, 9, 12, what are the mean, median, and mode?
+* Mean 8, median 7, mode 7
+- Mean 7, median 7, mode 7
+- Mean 8, median 8, mode 7
+- Mean 8, median 7, mode 12
+
+Q: A student has 3 units with a grade of 90, 2 units with 85, and 1 unit with 80. What is the weighted mean?
+* 86.67
+- 85.00
+- 87.50
+- 86.00
+> 520 / 6 = 86.67. The plain average of 90, 85, 80 is 85, which ignores the units.
+
+Q: A store sold 1,000 items at ₱10, 500 at ₱20, 500 at ₱25, and 100 at ₱30. What is the weighted mean price?
+* ₱16.90
+- ₱21.25
+- ₱17.75
+- ₱15.50
+> 35,500 / 2,100 = 16.90.
+
+Q: The data set 3, 6, 6, 8, 8, 11 is:
+* Bimodal
+- Unimodal
+- Has no mode
+- Multimodal with three modes
+
+Q: Which measure is best for a data set with an extreme outlier?
+* Median
+- Mean
+- Weighted mean
+- Range
+
+Q: What is the median of 12, 5, 9, 20, 3?
+* 9
+- 5
+- 12
+- 9.8
+> Sorted: 3, 5, 9, 12, 20. The middle value is 9. 9.8 is the mean.
+
+Q: What is the class mark of the class 39–41?
+* 40
+- 39.5
+- 41.5
+- 3
+> (39 + 41) / 2 = 40.
+
+Q: What are the class boundaries of the class 39–41?
+* 38.5 – 41.5
+- 39 – 41
+- 39.5 – 40.5
+- 38 – 42
+> Subtract 0.5 from the lower limit and add 0.5 to the upper limit.
+
+Q: What is the class size of a table with classes 27–29, 30–32, 33–35, ...?
+* 3
+- 2
+- 2.5
+- 30
+> 30 − 27 = 3. Using 29 − 27 = 2 is the common mistake.
+
+Q: What is the formula for the mean of grouped data?
+* Σfx / N
+- Σx / N
+- Σf / n
+- Σfx / i
+
+Q: In a grouped table, the modal class is the class with the:
+* Highest frequency
+- Highest class mark
+- Highest cumulative frequency
+- Middle position
+
+Q: A frequency table is listed from the highest class at the top to the lowest at the bottom. Where do you start counting the less-than cumulative frequency?
+* From the lowest class
+- From the highest class
+- From the middle class
+- From the modal class
+
+Q: A grouped frequency table has N = 40 and Σfx = 1,624. What is the mean?
+* 40.6
+- 40.5
+- 40.38
+- 41.6
+> 1,624 / 40 = 40.6.
+
+Q: In a grouped frequency table with class size i = 3, the modal class 39–41 has f = 8. The class below it (36–38) has f = 4 and the class above it (42–44) has f = 6. What is the mode?
+* 40.5
+- 40.0
+- 40.6
+- 41.0
+> 38.5 + (4 / 6)(3) = 40.5.
+
+Q: In a grouped frequency table with N = 40 and i = 3, the median class is 39–41 with f = 8, and the <cf just before it is 15. What is the median?
+* 40.38
+- 40.50
+- 40.60
+- 39.88
+> 38.5 + ((20 − 15) / 8)(3) = 40.375.
+
+Q: A frequency table has these classes and frequencies: 10–14: 2, 15–19: 5, 20–24: 8, 25–29: 4, 30–34: 1. What is the mean?
+* 21.25
+- 22.00
+- 21.38
+- 20.00
+> Σfx = 425, N = 20, so 425 / 20 = 21.25.
+
+Q: A frequency table has these classes and frequencies: 10–14: 2, 15–19: 5, 20–24: 8, 25–29: 4, 30–34: 1. What is the median?
+* 21.38
+- 21.25
+- 22.00
+- 21.64
+> 19.5 + ((10 − 7) / 8)(5) = 21.375.
+
+Q: A frequency table has these classes and frequencies: 10–14: 2, 15–19: 5, 20–24: 8, 25–29: 4, 30–34: 1. Which is the modal class, and about what is the mode?
+* 20–24, about 21.64
+- 20–24, exactly 22
+- 15–19, about 18.5
+- 25–29, about 26.2
+> 19.5 + (3 / 7)(5) ≈ 21.64.
+
+Q: In graph theory, a graph is defined as a triple consisting of:
+* A vertex set, an edge set, and a relation linking each edge to a pair of vertices
+- A vertex set, a color set, and a region set
+- An x-axis, a y-axis, and plotted points
+- A set of numbers, an operation, and an identity
+
+Q: An edge whose two endpoints are the same vertex is called a:
+* Loop
+- Multiple edge
+- Cycle
+- Path
+
+Q: A simple graph is a graph with:
+* No loops and no multiple edges
+- No edges at all
+- Exactly one cycle
+- All vertices adjacent to each other
+
+Q: A graph whose vertex set and edge set are both empty is called a:
+* Null graph
+- Complete graph
+- Disconnected graph
+- Infinite graph
+
+Q: A graph has 6 edges. What is the sum of the degrees of all its vertices?
+* 12
+- 6
+- 3
+- 36
+> Handshake theorem: sum of degrees = 2 × edges.
+
+Q: A list of distinct vertices in which consecutive vertices are adjacent is called a:
+* Path
+- Clique
+- Loop
+- Map
+
+Q: A graph is connected if:
+* There is a path between any two vertices
+- Every vertex has a loop
+- Every pair of vertices is adjacent
+- It has no edges
+
+Q: A set of vertices that are pairwise adjacent is called a:
+* Clique
+- Independent set
+- Null graph
+- Cycle
+
+Q: A set of vertices where no two are adjacent is called a(n):
+* Independent set
+- Clique
+- Path
+- Complete graph
+
+Q: What is the chromatic number of the complete graph K5?
+* 5
+- 4
+- 3
+- 2
+> In K_n every vertex touches every other, so it needs n colors.
+
+Q: What is the chromatic number of a cycle with 6 vertices (C6)?
+* 2
+- 3
+- 6
+- 4
+> Even cycles alternate two colors.
+
+Q: What is the chromatic number of a cycle with 5 vertices (C5)?
+* 3
+- 2
+- 5
+- 4
+> Odd cycles need a third color.
+
+Q: According to the Four-Color Theorem, what is the most number of colors needed to color any map?
+* 4
+- 3
+- 5
+- It depends on the number of regions
+
 Q: In linear programming, the function you want to maximize or minimize is called the:
 * Objective function
 - Constraint
@@ -843,106 +841,13 @@ Q: For P = 4x + 2y with corners (0,0), (1,0), (3,2), (0,5), what is the MINIMUM 
 - 4 at (1, 0)
 - 10 at (0, 5)
 - 16 at (3, 2)
-```
 
----
-
-## ⚠️ EXAM TRAPS / EASY-TO-CONFUSE
-| Confusing pair | How to tell them apart |
-|---|---|
-| Parameter vs Statistic | **P**arameter = **P**opulation · **S**tatistic = **S**ample |
-| Ordinal vs Nominal | Ordinal has **order** (rank). Nominal is **labels only** |
-| Interval vs Ratio | Ratio has a **true zero** (0 = none). °C is interval, kg is ratio |
-| Mean vs Median with outliers | Mean is **pulled** by extreme scores; median is **resistant** |
-| Median of even n | **Average the two middle** values (after sorting!) |
-| Bimodal vs no mode | Bimodal = **two** values tie for most frequent; no mode = **nothing repeats** |
-| Weighted mean vs plain mean | Weighted divides by **Σw**, not by the number of categories |
-| Class size | Difference of consecutive **lower limits** (3 for 27–29, 30–32), not UL − LL |
-| Class boundary vs class limit | Boundary = limit **± 0.5** |
-| <cf in a highest-first table | **Always count from the LOWEST class** |
-| d1 and d2 in the mode formula | d1 = modal f − f of the class **below** (lower values); d2 = modal f − f of the class **above** |
-| Clique vs independent set | Clique: **all** pairs adjacent. Independent: **no** pairs adjacent |
-| Even vs odd cycle coloring | Even cycle **2**, odd cycle **3**, K_n **n** |
-| Loop vs cycle | A loop is **one edge** from a vertex to itself; a cycle is a **closed path** |
-| LP intercepts vs corners | An intercept is a corner only if it satisfies **every** constraint |
-
----
-
-## 📝 MOCK EXAM (MIXED)
-
-```quiz
-Q: The owner of a shoe store wants to know the most saleable shoe size. Which measure should be used?
-* Mode
-- Mean
-- Median
-- Range
-
-Q: Which measure of central tendency is greatly affected by extreme scores?
-* Mean
-- Median
-- Mode
-- Class mark
-
-Q: Which level of measurement has values with a specific order?
-* Ordinal
-- Nominal
-- Interval
-- Ratio
-
-Q: Find the mean of 70, 72, 77, 78, 86, 84, 79.
-* 78
-- 77.91
-- 79
-- 74.70
-
-Q: For 8, 8, 9, 10, 10, which is true?
-* Mean = median
-- Mean > median
-- Mean < median
-- The mode is 9
-
-Q: A store sold 1,000 items at ₱10, 500 at ₱20, 500 at ₱25, and 100 at ₱30. What is the weighted mean?
-* 16.90
-- 21.25
-- 18.00
-- 16.00
-
-Q: In Jabez's scores 70, 72, 77, 78, 86, 84, 79, the lowest score is replaced with 20 and a high score with 100. Choices are 78.00, 77.91, 74.70, 73.86. Which is the best answer?
+Q: Jabez's scores are 70, 72, 77, 78, 86, 84, 79 (mean = 78). If the lowest score is replaced with 20 and the highest with 100, which choice is closest to the new mean?
 * 73.86
 - 78.00
 - 77.91
 - 74.70
 > Strictly replacing 70 and 86 gives 72.86, which is not a choice. 73.86 is closest and matches 517 / 7. The extreme low score drags the mean down.
-
-Q: Find the median of the blood pressure readings 135, 121, 119, 116, 130, 121, 131.
-* 121
-- 116
-- 124.7
-- 130
-
-Q: In the grouped exam table, N = 40 and Σfx = 1,624. What is the mean?
-* 40.6
-- 40.5
-- 40.38
-- 40
-
-Q: In the grouped exam table, what is the class mark of the modal class 39–41?
-* 40
-- 39
-- 41
-- 38.5
-
-Q: Using Mo = L + [d1 / (d1 + d2)] · i with L = 38.5, d1 = 4, d2 = 2, i = 3, what is the mode?
-* 40.5
-- 40.0
-- 39.5
-- 41.5
-
-Q: Using Md = L + [(N/2 − cf) / f] · i with L = 38.5, N = 40, cf = 15, f = 8, i = 3, what is the median?
-* 40.38
-- 40.50
-- 40.60
-- 41.00
 
 Q: A survey of 200 voters finds that 58% support a candidate. The 58% is a:
 * Statistic
@@ -976,25 +881,13 @@ Q: What is the chromatic number of a triangle (K3)?
 - 4
 - 1
 
-Q: A map is a partition of the plane into:
+Q: In graph theory, a map is a partition of the plane into:
 * Connected regions
 - Vertices
 - Straight lines
 - Equal squares
 
-Q: Maximize P = 4x + 3y subject to x, y ≥ 0, 2x + y ≤ 12, x + y ≤ 7.
-* 26
-- 28
-- 24
-- 21
-
-Q: Maximize P = 4x + 2y subject to x, y ≥ 0, x + y ≤ 5, x − y ≤ 1.
-* 16
-- 20
-- 10
-- 18
-
-Q: Maximize P = 2x + 5y subject to x, y ≥ 0, x + y ≤ 6, y ≤ 4.
+Q: Maximize P = 2x + 5y subject to x, y ≥ 0, x + y ≤ 6, y ≤ 4. What is the maximum?
 * 24 at (2, 4)
 - 20 at (0, 4)
 - 12 at (6, 0)
