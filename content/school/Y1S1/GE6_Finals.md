@@ -107,7 +107,7 @@
 
 | Period | What artists did | Artist and artwork |
 |---|---|---|
-| **Cubism** (early 1900s) | Put newspaper, printed images, and everyday materials into **collages** | **Pablo Picasso** — Bottle of Vieux Marc, Glass, Guitar and Newspaper |
+| **Cubism** (early 1900s) | Put newspaper, printed images, and everyday materials into **collages**, combining existing materials with **new artistic compositions** | **Pablo Picasso** — Bottle of Vieux Marc, Glass, Guitar and Newspaper |
 | **Dada** (1900s) | The **readymade**: manufactured objects presented as art; challenged definitions of artistic creativity | **Marcel Duchamp** — Fountain (1917) |
 | **Pop Art** (1950s–1960s) | Reused ads, consumer products, popular culture to explore **mass media and consumerism** | **Andy Warhol** — Campbell's Soup Cans |
 | **Contemporary Appropriation** (1980s) | Reused existing photographs and artworks to question **originality, authorship, ownership, artistic value** | **Sherrie Levine** — After Walker Evans |
@@ -146,7 +146,7 @@
 |---|---|---|
 | **Contact-Body** | **Dance**: physical contact, shared movement, momentum, and changes in balance start spontaneous movement between **two or more people**; spatial awareness, shared rhythm | **Steve Paxton**, developed Contact Improvisation in **1972** |
 | **Sound / Musical** | Also **musical extemporization**: inventing melodies, varying rhythms, changing harmonies, responding to musicians. Still relies on **knowledge** of techniques, instruments, structures | **Charlie Parker**, major figure in **bebop jazz** (complex melodies, spontaneous solos) |
-| **Theater** | Actors create **dialogue, actions, characters, plot** without a complete script; needs **active listening, imagination, concentration, cooperation**; may use **audience suggestions** | **Viola Spolin**, American theater educator, director, actress, author; created **Theater Games** |
+| **Theater** | Actors create **dialogue, actions, characters, plot** without a complete script; needs **active listening, imagination, concentration, cooperation**; may use **audience suggestions** | **Viola Spolin**, American theater educator, director, actress, author; created **Theater Games**, a systematic approach to teaching acting through **structured play and improvisation**; influenced improvisational acting and theater education |
 | **Visual Arts** | Spontaneous changes while **painting, drawing, sculpting, combining materials** | **Jackson Pollock**, gestural painting, **dripping and pouring** paint |
 
 - **Examples:** a **jazz musician** makes a new melody over a familiar chord progression · actors given a **classroom or marketplace** develop a scene · a **painter** keeps an unexpected pattern instead of removing it.
@@ -157,7 +157,7 @@
 - Does **not** literally depict an autumn landscape. Its **earthy colors and interwoven forms** evoke natural rhythms, movement, and organic complexity.
 - Balances **spontaneity with deliberate control**; apparent disorder can contain intricate visual relationships.
 - Viewers experience painting as a **record of creative action** rather than an illustration of recognizable objects.
-- Helped establish **large-scale abstraction** as a defining achievement of **postwar American art**; challenged ideas about composition, skill, and representation.
+- Helped establish **large-scale abstraction** as a defining achievement of **postwar American art**; its **unprecedented technique** challenged ideas about composition, skill, and representation.
 - **The Metropolitan Museum of Art** acquired it in **1957**, one year after Pollock's death.
 
 ### 2.4 Reading Images: The Three Planes
@@ -402,7 +402,7 @@ A **visual language** that conveys complex **ideas, emotions, and narratives** b
 - Influenced by **Sigmund Freud's psychoanalysis** and **Dadaist absurdity**.
 - Merges **dreams and subconscious thoughts** with everyday reality into an "**absolute reality**" (**surreality**).
 - Famous for bizarre, visceral paintings, but spanned **literature, sculpture, and film**. **Strict internal leadership** caused members to splinter into new art forms.
-- **On your phone:** **AI image generators and face filters** (Midjourney, ChatGPT, Snapchat, TikTok), like "a cat made of pizza flying through space." Surreal because it **merges completely unrelated things**.
+- **On your phone:** **AI image generators and face filters** (Midjourney, ChatGPT, Snapchat, TikTok), like "a cat made of pizza flying through space," or glitchy, cartoonish features on your own face in real time. Surreal because it **merges completely unrelated things**.
 - **The Disintegration of the Persistence of Memory:** **melting watches, a floating fish, a grid of blocks** collide in one dream landscape.
 
 ### 4.11 Dadaism
@@ -410,7 +410,7 @@ A **visual language** that conveys complex **ideas, emotions, and narratives** b
 - **No shared visual style**; united by opposition to **rational thought**, which they blamed for corrupt politics and war.
 - Used **absurdity, mockery, and public antics** to shock the elite art establishment and protest oppressive forces (like the early Nazi party). **Anything could be art if an artist chose it.**
 - **Goal:** art as a **weapon** to criticize society, mock elitism, and destroy traditional, rational rules.
-- **In your feed:** **internet memes**. Dadaists cut up magazines and newspapers and pasted them randomly (**photomontage**) to mock corrupt politicians and serious galleries.
+- **In your feed:** **internet memes**. People mash random pictures and cut-out news words into a chaotic collage and post it to **mock a serious situation** or laugh at how crazy the world is. Dadaists cut up magazines and newspapers and pasted them randomly (**photomontage**) to mock corrupt politicians and serious galleries.
 - **The Art Critic:** photomontage of cut-up paper, faces, and print mocking a **suited art critic**, with a **banknote behind his neck**.
 
 <a class="jump-link" href="#quiz-part-4">Take the Topic 4 Quiz ↓</a>
@@ -448,9 +448,9 @@ A **visual language** that conveys complex **ideas, emotions, and narratives** b
 
 ### 5.3 What Each Movement Means
 - **Expressionism (Abstract Expressionism):** per the lecture, emerged primarily in **Germany and Austria** in the **early 20th century**. **Rejects objective realism** for a deeply **subjective, emotionally charged** perspective; **distorts reality** to reflect internal **anxiety, isolation, passion, or existential dread**. (See **Check These**.)
-- **Optical Art (Op Art):** **tricks the eyes and brain** into seeing something different from reality. Shapes, patterns, colors, lines, and contrasting designs appear to **move, change size, or have depth** though flat and stationary. Shows **how the brain interprets visual information**. **1950s to 1960s**, Europe and the United States.
+- **Optical Art (Op Art):** **tricks the eyes and brain** into seeing something different from reality. Shapes, patterns, colors, lines, and contrasting designs appear to **move, change size, or have depth** though flat and stationary. Optical illusions **challenge human perception** and show **how the brain interprets visual information**. **1950s to 1960s**, Europe and the United States.
 - **Pop Art:** emerged **mid-to-late 1950s** in **Great Britain and the United States**, peaked in the **1960s**. Challenged traditional fine art with **popular and mass culture**: advertising, comic books, celebrity portraits, product packaging, household goods.
-- **Photorealism (Superrealism):** the artist studies a **photograph** and recreates it as closely as possible in **oil paint, acrylic, charcoal, or pencil**. Goal: nearly **indistinguishable from a high-resolution photograph**. **Late 1960s**, United States and Europe; a **counter-reaction to Abstract Expressionism** (free, gestural brushwork), alongside Pop Art and Minimalism. New York art dealer **Louis K. Meisel** coined the term in **1969**.
+- **Photorealism (Superrealism):** the artist studies a **photograph** and recreates it as closely as possible in **oil paint, acrylic, charcoal, or pencil**. Goal: nearly **indistinguishable from a high-resolution photograph**. **Late 1960s**, United States and Europe; a **counter-reaction to Abstract Expressionism** (free, gestural brushwork), alongside Pop Art and Minimalism. New York art dealer **Louis K. Meisel** formally coined the term in **1969** and laid out its **foundational criteria**.
 - **Minimalism:** strips away **narrative, emotion, and decorative clutter** to focus on **shape, color, line, and material**. "**What you see is what you see.**"
 - **Conceptual Art:** the **idea or concept** matters most, rather than the object, craftsmanship, or beauty. "**The idea becomes a machine that makes the art.**" — **Sol LeWitt**
 - **Installation Art:** popular in the **1960s**; turns **entire rooms or spaces** into artworks using **lights, mirrors, sounds, everyday objects**. Viewers can **enter, explore, and interact** with the space.
@@ -514,6 +514,7 @@ Asian art represents different cultures and is used for **worship, daily life, p
 - **Background:** early Buddhist artworks were connected to **China and Korea**; later artists developed their own styles. In the **Edo period**, the growing **urban population** supported ukiyo-e of **actors, landscapes, everyday life**.
 
 ### 6.5 Korea
+- Known for **elegant ceramics, symbolic paintings, and colorful architectural designs**.
 - **Celadon** = **green glaze**. **Sanggam** = detailed **inlaid patterns** on pottery. **Buncheong** = pottery. **Minhwa** = **folk paintings**. **Dancheong** = decorations on **traditional buildings**.
 
 | Artwork | Artist | Date | Type / Materials | Characteristics |
@@ -669,7 +670,7 @@ Originated from **European folk traditions** in the **Middle Ages (13th to 15th 
 | **DJing** | **Aural** | Manipulating music with **records, mixers**, other equipment |
 | **Breaking** | **Physical** | Dance: **footwork, spins, freestyle**, creative body movements |
 | **Graffiti Art** | **Visual** | Lettering, colors, symbols, designs on **walls and public surfaces** |
-| **Knowledge** | **Mental** | Understanding its **history, values, identity, messages**; awareness of oneself and the culture |
+| **Knowledge** | **Mental** | Understanding its **history, values, identity, messages**; awareness of oneself and the culture as a whole to become **part of the hip-hop community** |
 
 - **In the Philippines:** as hip-hop became popular worldwide, it let Filipino artists express feelings and stories in their **own style, language, and creativity**.
 
