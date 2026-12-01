@@ -1,17 +1,14 @@
 # CC1 Introduction to Computing — Finals
-**Covers:** MS Word (Exercises #1–#9: editing, font & paragraph formatting, drop cap, tabs, bullets, borders & shading, mail merge, tables) · MS Excel (Exercise #10 Employees Profile + Excel Quiz MP1–MP4: formulas, functions, IF / nested IF, VLOOKUP / HLOOKUP, conditional formatting, filter, subtotal, chart, print setup) · MS PowerPoint (Exercise #11: themes, layouts, pictures, transitions, plus the animation and interactive tools the final project needs) · Final Project requirements
 
-> **How to use this:** This is the **hands-on** half of CC1. The midterm theory (hardware, CPU, memory, I/O devices) is in the Midterm reviewer. Every skill here has 4 parts: **① what it is → ② exact ribbon path / steps → ③ keyboard shortcut → ④ exam traps (⚠️)**. The Excel Quiz problems (MP1–MP4) are worked out in full and marked **📌 (exam item)**, because similar problems are likely on the finals. Each part ends with a **Take the Quiz ↓** button that jumps to its practice quiz. All quizzes, plus a mixed **Mock Exam**, are together at the very bottom. Ribbon paths are for **Microsoft 365 / Office 2016+**.
+> Covers: MS Word (Exercises #1–#9: editing, font & paragraph formatting, drop cap, tabs, bullets, borders & shading, mail merge, tables) · MS Excel (Exercise #10 Employees Profile + Excel Quiz MP1–MP4: formulas, functions, IF / nested IF, VLOOKUP / HLOOKUP, conditional formatting, filter, subtotal, chart, print setup) · MS PowerPoint (Exercise #11: themes, layouts, pictures, transitions, plus the animation and interactive tools the final project needs) · Final Project requirements
+
+> **How to use this:** This is the **hands-on** half of CC1. The midterm theory (hardware, CPU, memory, I/O devices) is in the Midterm reviewer. Every skill here has 4 parts: **① what it is → ② exact ribbon path / steps → ③ keyboard shortcut → ④ exam traps (⚠️)**. The Excel Quiz problems (MP1–MP4) are worked out in full and marked **📌 (exam item)**, because similar problems are likely on the finals. One mixed **Quick Check** quiz covering every section is at the very end. Ribbon paths are for **Microsoft 365 / Office 2016+**.
 
 ---
 
-<a class="jump-link" href="#all-quizzes">Go to All Quizzes ↓</a>
+## 1. Word: Editing and Font Formatting (Exercises #1–#2)
 
-<a id="part-1" class="jump-anchor"></a>
-
-## PART 1 — WORD: EDITING & FONT FORMATTING (Exercises #1–#2)
-
-### 1.1 Typing & Editing Basics (Exercise #1 "Follow your heart")
+### Typing & Editing Basics (Exercise #1 "Follow your heart")
 | Action | How |
 |---|---|
 | Select a **word** | **Double-click** it |
@@ -28,7 +25,7 @@
 
 > 🔑 Press **Enter only at the end of a paragraph**, never at the end of each line. Word wraps lines by itself (**word wrap**).
 
-### 1.2 Proofreading: Spelling, Grammar, Find & Replace
+### Proofreading: Spelling, Grammar, Find & Replace
 - **Spelling & Grammar check:** **Review › Proofing › Spelling & Grammar** (**F7**). In M365 it is called **Editor**.
   - **Red wavy underline** = possible **spelling** error.
   - **Blue double underline** = possible **grammar / style** error.
@@ -39,14 +36,14 @@
 
 > ⚠️ **Replace All** can change words you did not mean to change (replacing "in" also hits "begin", "inside"). Use **More › Find whole words only** and **Match case** to be safe.
 
-### 1.3 Changing Case (the ALL CAPS words: FRIENDS, HUSBAND, WIFE)
+### Changing Case (the ALL CAPS words: FRIENDS, HUSBAND, WIFE)
 - **Home › Font › Change Case (Aa ▾)**: Sentence case · lowercase · **UPPERCASE** · Capitalize Each Word · tOGGLE cASE.
 - **Shift + F3** cycles: lowercase → UPPERCASE → Capitalize Each Word.
 - **Ctrl + Shift + A** = **All Caps** font effect.
 
 > ⚠️ **Change Case › UPPERCASE** actually retypes the letters as capitals. The **All caps** effect (Font dialog) only *displays* them as capitals; the real letters stay lowercase. Both look the same on screen.
 
-### 1.4 The Font Group (Home › Font) — Exercise #2 "Font Formatting"
+### The Font Group (Home › Font) — Exercise #2 "Font Formatting"
 | Feature | Button / Path | Shortcut |
 |---|---|---|
 | **Font face** (Courier New, Georgia, Comic Sans MS…) | Font box | Ctrl + Shift + F |
@@ -66,7 +63,7 @@
 
 **Underline styles used in Exercise #2:** single, **words only**, **thick**, **dotted**, **dash**, double. All are in **Ctrl + D › Font tab › Underline style**, or in the **U ▾** drop-down.
 
-### 1.5 Font Effects (Font dialog, Ctrl + D › Font tab › Effects)
+### Font Effects (Font dialog, Ctrl + D › Font tab › Effects)
 | Effect | Looks like | Notes |
 |---|---|---|
 | **Strikethrough** | ~~text~~ | One line through the text |
@@ -78,14 +75,14 @@
 | **Hidden** | invisible text | |
 | **Shadow / Outline** | text with a shadow, or hollow outlined letters | M365: **Home › Font › Text Effects and Typography (A with glow)** › Shadow / Outline. Exercise #2 used both |
 
-### 1.6 Character Spacing (Font dialog › Advanced tab)
+### Character Spacing (Font dialog › Advanced tab)
 - **Spacing:** Normal / **Expanded** / **Condensed**, **By:** ___ pt. Exercise #2 used **Expanded** spacing (about **1.5–2 pt**).
 - **Scale:** stretches letters wider (e.g. 150%).
 - **Position:** **Raised / Lowered** by ___ pt. This moves text up or down **without** shrinking it, unlike superscript and subscript.
 
 > ⚠️ **Character spacing** (space *between letters*, Font dialog) is NOT **line spacing** (space *between lines*, Paragraph dialog).
 
-### 1.7 Footnotes vs a Typed Superscript
+### Footnotes vs a Typed Superscript
 - **Footnote:** **References › Footnotes › Insert Footnote** (**Alt + Ctrl + F**). Word puts an automatic superscript number (¹) in the text **and** the matching note at the **bottom of the page**. It renumbers itself if you add more.
 - **Endnote:** **References › Insert Endnote** (**Alt + Ctrl + D**). The note goes at the **end of the document**.
 - Typing "1" and clicking Superscript only *looks* like a footnote. It does not create the note or renumber itself.
@@ -94,15 +91,9 @@
 
 ---
 
-<a class="jump-link" href="#quiz-part-1">Take the Part 1 Quiz ↓</a>
+## 2. Word: Paragraph Formatting, Drop Cap, Columns, Tabs (Exercises #3–#5)
 
----
-
-<a id="part-2" class="jump-anchor"></a>
-
-## PART 2 — WORD: PARAGRAPH FORMATTING, DROP CAP, COLUMNS, TABS (Exercises #3–#5)
-
-### 2.1 Paragraph Alignment (Home › Paragraph) — Exercise #3
+### Paragraph Alignment (Home › Paragraph) — Exercise #3
 | Alignment | Shortcut | What it does |
 |---|---|---|
 | **Align Left** | **Ctrl + L** | Straight left edge, ragged right (default) |
@@ -113,7 +104,7 @@
 > ⚠️ **Center = Ctrl + E**, not Ctrl + C (that's Copy). **Justify = Ctrl + J**.
 > ⚠️ Alignment applies to the **whole paragraph**, even if you only select one word.
 
-### 2.2 Indents — Exercise #3 used all four kinds
+### Indents — Exercise #3 used all four kinds
 Path: **Home › Paragraph launcher ↘ › Indents and Spacing › Indentation** (or **Layout › Paragraph › Indent**), or drag the markers on the **ruler** (**View › Ruler**).
 
 | Indent | What moves | Exercise #3 value | Ruler marker |
@@ -130,12 +121,12 @@ Path: **Home › Paragraph launcher ↘ › Indents and Spacing › Indentation*
 > 🔑 **Hanging** = the first line "hangs out" to the left, like a hanger. It is used in **bibliographies / references** and numbered lists.
 > ⚠️ **First-line indent ≠ pressing Tab**. Both look similar, but the indent is a paragraph setting, so every new paragraph gets it automatically.
 
-### 2.3 Line & Paragraph Spacing
+### Line & Paragraph Spacing
 - **Line spacing** = space **between lines inside** a paragraph. **Home › Line and Paragraph Spacing (↕)** › 1.0 / 1.15 / 1.5 / 2.0, or the Paragraph dialog › Line spacing: Single, 1.5 lines, **Double**, At least, **Exactly**, Multiple.
   - **Ctrl + 1** single · **Ctrl + 5** 1.5 lines · **Ctrl + 2** double. Exercise #3 used **1.5** and **double**.
 - **Paragraph spacing** = space **before / after** a paragraph. **Layout › Paragraph › Spacing Before / After** (in pt). **Ctrl + 0** adds or removes 12 pt before.
 
-### 2.4 Drop Cap — Exercise #4 (the file says "Drop **Crop**", but the feature is **Drop Cap**)
+### Drop Cap — Exercise #4 (the file says "Drop **Crop**", but the feature is **Drop Cap**)
 - **What:** a big first letter at the start of a paragraph, like in storybooks and magazines.
 - **Path:** click in the paragraph → **Insert › Text › Drop Cap** › **Dropped** or **In margin** › **Drop Cap Options…**
 - **Drop Cap Options:**
@@ -148,20 +139,20 @@ Path: **Home › Paragraph launcher ↘ › Indents and Spacing › Indentation*
 > ⚠️ The drop cap applies to the **first letter of the paragraph the cursor is in**. Don't select the whole paragraph.
 > ⚠️ The ribbon is under **Insert**, not Home or Layout.
 
-### 2.5 Columns (Exercise #4 had a 2-column section; the final project requires columns)
+### Columns (Exercise #4 had a 2-column section; the final project requires columns)
 - **Layout › Page Setup › Columns** › One / **Two** / Three / Left / Right / **More Columns…** (number, width, spacing, **Line between**, **Apply to: Selected text / This point forward / Whole document**).
 - To put only part of the page in columns, **select that text first**. Word adds **section breaks** around it automatically.
 - **Column break:** **Layout › Breaks › Column** (**Ctrl + Shift + Enter**) forces the text to the next column.
 - **Page break:** **Ctrl + Enter**.
 
-### 2.6 Inserting Pictures (Exercises #4 and #9)
+### Inserting Pictures (Exercises #4 and #9)
 - **Insert › Illustrations › Pictures › This Device…** (or Stock Images / Online Pictures).
 - **Picture Format** tab (appears when the picture is selected): **Wrap Text** (In Line with Text, **Square**, **Tight**, Behind Text, In Front of Text, Top and Bottom), **Crop**, **Picture Styles**, **Picture Border**, **Corrections / Color / Artistic Effects**, **Remove Background**, **Size** (height / width).
 - Drag a **corner** handle to resize **without distorting**. Hold **Shift** to keep proportions.
 
 > ⚠️ A new picture is **In Line with Text** by default, so it acts like one big letter and won't move freely. Change **Wrap Text** to *Square* or *Tight* first.
 
-### 2.7 Tab Stops — Exercise #5 "Tab Stop Position"
+### Tab Stops — Exercise #5 "Tab Stop Position"
 **What:** a tab stop is a position on the ruler where the cursor jumps when you press **Tab**. Use tabs (not spaces) to line up columns of text.
 
 **The 5 tab types** (click the **tab selector** at the left end of the ruler to switch):
@@ -194,15 +185,9 @@ Exercise #5 used **left, center, right, and bar** tabs, plus a **right tab at 5.
 
 ---
 
-<a class="jump-link" href="#quiz-part-2">Take the Part 2 Quiz ↓</a>
+## 3. Word: Bullets, Numbering, Borders and Shading (Exercises #6–#7)
 
----
-
-<a id="part-3" class="jump-anchor"></a>
-
-## PART 3 — WORD: BULLETS, NUMBERING, BORDERS & SHADING (Exercises #6–#7)
-
-### 3.1 Bullets and Numbering — Exercise #6 "The Ten Commandments of Love"
+### Bullets and Numbering — Exercise #6 "The Ten Commandments of Love"
 - **Bullets:** **Home › Paragraph › Bullets ▾** (• ○ ▪ ◆ ✓ …).
 - **Numbering:** **Home › Paragraph › Numbering ▾** (1. 2. 3. / a) b) c) / i. ii. iii. / A. B. C.).
 - **Multilevel List:** **Home › Paragraph › Multilevel List** (1. → a. → i.).
@@ -217,7 +202,7 @@ Exercise #5 used **left, center, right, and bar** tabs, plus a **right tab at 5.
 > ⚠️ Press **Enter twice** (or Backspace on the empty bullet) to end a list.
 > ⚠️ A **picture bullet** comes from **Define New Bullet › Picture**, NOT from Insert › Pictures.
 
-### 3.2 Borders and Shading — Exercise #7
+### Borders and Shading — Exercise #7
 **Three different kinds of border. Know where each one lives:**
 
 | Kind | Path | Applies to |
@@ -238,21 +223,15 @@ Exercise #5 used **left, center, right, and bar** tabs, plus a **right tab at 5.
 > ⚠️ **Shading ≠ Highlight.** Highlight (Home › Font, marker icon) colors behind text only. Shading can fill the whole paragraph width.
 > ⚠️ "Apply to: Text" vs "Paragraph" gives a different box. Text = one box per line around the words. Paragraph = one rectangle margin to margin.
 
-### 3.3 Decorative Fonts & Frames
+### Decorative Fonts & Frames
 - Exercise #7 combined **drop caps** in a fancy font (**Matura MT Script Capitals**), **font colors**, **paragraph borders + shading**, and a **page border**.
 - A drop cap is stored as a **frame** (a small box that text wraps around). That's why it can sit in the margin.
 
 ---
 
-<a class="jump-link" href="#quiz-part-3">Take the Part 3 Quiz ↓</a>
+## 4. Word: Mail Merge, Tables, TOC, Headers and Footers (Exercises #8–#9 + Final Project)
 
----
-
-<a id="part-4" class="jump-anchor"></a>
-
-## PART 4 — WORD: MAIL MERGE, TABLES, TOC, HEADERS & FOOTERS (Exercises #8–#9 + Final Project)
-
-### 4.1 Mail Merge — Exercise #8 (memo "CALL CENTER LAUNCHED")
+### Mail Merge — Exercise #8 (memo "CALL CENTER LAUNCHED")
 **What:** making **many personalized copies** of one document (letters, memos, invitations, certificates, envelopes, labels) by combining:
 
 | Part | Meaning | In Exercise #8 |
@@ -275,7 +254,7 @@ Exercise #5 used **left, center, right, and bar** tabs, plus a **right tab at 5.
 > ⚠️ Close the Excel file before connecting, or Word may not be able to open it.
 > 🔑 Final project: mail merge with **at least 20 recipients**, producing a **letter, invitation, or certificate**.
 
-### 4.2 Tables — Exercise #9 (Sales Invoice form + real-estate price table)
+### Tables — Exercise #9 (Sales Invoice form + real-estate price table)
 **Insert:** **Insert › Tables › Table ▾** › drag the grid · **Insert Table…** (number of columns / rows) · **Draw Table** · **Convert Text to Table** (text separated by tabs or commas) · Excel Spreadsheet · Quick Tables.
 
 Two contextual tabs appear when the cursor is in a table: **Table Design** (looks) and **Layout** (structure).
@@ -307,7 +286,7 @@ Two contextual tabs appear when the cursor is in a table: **Table Design** (look
 > ⚠️ **Delete** key on a selected table only clears the **contents**. To remove the table itself: **Layout › Delete › Delete Table** (or Backspace with the whole table selected).
 > 🔑 Final project: **at least one application form designed using a table**.
 
-### 4.3 Table of Contents (Final Project requirement)
+### Table of Contents (Final Project requirement)
 1. Format each heading with a **Heading style**: **Home › Styles › Heading 1** (main), **Heading 2** (sub-heading).
 2. Click where the TOC should go (usually its own page) → **References › Table of Contents ▾** › **Automatic Table 1** (or Custom Table of Contents… to choose the **tab leader** and levels).
 3. After editing → **References › Update Table** (or click the TOC and press **F9**) › Update page numbers only / Update entire table.
@@ -315,7 +294,7 @@ Two contextual tabs appear when the cursor is in a table: **Table Design** (look
 > ⚠️ An automatic TOC only lists text that uses **Heading styles**. Bold, big text is not enough.
 > 🔑 The automatic TOC uses the same **right tab + dot leader** you set by hand in Exercise #5.
 
-### 4.4 Headers, Footers, Page Numbers (Final Project: letterhead, logo, page number)
+### Headers, Footers, Page Numbers (Final Project: letterhead, logo, page number)
 - **Insert › Header & Footer › Header / Footer / Page Number**, or **double-click** the top/bottom margin.
 - The **Header & Footer** tab appears: **Different First Page**, **Different Odd & Even Pages**, **Insert › Pictures** (logo), **Page Number › Format Page Numbers** (start at…), **Close Header and Footer** (or double-click the body).
 - **Letterhead** = school/company name + logo + address in the **header**.
@@ -324,17 +303,11 @@ Two contextual tabs appear when the cursor is in a table: **Table Design** (look
 
 ---
 
-<a class="jump-link" href="#quiz-part-4">Take the Part 4 Quiz ↓</a>
-
----
-
-<a id="part-5" class="jump-anchor"></a>
-
-## PART 5 — EXCEL BASICS: EDITING, FORMATTING, SIMPLE FORMULAS (Exercise #10, part 1)
+## 5. Excel Basics: Editing, Formatting, Simple Formulas (Exercise #10, part 1)
 
 Exercise #10 "Employees Profile" had these sheets: **Menu · Editing Worksheet · Formatting Worksheet · Simple Operation · Functions · Lookup · Filtering · Print Output · Sub Total · Chart**.
 
-### 5.1 Excel Vocabulary
+### Excel Vocabulary
 | Term | Meaning |
 |---|---|
 | **Workbook** | The Excel **file** (.xlsx) |
@@ -348,7 +321,7 @@ Exercise #10 "Employees Profile" had these sheets: **Menu · Editing Worksheet �
 | **Fill handle** | The small **square at the bottom-right corner** of the selected cell |
 | **Sheet tabs** | Bottom of the window. Right-click › Insert / Delete / **Rename** / Move or Copy / Tab Color |
 
-### 5.2 Entering & Editing Data (Editing Worksheet)
+### Entering & Editing Data (Editing Worksheet)
 - Type, then **Enter** (go down) or **Tab** (go right). **Esc** cancels.
 - **F2** = edit the active cell in place. Double-clicking the cell also works.
 - **Alt + Enter** = new line **inside** a cell.
@@ -361,7 +334,7 @@ Exercise #10 "Employees Profile" had these sheets: **Menu · Editing Worksheet �
 
 > ⚠️ **#####** in a cell is not an error. The **column is too narrow** to show the number or date. Widen it.
 
-### 5.3 Formatting (Formatting Worksheet)
+### Formatting (Formatting Worksheet)
 - **Format Cells dialog: Ctrl + 1.** Tabs: **Number · Alignment · Font · Border · Fill · Protection**.
 - **Title across columns:** select D1:J1 → **Home › Alignment › Merge & Center**.
 - **Wrap Text** (Home › Alignment) = long headings show on several lines inside the cell.
@@ -394,7 +367,7 @@ So `d-mmm-yy` → **8-Apr-95**, `mm/dd/yyyy` → **04/08/1995**, `mmmm d, yyyy` 
 > 🔑 Excel stores a date as a **serial number** (1 = Jan 1, 1900). That's why you can subtract two dates to get the number of days.
 > ⚠️ Formatting changes the **look**, not the **value**. 8,000.456 shown as 8,000 is still 8,000.456 in formulas.
 
-### 5.4 Formulas: The Basics (Simple Operation sheet)
+### Formulas: The Basics (Simple Operation sheet)
 - Every formula **starts with `=`**. Without it, Excel treats it as text.
 - Use **cell references** (J5), not typed numbers (8000), so results update when the data changes.
 
@@ -425,7 +398,7 @@ So `d-mmm-yy` → **8-Apr-95**, `mm/dd/yyyy` → **04/08/1995**, `mmmm d, yyyy` 
 
 Then **select K5:O5 and double-click the fill handle** to copy the formulas down to row 24.
 
-### 5.5 Relative vs Absolute vs Mixed References
+### Relative vs Absolute vs Mixed References
 | Type | Written | When copied down/right… | Use for |
 |---|---|---|---|
 | **Relative** | `J5` | **changes** (J6, J7…) | Normal row-by-row formulas |
@@ -442,22 +415,16 @@ If you forgot the $: row 6 becomes `=J6*B2` → B2 is empty → the result is **
 
 ---
 
-<a class="jump-link" href="#quiz-part-5">Take the Part 5 Quiz ↓</a>
+## 6. Excel Functions: SUM to MAX, IF, Nested IF, VLOOKUP / HLOOKUP (Exercise #10, part 2)
 
----
-
-<a id="part-6" class="jump-anchor"></a>
-
-## PART 6 — EXCEL FUNCTIONS: SUM…MAX, IF, NESTED IF, VLOOKUP / HLOOKUP (Exercise #10, part 2)
-
-### 6.1 Function Syntax
+### Function Syntax
 `=FUNCTION(argument1, argument2, …)`
 - **Colon `:`** = a **range**, "from…to": `SUM(J5:J9)` = J5+J6+J7+J8+J9.
 - **Comma `,`** = **separate** items: `SUM(J5,P5,Q5)` = only those 3 cells.
 - **AutoSum: Alt + =** (Home › Editing › AutoSum ▾ or Formulas › AutoSum ▾ › Sum / Average / Count Numbers / Max / Min).
 - **Insert Function: Shift + F3** (the **fx** button).
 
-### 6.2 The Basic Statistical Functions
+### The Basic Statistical Functions
 | Function | Returns | Example (Exercise #10 Functions sheet) |
 |---|---|---|
 | `SUM(range)` | Total | Gross Salary `=SUM(J5,P5,Q5)` (Oct + Nov + Dec) |
@@ -477,7 +444,7 @@ Then Gross `=SUM(J5,P5,Q5)` = 8,000 + 8,400 + 8,820 = **25,220**. Average = **8,
 > ⚠️ `=SUM(J5:Q5)` would add **every** column from J to Q, including the deduction columns K–O. Use commas when the cells are **not next to each other**.
 > ⚠️ AVERAGE **skips empty cells** but **counts zeros**.
 
-### 6.3 IF — Making a Decision
+### IF — Making a Decision
 **Syntax:** `=IF(logical_test, value_if_true, value_if_false)`
 
 **📌 (exam item) Exercise #10 Employee Salary (Part-time / Fulltime):**
@@ -492,7 +459,7 @@ Rules:
 > ⚠️ **`>` vs `>=`:** "75 and above passes" means `>=75`. Writing `>75` makes a student with exactly 75 FAIL.
 > ⚠️ Forgetting the quotes (`=IF(I5>=75,PASSED,FAILED)`) gives **#NAME?**.
 
-### 6.4 Nested IF — More Than Two Outcomes
+### Nested IF — More Than Two Outcomes
 Put another IF in the **value_if_false** slot. With **n** outcomes you need **n − 1 IFs**, and the formula ends with **that many closing parentheses**.
 
 **📌 (exam item) MP4 Final Grade:** A ≥ 98, B ≥ 90, C ≥ 85, D ≥ 80, E ≥ 75, else F
@@ -506,7 +473,7 @@ Put another IF in the **value_if_false** slot. With **n** outcomes you need **n 
 > ⚠️ **Order matters.** With `>=`, test from the **HIGHEST down**. If you test `G6>=75` first, a 99 would be labelled "E", because 99 ≥ 75 is already TRUE.
 > (If you test from the lowest up, use `<` instead: `=IF(G6<75,"F",IF(G6<80,"E",…))`.)
 
-### 6.5 VLOOKUP and HLOOKUP
+### VLOOKUP and HLOOKUP
 **VLOOKUP** = **V**ertical lookup. The table is arranged in **columns**, and the lookup value is searched **down the first column**.
 `=VLOOKUP(lookup_value, table_array, col_index_num, [range_lookup])`
 
@@ -527,7 +494,7 @@ Put another IF in the **value_if_false** slot. With **n** outcomes you need **n 
   `=HLOOKUP(J5,Lookup!$F$2:$O$3,2)` → 8,000 → **800**. 5,500 → **500**.
 - `Lookup!` = the cell is on **another sheet** named *Lookup*. If the sheet name has spaces: `'Sub Total'!A1`.
 
-### 6.6 Exact vs Approximate Match (and why the table must be SORTED)
+### Exact vs Approximate Match (and why the table must be SORTED)
 | | **Approximate — TRUE / 1 / omitted** | **Exact — FALSE / 0** |
 |---|---|---|
 | Finds | The **largest value ≤ the lookup value** | Only an **identical** match |
@@ -542,7 +509,7 @@ Put another IF in the **value_if_false** slot. With **n** outcomes you need **n 
 > ⚠️ **col_index_num larger than the number of columns** in the table → **#REF!**. **Less than 1** → **#VALUE!**.
 > ⚠️ VLOOKUP can only look **to the right** of the first column. The lookup column must be the **leftmost** column of table_array.
 
-### 6.7 Common Error Values
+### Common Error Values
 | Error | Meaning | Typical cause |
 |---|---|---|
 | **#N/A** | Value **not available / not found** | VLOOKUP/HLOOKUP can't find the value (exact mode), or value below the first entry (approximate) |
@@ -556,15 +523,9 @@ Put another IF in the **value_if_false** slot. With **n** outcomes you need **n 
 
 ---
 
-<a class="jump-link" href="#quiz-part-6">Take the Part 6 Quiz ↓</a>
+## 7. Excel Data Tools and Output: Conditional Formatting, Filter, Subtotal, Chart, Print (Exercise #10, part 3)
 
----
-
-<a id="part-7" class="jump-anchor"></a>
-
-## PART 7 — EXCEL DATA TOOLS & OUTPUT: CONDITIONAL FORMATTING, FILTER, SUBTOTAL, CHART, PRINT (Exercise #10, part 3)
-
-### 7.1 Conditional Formatting (CF)
+### Conditional Formatting (CF)
 **What:** formatting (fill, font color, border) that is applied **automatically when a condition is true**, and changes when the value changes.
 **Path:** select the cells → **Home › Styles › Conditional Formatting ▾**
 
@@ -601,7 +562,7 @@ The **$ before H** locks the column, so the Evaluation cell (column I) also chec
 > ⚠️ **Highlight Cells Rules › Equal To** only formats the cell itself. To color **other** cells (the whole row) based on one column, you need a **formula rule with $**.
 > 🔑 Easy version for exams: *Highlight Cells Rules › Text that Contains › "FAILED"* → Light Red Fill. Use this if the question doesn't ask for a formula rule.
 
-### 7.2 Sort & Filter (Filtering sheet)
+### Sort & Filter (Filtering sheet)
 - **Sort:** **Data › Sort & Filter › A→Z / Z→A**, or **Sort…** for several levels (e.g. Department, then Family Name). Home › Editing › Sort & Filter has the same commands.
 - **AutoFilter:** click inside the table → **Data › Filter** (**Ctrl + Shift + L**). Drop-down arrows appear on the header row (Exercise #10: D4:J4).
   - Tick or untick values (show only **ADMIN**).
@@ -612,7 +573,7 @@ The **$ before H** locks the column, so the Evaluation cell (column I) also chec
 > ⚠️ Filtering **hides** rows. It doesn't delete them.
 > ⚠️ Select the whole table (or one cell inside it) **with headers**. Blank rows/columns break the table into pieces.
 
-### 7.3 Subtotal (Sub Total sheet)
+### Subtotal (Sub Total sheet)
 **What:** automatic **group totals**, e.g. total salary **per Department**, plus a **Grand Total** and an **outline** (1 2 3 buttons).
 **Steps:**
 1. **SORT FIRST** by the grouping column (**Department**): Data › Sort A→Z.
@@ -627,7 +588,7 @@ The **$ before H** locks the column, so the Evaluation cell (column I) also chec
 > ⚠️ If you skip **sorting**, the same department appears in several groups (e.g. ADMIN Total appears 3 times).
 > 🔑 SUBTOTAL ignores other SUBTOTAL rows, so the Grand Total doesn't double-count.
 
-### 7.4 Charts (Chart sheet)
+### Charts (Chart sheet)
 **Steps:** select the **labels + numbers** (e.g. Family Name + Gross Salary; use **Ctrl** to select columns that aren't next to each other) → **Insert › Charts** › choose a type → edit with the **Chart Design** and **Format** tabs.
 - Exercise #10 used a **3-D Clustered Column** chart titled **"PLV Employee's Profile"**.
 - **Alt + F1** = instant chart on the same sheet · **F11** = instant chart on a **new chart sheet**.
@@ -642,7 +603,7 @@ The **$ before H** locks the column, so the Evaluation cell (column I) also chec
 | **Scatter (XY)** | Relationship between two number sets |
 | **Area** | Totals over time |
 
-### 7.5 Print Setup (Print Output sheet)
+### Print Setup (Print Output sheet)
 | Task | Path |
 |---|---|
 | **Print Area** (print only part of the sheet) | Select range → **Page Layout › Page Setup › Print Area › Set Print Area** |
@@ -659,30 +620,24 @@ The **$ before H** locks the column, so the Evaluation cell (column I) also chec
 > ⚠️ Print **Titles** ≠ print **Area**. *Titles* = the headings that repeat on each page. *Area* = which cells are printed.
 > ⚠️ Gridlines **don't print** by default. Add borders, or tick Gridlines › Print.
 
-### 7.6 Menu Sheet, Navigation Buttons & Links Between Sheets
+### Menu Sheet, Navigation Buttons & Links Between Sheets
 - **Navigation button:** **Insert › Illustrations › Shapes** → draw a rounded rectangle → type the label ("Functions") → right-click › **Link…** (**Ctrl + K**) → **Place in This Document** → choose the sheet (and cell, e.g. A1) → OK. Add a "Back to Menu" button on each sheet the same way.
 - **Hyperlink to a website / file:** Ctrl + K › **Existing File or Web Page**.
 - **Link a value from another sheet:** type `=` then click the other sheet's cell → `=Lookup!B3` or `='Simple Operation'!O5`. When the source changes, the linked cell updates.
 - Switch sheets: **Ctrl + Page Down / Ctrl + Page Up**. New sheet: **Shift + F11**.
 
-### 7.7 Final Project extras: Data Validation, PivotTable, Macros
+### Final Project extras: Data Validation, PivotTable, Macros
 - **Data Validation** (controls what can be typed): select cells → **Data › Data Tools › Data Validation** › *Allow:* **List** (Source: `ADMIN,ACCTG,R & D` or a range) / Whole number between 0 and 100 / Date… → **Input Message** and **Error Alert** tabs. A **List** makes a drop-down in the cell.
 - **PivotTable** (summarize a big table by dragging fields): click in the data → **Insert › PivotTable** → New Worksheet → drag *Department* to **Rows**, *Salary* to **Values** (Sum). Change the calculation in *Value Field Settings*. Refresh with **PivotTable Analyze › Refresh**.
 - **Macro** (records your steps to replay them): turn on the **Developer** tab (File › Options › Customize Ribbon › tick Developer) → **Developer › Record Macro** (name, shortcut) → do the steps → **Stop Recording**. Run it with **View › Macros** (**Alt + F8**). Save as **.xlsm** (Macro-Enabled Workbook), because a plain .xlsx drops the macros.
 
 ---
 
-<a class="jump-link" href="#quiz-part-7">Take the Part 7 Quiz ↓</a>
-
----
-
-<a id="part-8" class="jump-anchor"></a>
-
-## PART 8 — 📌 EXCEL QUIZ WORKED EXAMPLES (Finals MP1–MP4)
+## 8. Excel Quiz Worked Examples (Finals MP1–MP4)
 
 These are the actual Excel Quiz problems. Expect the same patterns on the finals: **percent formulas, IF, nested IF, VLOOKUP with an equivalence table, SUM/AVERAGE/MAX/MIN rows, conditional formatting.**
 
-### 8.1 📌 MP1 — ABC Company Monthly Payroll (percent chains, hourly rate, overtime)
+### 📌 MP1 — ABC Company Monthly Payroll (percent chains, hourly rate, overtime)
 Columns: C **Basic** · D **SSS** · E **Tax** · F **Pag-IBIG** · G **OT Hours** · H **Rate** · I **OT Pay** · J **Deductions** · K **Net**
 
 | Column | Rule | Formula (row 5) |
@@ -705,7 +660,7 @@ Columns: C **Basic** · D **SSS** · E **Tax** · F **Pag-IBIG** · G **OT Hours
 > ⚠️ `=C5/24/8` divides left to right: (10,000 ÷ 24) ÷ 8. It is the same as `=C5/(24*8)` but **not** `=C5/24*8`, which **multiplies** by 8.
 > ⚠️ Net **adds** overtime pay and **subtracts** deductions. Read the word problem carefully.
 
-### 8.2 📌 MP2 — Summary of Grades (VLOOKUP + equivalence table + AVERAGE + IF + CF)
+### 📌 MP2 — Summary of Grades (VLOOKUP + equivalence table + AVERAGE + IF + CF)
 **Table of Equivalence (L5:N15)** — *Score From* (L) · Range (M) · **Equiv.** (N):
 
 | Score From (L) | Range | Equiv. (N) |
@@ -738,7 +693,7 @@ Formulas (row 5):
 > 🔑 **TRUE** here is correct because the table holds **ranges** and column L is sorted **ascending** (0, 1, 6, 11…). Approximate match finds the largest "Score From" that is ≤ the score. With **FALSE**, a score of 25 would give **#N/A**, because 25 isn't in column L.
 > ⚠️ The table range must be **$L$5:$N$15** (absolute), and the lookup column (**L**, the lower bounds) must be the **first** column of the range. Don't start the range at M (text like "1-5").
 
-### 8.3 📌 MP3 — Jhem's Softlink Ventures Monthly Commissions (IF with % result, IF with text, summary rows)
+### 📌 MP3 — Jhem's Softlink Ventures Monthly Commissions (IF with % result, IF with text, summary rows)
 Sales columns C (Word Pro), D (Spreadsheets), E (Databases):
 | Column | Formula (row 6) |
 |---|---|
@@ -760,12 +715,18 @@ Sales columns C (Word Pro), D (Spreadsheets), E (Databases):
 > 🔑 IF can return a **number** (15%) that another formula then uses (`=F6*G6`). Format column G as **Percentage**.
 > ⚠️ The summary rows go **down a column** (C6:C15). Don't include the TOTAL row in the AVERAGE/MAX/MIN range.
 
-### 8.4 📌 MP4 — Nested IFs and Cell Formatting (weighted score + letter grade + evaluation)
+### 📌 MP4 — Nested IFs and Cell Formatting (weighted score + letter grade + evaluation)
 **Score (weighted):** quizzes average = 60%, project = 40%:
 `=((C6+D6+E6)/3*60%)+(F6*40%)`
 
-**Final Grade:** `=IF(G6>=98,"A",IF(G6>=90,"B",IF(G6>=85,"C",IF(G6>=80,"D",IF(G6>=75,"E","F")))))`
-**Evaluation:** `=IF(G6>=98,"Excellent",IF(G6>=90,"Very Good",IF(G6>=85,"Good",IF(G6>=80,"Satisfactory",IF(G6>=75,"Probation","Failed")))))`
+**Final Grade:**
+```
+=IF(G6>=98,"A",IF(G6>=90,"B",IF(G6>=85,"C",IF(G6>=80,"D",IF(G6>=75,"E","F")))))
+```
+**Evaluation:**
+```
+=IF(G6>=98,"Excellent",IF(G6>=90,"Very Good",IF(G6>=85,"Good",IF(G6>=80,"Satisfactory",IF(G6>=75,"Probation","Failed")))))
+```
 
 | Grade | Evaluation | Range |
 |---|---|---|
@@ -792,15 +753,9 @@ CF on **H6:I15**: `=$H6="A"` → blue fill/white text · `=$H6="E"` → yellow f
 
 ---
 
-<a class="jump-link" href="#quiz-part-8">Take the Part 8 Quiz ↓</a>
+## 9. Excel Formula Cheat Sheet
 
----
-
-<a id="part-9" class="jump-anchor"></a>
-
-## PART 9 — 📋 EXCEL FORMULA CHEAT SHEET
-
-### 9.1 Operators & Order
+### Operators & Order
 | Order | Operator | Example |
 |---|---|---|
 | 1 | `( )` parentheses | `=(C6+D6+E6)/3` |
@@ -812,7 +767,7 @@ CF on **H6:I15**: `=$H6="A"` → blue fill/white text · `=$H6="E"` → yellow f
 | 7 | `&` join text | `=E5&" "&F5` |
 | 8 | `=` `<>` `<` `>` `<=` `>=` | `=I5>=75` → TRUE/FALSE |
 
-### 9.2 Functions
+### Functions
 | Function | Syntax | Exercise example |
 |---|---|---|
 | SUM | `=SUM(number1, [number2], …)` | `=SUM(D5:F5)` · `=SUM(J5,P5,Q5)` |
@@ -830,7 +785,7 @@ CF on **H6:I15**: `=$H6="A"` → blue fill/white text · `=$H6="E"` → yellow f
 | ROUND | `=ROUND(number, num_digits)` | `=ROUND(C5/24/8,2)` |
 | TODAY / NOW | `=TODAY()` / `=NOW()` | Date that updates |
 
-### 9.3 Percent Patterns
+### Percent Patterns
 | Problem says | Formula |
 |---|---|
 | 10% **of** salary | `=J5*10%` |
@@ -839,7 +794,7 @@ CF on **H6:I15**: `=$H6="A"` → blue fill/white text · `=$H6="E"` → yellow f
 | what **percent** is A of B | `=A1/B1` → format as % |
 | weighted: 60% quizzes + 40% project | `=(avg*60%)+(project*40%)` |
 
-### 9.4 VLOOKUP vs HLOOKUP · TRUE vs FALSE
+### VLOOKUP vs HLOOKUP · TRUE vs FALSE
 | | VLOOKUP | HLOOKUP |
 |---|---|---|
 | Table layout | **Vertical**, keys **down** the first **column** | **Horizontal**, keys **across** the first **row** |
@@ -851,19 +806,17 @@ CF on **H6:I15**: `=$H6="A"` → blue fill/white text · `=$H6="E"` → yellow f
 | Needs sorting? | **YES, ascending** | No |
 | Not found | next lower value. Below the first value → #N/A | **#N/A** |
 
-### 9.5 References
+### References
 `A1` relative · `$A$1` absolute · `$A1` column locked · `A$1` row locked · **F4** cycles · `Sheet2!A1` other sheet · `'Sheet Name'!A1` sheet name with spaces
 
-### 9.6 Errors
+### Errors
 **#N/A** not found · **#DIV/0!** ÷ 0 · **#VALUE!** wrong type (text in math) · **#REF!** deleted/invalid reference · **#NAME?** misspelled function or text without quotes · **#NUM!** bad number · **#NULL!** space instead of , or : · **#####** column too narrow
 
 ---
 
-<a id="part-10" class="jump-anchor"></a>
+## 10. PowerPoint (Exercise #11 + Final Project)
 
-## PART 10 — POWERPOINT (Exercise #11 + Final Project)
-
-### 10.1 What Exercise #11 Used (from the actual file)
+### What Exercise #11 Used (from the actual file)
 | Item | In the file |
 |---|---|
 | **Slides** | **4** |
@@ -877,7 +830,7 @@ CF on **H6:I15**: `=$H6="A"` → blue fill/white text · `=$H6="E"` → yellow f
 
 So the effect is a **"black-and-white to color" reveal**: the gray picture is shown, then the **Fade** transition dissolves into the identical color picture.
 
-### 10.2 Basics: Themes, Layouts, Placeholders, Slide Size
+### Basics: Themes, Layouts, Placeholders, Slide Size
 - **New slide:** **Home › New Slide ▾** (pick a layout), **Ctrl + M**. **Duplicate slide:** **Ctrl + D** (right-click thumbnail › Duplicate Slide).
 - **Layout** (arrangement of placeholders): **Home › Slides › Layout** › Title Slide · Title and Content · Section Header · Two Content · Comparison · Title Only · **Blank** · Picture with Caption.
 - **Placeholder** = the dotted box on a layout ("Click to add title"). An **empty placeholder doesn't show in Slide Show** or print.
@@ -886,7 +839,7 @@ So the effect is a **"black-and-white to color" reveal**: the gray picture is sh
 - **Slide size:** **Design › Customize › Slide Size** › **Widescreen (16:9)** / Standard (4:3) / Custom.
 - **Slide Master** (change the layout/fonts for ALL slides): **View › Slide Master**.
 
-### 10.3 Pictures (the main skill in Exercise #11)
+### Pictures (the main skill in Exercise #11)
 - **Insert › Images › Pictures › This Device…** (or click the picture icon inside a picture placeholder).
 - **Full-slide (full-bleed) picture:** drag the corners to the slide edges, or **Picture Format › Size** = slide width × height (13.333" × 7.5"), then **Arrange › Align › Align Center / Align Middle**.
 - **Picture Format** tab:
@@ -899,14 +852,14 @@ So the effect is a **"black-and-white to color" reveal**: the gray picture is sh
 
 > 🔑 To make a gray→color reveal yourself: insert the color picture → **Duplicate Slide** (Ctrl + D) → on the first copy set **Color › Grayscale** → give the second slide a **Fade** transition.
 
-### 10.4 Transitions (effects BETWEEN slides)
+### Transitions (effects BETWEEN slides)
 - **Transitions** tab › gallery: **Subtle** (Fade, Push, Wipe, Split, Reveal, Cut, Random Bars, Shape, Uncover, Cover, Flash, **Morph**) · **Exciting** (Curtains, Wind, Prestige, Fracture, Crush, Peel Off, Page Curl, Airplane, Origami, Dissolve, Checkerboard, Blinds, Clock, Ripple, Honeycomb, Glitter, Vortex, Shred, Switch, Flip, Gallery, Cube, Doors, Box, Comb, Zoom, Random) · **Dynamic Content** (Pan, Ferris Wheel, Conveyor, Rotate, Window, Orbit, Fly Through).
 - **Effect Options** (direction / variant) · **Sound** · **Duration** (seconds, e.g. **01.50**) · **Apply To All**.
 - **Advance Slide:** **On Mouse Click** and/or **After: 00:05.00** (automatic timing).
 - The **transition belongs to the slide it goes INTO**. Exercise #11's slide 1 had none; slides 2–4 had Fade.
 - **Morph** (M365 / 2019+): duplicate a slide, move or resize objects on the copy, apply **Morph** to the copy, and the objects glide smoothly between positions.
 
-### 10.5 Animations (effects on OBJECTS inside a slide)
+### Animations (effects on OBJECTS inside a slide)
 Select an object → **Animations** tab.
 | Type | Color | Meaning | Examples |
 |---|---|---|---|
@@ -925,15 +878,15 @@ Select an object → **Animations** tab.
 > ⚠️ **Transition = between slides (Transitions tab). Animation = an object inside a slide (Animations tab).** This is the #1 PowerPoint exam trap.
 > ⚠️ Choosing a new effect from the gallery **replaces** the old one. Use **Add Animation** to stack effects.
 
-### 10.6 Interactive Presentation (Final Project topic option)
+### Interactive Presentation (Final Project topic option)
 - **Hyperlink to another slide:** select text/shape/picture → **Insert › Links › Link** (**Ctrl + K**) › **Place in This Document** → pick the slide. Hyperlinks only work in **Slide Show** view.
 - **Action** (Insert › Links › Action) › **Mouse Click / Mouse Over** › Hyperlink to: Next / Previous / First / Last slide / a specific slide / URL / Run program, plus sound.
 - **Action Buttons:** **Insert › Shapes › Action Buttons** (◀ Back, ▶ Next, 🏠 Home, ⏮ Beginning, ⏭ End, ↩ Return). The Action Settings box opens automatically.
 - **Zoom:** **Insert › Links › Zoom** › Summary Zoom / Section Zoom / **Slide Zoom** (a clickable thumbnail menu).
-- **Triggers** (10.5) + **Morph** (10.4) = animated, interactive feel.
+- **Triggers** (see Animations) + **Morph** (see Transitions) = animated, interactive feel.
 - **Media:** **Insert › Media › Video › This Device** / Online Video · **Audio › Audio on My PC** → **Playback** tab: Start **Automatically / When Clicked On**, **Play Across Slides**, Loop until Stopped, Hide During Show, Trim.
 
-### 10.7 Views & Slide Show
+### Views & Slide Show
 | View / action | Path / shortcut |
 |---|---|
 | **Normal** (edit) | View › Normal |
@@ -949,7 +902,7 @@ Select an object → **Animations** tab.
 | Rehearse Timings / Record | Slide Show tab |
 | Hide a slide | Slide Show › Hide Slide |
 
-### 10.8 Printing Handouts (Final Project: 6 slides per page)
+### Printing Handouts (Final Project: 6 slides per page)
 **File › Print (Ctrl + P)** › Settings › **Full Page Slides ▾** › **Handouts › 6 Slides Horizontal** (or 6 Slides Vertical) › choose the printer › Print.
 Other options: Notes Pages · Outline · Frame Slides · Scale to Fit Paper · Color / Grayscale / Pure Black and White.
 
@@ -957,13 +910,7 @@ Other options: Notes Pages · Outline · Frame Slides · Scale to Fit Paper · C
 
 ---
 
-<a class="jump-link" href="#quiz-part-10">Take the Part 10 Quiz ↓</a>
-
----
-
-<a id="part-11" class="jump-anchor"></a>
-
-## PART 11 — FINAL PROJECT REQUIREMENTS (ICC Final Project, A.Y. 2026–2027)
+## 11. Final Project Requirements (ICC Final Project, A.Y. 2026–2027)
 
 | Component | Weight | Must include |
 |---|---|---|
@@ -978,7 +925,7 @@ Other options: Notes Pages · Outline · Frame Slides · Scale to Fit Paper · C
 
 ---
 
-## ⌨️ KEYBOARD SHORTCUTS TABLE
+## 12. Keyboard Shortcuts
 
 ### Common to Word, Excel, PowerPoint
 | Shortcut | Action | | Shortcut | Action |
@@ -1032,7 +979,7 @@ Other options: Notes Pages · Outline · Frame Slides · Scale to Fit Paper · C
 
 ---
 
-## ⚠️ EXAM TRAPS / EASY-TO-CONFUSE
+## 13. Exam Traps / Easy to Confuse
 
 | Confusing pair | How to tell them apart |
 |---|---|
@@ -1069,161 +1016,135 @@ Other options: Notes Pages · Outline · Frame Slides · Scale to Fit Paper · C
 
 ---
 
-<a id="all-quizzes" class="jump-anchor"></a>
-
-## 📝 ALL QUIZZES
-
-> Every practice quiz is here in one place. The **Take the Quiz ↓** button at the end of each part jumps you to its quiz, and **↑ Back** takes you back to the lesson. Jump to:
-
-<a href="#quiz-part-1">Part 1</a> · <a href="#quiz-part-2">Part 2</a> · <a href="#quiz-part-3">Part 3</a> · <a href="#quiz-part-4">Part 4</a> · <a href="#quiz-part-5">Part 5</a> · <a href="#quiz-part-6">Part 6</a> · <a href="#quiz-part-7">Part 7</a> · <a href="#quiz-part-8">Part 8</a> · <a href="#quiz-part-10">Part 10</a> · <a href="#quiz-mock">Mock Exam</a>
-
-<a id="quiz-part-1" class="jump-anchor"></a>
-
-### 📝 Part 1 Quiz — Word: Editing & Font Formatting
+## Quick Check
 
 ```quiz
-Q: Which shortcut opens the Find and Replace box on the Replace tab?
+Q: In Word, which shortcut opens the Find and Replace box on the Replace tab?
 * Ctrl + H
 - Ctrl + F
 - Ctrl + R
 - Ctrl + E
 > Ctrl + F = Find (Navigation pane). Ctrl + H = Replace. Ctrl + R = align right, Ctrl + E = center.
 
-Q: The "2" in H₂O is formatted as:
+Q: In Word, the "2" in H₂O is formatted as:
 * Subscript
 - Superscript
 - Small caps
 - Raised position
 > Subscript is lowered and smaller (Ctrl + =). Superscript is raised (Ctrl + Shift + =).
 
-Q: Which underline style puts a line under the words but NOT under the spaces between them?
+Q: In Word, which underline style puts a line under the words but NOT under the spaces between them?
 * Words only
 - Single
 - Dotted
 - Dash
 > Words only (Ctrl + Shift + W) skips the spaces.
 
-Q: Double strikethrough can be applied from:
+Q: In Word, double strikethrough can be applied from:
 * The Font dialog box (Ctrl + D) only
 - A button in the Home › Font group
 - Insert › Symbol
 - Review › Track Changes
 > The ribbon only has single Strikethrough. Double strikethrough is a checkbox in the Font dialog.
 
-Q: A red wavy underline under a word usually means:
+Q: In Word, a red wavy underline under a word usually means:
 * A possible spelling error
 - A grammar error
 - A hyperlink
 - A tracked change
 > Red wavy = spelling. Blue double line = grammar/style. Run the full check with F7.
 
-Q: Pressing Shift + F3 on selected text will:
+Q: In Word, pressing Shift + F3 on selected text will:
 * Cycle the case between lowercase, UPPERCASE and Capitalize Each Word
 - Open the Font dialog
 - Apply bold
 - Insert a footnote
 > Shift + F3 is Change Case. Ctrl + D opens the Font dialog.
 
-Q: You want to add a note that appears at the bottom of the SAME page, with an automatic superscript number. Use:
+Q: In Word, you want to add a note that appears at the bottom of the SAME page, with an automatic superscript number. Use:
 * References › Insert Footnote
 - References › Insert Endnote
 - Home › Superscript
 - Insert › Header
 > Footnote = bottom of the page (Alt + Ctrl + F). Endnote = end of the document.
 
-Q: To put more space BETWEEN THE LETTERS of a title, use:
+Q: In Word, to put more space BETWEEN THE LETTERS of a title, use:
 * Font dialog › Advanced › Spacing: Expanded
 - Paragraph › Line spacing: Double
 - Layout › Spacing After
 - Home › Increase Indent
 > This is character spacing. Line spacing is about the space between lines.
-```
 
-<a class="jump-link jump-link--back" href="#part-1">↑ Back to Part 1</a>
-
-<a id="quiz-part-2" class="jump-anchor"></a>
-
-### 📝 Part 2 Quiz — Word: Paragraph Formatting, Drop Cap, Columns, Tabs
-
-```quiz
-Q: Which shortcut makes a paragraph JUSTIFIED (straight on both left and right edges)?
+Q: In Word, which shortcut makes a paragraph JUSTIFIED (straight on both left and right edges)?
 * Ctrl + J
 - Ctrl + E
 - Ctrl + L
 - Ctrl + R
 > J = Justify, E = cEnter, L = Left, R = Right.
 
-Q: A paragraph where the FIRST line starts at the margin and all the OTHER lines are pushed in has a:
+Q: In Word, a paragraph where the FIRST line starts at the margin and all the OTHER lines are pushed in has a:
 * Hanging indent
 - First-line indent
 - Right indent
 - Left indent
 > Hanging indent (Ctrl + T) is used in references and bibliographies.
 
-Q: Where do you find the Drop Cap command?
+Q: In Word, where do you find the Drop Cap command?
 * Insert › Text › Drop Cap
 - Home › Font › Drop Cap
 - Layout › Page Setup › Drop Cap
 - Design › Page Background › Drop Cap
 > Drop Cap is on the Insert tab, in the Text group.
 
-Q: In Drop Cap Options, the default "Lines to drop" is:
+Q: In Word's Drop Cap Options, the default "Lines to drop" is:
 * 3
 - 1
 - 2
 - 5
 > The default is 3 lines. Exercise #4 used 3 and 4.
 
-Q: Which drop cap position places the big letter OUTSIDE the paragraph, in the left margin?
+Q: In Word, which drop cap position places the big letter OUTSIDE the paragraph, in the left margin?
 * In margin
 - Dropped
 - None
 - Hanging
 > Dropped = inside the text block. In margin = out in the margin.
 
-Q: For a table of contents where the page numbers line up on the right edge with dots before them, set a:
+Q: In Word, for a table of contents where the page numbers line up on the right edge with dots before them, set a:
 * Right tab with a dot leader
 - Left tab with no leader
 - Center tab with a line leader
 - Bar tab
 > The right tab makes the numbers end at the stop. Leader option 2 makes the dots.
 
-Q: You set a tab position and leader in the Tabs dialog, then clicked OK, but nothing happened. What did you most likely forget?
+Q: In Word, you set a tab position and leader in the Tabs dialog, then clicked OK, but nothing happened. What did you most likely forget?
 * To click Set before OK
 - To press Ctrl + T
 - To turn on the ruler
 - To save the document
 > The Set button adds the tab stop to the list. OK only closes the box.
 
-Q: Shortcut for double line spacing:
+Q: Word shortcut for double line spacing:
 * Ctrl + 2
 - Ctrl + D
 - Ctrl + 5
 - Ctrl + Shift + D
 > Ctrl + 1 single, Ctrl + 5 = 1.5 lines, Ctrl + 2 double. Ctrl + Shift + D is double UNDERLINE.
 
-Q: Which tab type lines up numbers on their decimal point?
+Q: In Word, which tab type lines up numbers on their decimal point?
 * Decimal tab
 - Right tab
 - Center tab
 - Bar tab
 > The decimal tab aligns 1,950.00 and 3,910.00 at the period.
 
-Q: To force text to continue at the top of the NEXT column, insert a:
+Q: In Word, to force text to continue at the top of the NEXT column, insert a:
 * Column break (Ctrl + Shift + Enter)
 - Page break (Ctrl + Enter)
 - Line break (Shift + Enter)
 - Section break (Continuous)
 > Layout › Breaks › Column.
-```
 
-<a class="jump-link jump-link--back" href="#part-2">↑ Back to Part 2</a>
-
-<a id="quiz-part-3" class="jump-anchor"></a>
-
-### 📝 Part 3 Quiz — Word: Bullets, Numbering, Borders & Shading
-
-```quiz
 Q: Where is the Page Borders command in Word 2016 / Microsoft 365?
 * Design › Page Background › Page Borders
 - Insert › Header & Footer › Page Borders
@@ -1231,64 +1152,56 @@ Q: Where is the Page Borders command in Word 2016 / Microsoft 365?
 - References › Page Borders
 > It moved to the Design tab in Word 2013+. Older versions had it on Page Layout.
 
-Q: Decorative picture borders such as apples, hearts, or stars around the whole page come from:
+Q: In Word, decorative picture borders such as apples, hearts, or stars around the whole page come from:
 * The Art drop-down on the Page Border tab
 - Insert › Pictures
 - Picture Format › Picture Border
 - Home › Shading
 > Page Border tab › Art. Exercise #7 used the apples border.
 
-Q: In a multilevel list, which key moves an item DOWN one level (1. becomes a.)?
+Q: In a Word multilevel list, which key moves an item DOWN one level (1. becomes a.)?
 * Tab
 - Shift + Tab
 - Enter
 - Ctrl + Enter
 > Tab demotes to a lower level. Shift + Tab promotes it back.
 
-Q: How do you use a small image (like a .gif) as the bullet symbol?
+Q: In Word, how do you use a small image (like a .gif) as the bullet symbol?
 * Bullets › Define New Bullet › Picture
 - Insert › Pictures › This Device
 - Numbering › Set Numbering Value
 - Home › Shading › Picture
 > A picture bullet is set through Define New Bullet.
 
-Q: In Borders and Shading, "Apply to: Paragraph" produces:
+Q: In Word's Borders and Shading dialog, "Apply to: Paragraph" produces:
 * One box that stretches from the left margin to the right margin around the paragraph
 - A box around each word only
 - A border around the whole page
 - A border only around table cells
 > "Apply to: Text" boxes only the words.
 
-Q: The background fill color behind a paragraph is set on which tab of the Borders and Shading dialog?
+Q: In Word, the background fill color behind a paragraph is set on which tab of the Borders and Shading dialog?
 * Shading
 - Borders
 - Page Border
 - Fill Effects
 > Shading tab › Fill.
 
-Q: Your numbered list continues as 4, 5, 6 but you want it to start at 1 again. You should:
+Q: In Word, your numbered list continues as 4, 5, 6 but you want it to start at 1 again. You should:
 * Right-click the number and choose Restart at 1
 - Press Ctrl + Z
 - Delete and retype the numbers manually
 - Change the font
 > Restart at 1 / Continue Numbering / Set Numbering Value are on the right-click menu.
-```
 
-<a class="jump-link jump-link--back" href="#part-3">↑ Back to Part 3</a>
-
-<a id="quiz-part-4" class="jump-anchor"></a>
-
-### 📝 Part 4 Quiz — Word: Mail Merge, Tables, TOC, Headers & Footers
-
-```quiz
-Q: In mail merge, the file that holds the list of recipients (names, addresses) is the:
+Q: In Word's mail merge, the file that holds the list of recipients (names, addresses) is the:
 * Data source
 - Main document
 - Merge field
 - Template
 > Exercise #8 used an Excel file as the data source.
 
-Q: What is the correct order of the main Mail Merge steps?
+Q: What is the correct order of the main Word Mail Merge steps?
 * Start Mail Merge › Select Recipients › Insert Merge Field › Preview Results › Finish & Merge
 - Select Recipients › Finish & Merge › Insert Merge Field › Start Mail Merge › Preview Results
 - Insert Merge Field › Start Mail Merge › Preview Results › Select Recipients › Finish & Merge
@@ -1316,42 +1229,34 @@ Q: In a Word table, how do you type a TAB character inside a cell?
 - Alt + Tab
 > Tab alone jumps to the next cell. In the last cell it adds a new row.
 
-Q: To combine 3 selected cells into one long cell (like "SOLD TO:" in the invoice), use:
+Q: In Word, to combine 3 selected cells into one long cell (like "SOLD TO:" in the invoice), use:
 * Layout › Merge Cells
 - Layout › Split Cells
 - Table Design › Shading
 - Layout › Distribute Columns
 > Merge = many into one. Split = one into many.
 
-Q: An automatic Table of Contents only picks up text that is formatted with:
+Q: In Word, an automatic Table of Contents only picks up text that is formatted with:
 * Heading styles (Heading 1, Heading 2…)
 - Bold and a bigger font size
 - All caps
 - A dot leader
 > References › Table of Contents builds the list from Heading styles.
 
-Q: After adding pages, the TOC page numbers are wrong. What do you do?
+Q: In Word, after adding pages, the TOC page numbers are wrong. What do you do?
 * References › Update Table
 - Delete the TOC and type it again
 - Press Ctrl + Z
 - Insert › Page Number
 > Update Table (or F9) refreshes the page numbers or the entire table.
 
-Q: To vertically center text inside a table cell, go to:
+Q: To vertically center text inside a Word table cell, go to:
 * Layout › Alignment (Align Center button)
 - Home › Center (Ctrl + E)
 - Table Design › Borders
 - Layout › Text Direction
 > Home › Center only centers text horizontally. The 9 buttons in Layout › Alignment set both directions.
-```
 
-<a class="jump-link jump-link--back" href="#part-4">↑ Back to Part 4</a>
-
-<a id="quiz-part-5" class="jump-anchor"></a>
-
-### 📝 Part 5 Quiz — Excel Basics: Editing, Formatting, Simple Formulas
-
-```quiz
 Q: Every Excel formula must begin with:
 * =
 - +
@@ -1359,78 +1264,70 @@ Q: Every Excel formula must begin with:
 - #
 > Without =, Excel stores the entry as text.
 
-Q: Write the formula for SSS at 3% of the Starting Salary in J5.
+Q: Write the Excel formula for SSS at 3% of the Starting Salary in J5.
 * =J5*3%
 - =J5+3%
 - =J5/3%
 - =3%J5
 > Multiply the salary by the rate. =J5*0.03 gives the same result.
 
-Q: Total Deductions are in N5 and Starting Salary in J5. Write the Net Salary formula.
+Q: In Excel, Total Deductions are in N5 and Starting Salary in J5. Write the Net Salary formula.
 * =J5-N5
 - =N5-J5
 - =J5+N5
 - =SUM(J5:N5)
 > Net = gross minus deductions.
 
-Q: What is the result of =2+3*4?
+Q: In Excel, what is the result of =2+3*4?
 * 14
 - 20
 - 24
 - 9
 > Multiplication first: 3*4 = 12, then +2 = 14.
 
-Q: You copy =J5*$B$1 from row 5 down to row 6. Row 6 becomes:
+Q: In Excel, you copy =J5*$B$1 from row 5 down to row 6. Row 6 becomes:
 * =J6*$B$1
 - =J6*$B$2
 - =J5*$B$1
 - =J6*B2
 > The relative J5 changes to J6. The absolute $B$1 stays locked.
 
-Q: Which key toggles a reference between J5, $J$5, J$5 and $J5?
+Q: In Excel, which key toggles a reference between J5, $J$5, J$5 and $J5?
 * F4
 - F2
 - F5
 - F9
 > F2 edits the cell. F4 cycles the $ signs.
 
-Q: A cell shows ##### after you type a date. The most likely reason is:
+Q: An Excel cell shows ##### after you type a date. The most likely reason is:
 * The column is too narrow
 - The formula has an error
 - The date is invalid
 - The cell is protected
 > Widen the column (double-click the column border).
 
-Q: Which date format code displays 8-Apr-95?
+Q: In Excel, which date format code displays 8-Apr-95?
 * d-mmm-yy
 - dd-mm-yyyy
 - mmmm d, yyyy
 - d-mm-yy
 > mmm = 3-letter month name, yy = 2-digit year.
 
-Q: Which shortcut opens the Format Cells dialog box?
+Q: In Excel, which shortcut opens the Format Cells dialog box?
 * Ctrl + 1
 - Ctrl + F
 - Ctrl + Shift + F
 - Alt + F1
 > Ctrl + 1 opens the Number, Alignment, Font, Border, Fill and Protection tabs.
 
-Q: The small square at the bottom-right corner of the selected cell, used to copy formulas down, is the:
+Q: In Excel, the small square at the bottom-right corner of the selected cell, used to copy formulas down, is the:
 * Fill handle
 - Name box
 - Sizing tab
 - Formula bar
 > Drag it, or double-click it to fill to the end of the data.
-```
 
-<a class="jump-link jump-link--back" href="#part-5">↑ Back to Part 5</a>
-
-<a id="quiz-part-6" class="jump-anchor"></a>
-
-### 📝 Part 6 Quiz — Excel Functions: SUM…MAX, IF, Nested IF, VLOOKUP / HLOOKUP
-
-```quiz
-Q: Write the IF formula: if Starting Salary in J5 is less than 4,500 show "Part-time", otherwise "Fulltime".
+Q: Write the Excel IF formula: if Starting Salary in J5 is less than 4,500 show "Part-time", otherwise "Fulltime".
 * =IF(J5<4500,"Part-time","Fulltime")
 - =IF(J5>4500,"Part-time","Fulltime")
 - =IF(J5<4500,Part-time,Fulltime)
@@ -1465,7 +1362,7 @@ Q: For an approximate-match VLOOKUP to work correctly, the first column of the l
 - Bold
 > Approximate mode assumes ascending order. If the table is unsorted it can return wrong answers with no error.
 
-Q: The lookup table is arranged in ROWS (values across the top row). Which function should you use?
+Q: In Excel, the lookup table is arranged in ROWS (values across the top row). Which function should you use?
 * HLOOKUP
 - VLOOKUP
 - SUMIF
@@ -1493,7 +1390,7 @@ Q: =AVRAGE(D5,F5,H5) shows which error?
 - #REF!
 > The function name is misspelled, so Excel does not recognize it.
 
-Q: A nested IF gives 6 possible grades (A–F). How many IF functions does it need?
+Q: An Excel nested IF gives 6 possible grades (A–F). How many IF functions does it need?
 * 5
 - 6
 - 4
@@ -1506,30 +1403,22 @@ Q: A student wrote =IF(G6>=75,"E",IF(G6>=80,"D",IF(G6>=98,"A","F"))). A score of
 - D
 - F
 > 99 >= 75 is TRUE at the first test, so Excel stops there. Test from the highest value down.
-```
 
-<a class="jump-link jump-link--back" href="#part-6">↑ Back to Part 6</a>
-
-<a id="quiz-part-7" class="jump-anchor"></a>
-
-### 📝 Part 7 Quiz — Excel Data Tools & Output: Conditional Formatting, Filter, Subtotal, Chart, Print
-
-```quiz
-Q: In a conditional formatting formula rule applied to J5:J19, which formula colors the cells that say PASSED?
+Q: In an Excel conditional formatting formula rule applied to J5:J19, which formula colors the cells that say PASSED?
 * =J5="PASSED"
 - =J5=PASSED
 - J5="PASSED"
 - =$J$5="PASSED"
 > Starts with =, text in quotes, written for the top-left cell. Don't lock the row, or every cell checks J5 only.
 
-Q: You select H6:I15 and want BOTH the grade and evaluation cells blue when the grade in column H is "A". Which rule?
+Q: In Excel, you select H6:I15 and want BOTH the grade and evaluation cells blue when the grade in column H is "A". Which rule?
 * =$H6="A"
 - =H6="A"
 - =$H$6="A"
 - =H$6="A"
 > $H locks the column so column I also checks H. The row stays relative.
 
-Q: Before using Data › Subtotal "At each change in: Department", you must first:
+Q: In Excel, before using Data › Subtotal "At each change in: Department", you must first:
 * Sort the data by Department
 - Filter the data by Department
 - Delete the header row
@@ -1543,170 +1432,154 @@ Q: In =SUBTOTAL(9,R5:R7), the number 9 means:
 - MAX
 > 1 AVERAGE, 2 COUNT, 3 COUNTA, 4 MAX, 5 MIN, 9 SUM.
 
-Q: Shortcut to turn AutoFilter on or off:
+Q: Excel shortcut to turn AutoFilter on or off:
 * Ctrl + Shift + L
 - Ctrl + Shift + F
 - Alt + =
 - Ctrl + L
 > Data › Filter. Alt + = is AutoSum.
 
-Q: A 5-page employee list must show the column headings (rows 1–4) at the top of EVERY printed page. Use:
+Q: A 5-page Excel employee list must show the column headings (rows 1–4) at the top of EVERY printed page. Use:
 * Page Layout › Print Titles › Rows to repeat at top
 - Page Layout › Print Area › Set Print Area
 - View › Freeze Panes
 - Insert › Header
 > Freeze Panes only works on screen. Print Titles repeats the rows on paper.
 
-Q: Which chart type is best for showing each department's share (percentage) of the total payroll?
+Q: Which Excel chart type is best for showing each department's share (percentage) of the total payroll?
 * Pie chart
 - Line chart
 - Scatter chart
 - Clustered column chart
 > Pie = parts of a whole (one data series).
 
-Q: To make a shape on the Menu sheet jump to the Functions sheet when clicked:
+Q: In Excel, to make a shape on the Menu sheet jump to the Functions sheet when clicked:
 * Right-click the shape › Link › Place in This Document › Functions
 - Right-click the shape › Format Shape › Fill
 - Data › Data Validation › List
 - Formulas › Name Manager
 > Ctrl + K opens the same Insert Hyperlink dialog.
 
-Q: To make a cell show a drop-down list of allowed choices, use:
+Q: In Excel, to make a cell show a drop-down list of allowed choices, use:
 * Data › Data Validation › Allow: List
 - Home › Conditional Formatting
 - Data › Filter
 - Insert › PivotTable
 > Data Validation is one of the final project requirements.
 
-Q: A workbook with a recorded macro must be saved as:
+Q: An Excel workbook with a recorded macro must be saved as:
 * .xlsm (Excel Macro-Enabled Workbook)
 - .xlsx
 - .csv
 - .pdf
 > A plain .xlsx cannot store macros.
-```
 
-<a class="jump-link jump-link--back" href="#part-7">↑ Back to Part 7</a>
-
-<a id="quiz-part-8" class="jump-anchor"></a>
-
-### 📝 Part 8 Quiz — Excel Quiz Worked Examples
-
-```quiz
-Q: MP1: The hourly rate is Basic (C5) divided by 24 working days and 8 hours. Write the formula.
+Q: Excel Quiz MP1 (payroll): The hourly rate is Basic (C5) divided by 24 working days and 8 hours. Write the formula.
 * =C5/24/8
 - =C5/24*8
 - =C5*24*8
 - =24/8/C5
 > Divide by 24, then by 8. /24*8 would multiply by 8.
 
-Q: MP1: Overtime pay is twice the hourly rate (H5) times the overtime hours (G5). Write the formula.
+Q: Excel Quiz MP1 (payroll): Overtime pay is twice the hourly rate (H5) times the overtime hours (G5). Write the formula.
 * =2*(H5*G5)
 - =2+(H5*G5)
 - =(H5+G5)*2
 - =H5*G5/2
 > Double time = 2 × rate × hours.
 
-Q: MP1: Basic 10,000, Deductions 155, OT Pay 520.83. Net = Basic − Deductions + OT Pay = ?
+Q: Excel Quiz MP1 (payroll): Basic 10,000, Deductions 155, OT Pay 520.83. Net = Basic − Deductions + OT Pay = ?
 * 10,365.83
 - 9,324.17
 - 10,675.83
 - 9,845.00
 > 10,000 − 155 + 520.83 = 10,365.83.
 
-Q: MP2: The equivalence table is L5:N15, and the equivalent grade is in its 3rd column. Write the lookup for the score in C5.
+Q: Excel Quiz MP2 (grades): The equivalence table is L5:N15, and the equivalent grade is in its 3rd column. Write the lookup for the score in C5.
 * =VLOOKUP(C5,$L$5:$N$15,3,TRUE)
 - =VLOOKUP(C5,L5:N15,3,FALSE)
 - =HLOOKUP(C5,$L$5:$N$15,3,TRUE)
 - =VLOOKUP($L$5:$N$15,C5,3,TRUE)
 > The table holds ranges, so use TRUE (approximate). Lock the table with $.
 
-Q: MP2: Using the equivalence table (21→75, 26→80, 46→98…), a quiz score of 27 converts to:
+Q: Excel Quiz MP2 (grades): Using the approximate-match equivalence table (21→75, 26→80, 46→98…), a quiz score of 27 converts to:
 * 80
 - 75
 - 85
 - #N/A
 > The largest "Score From" ≤ 27 is 26, which gives 80.
 
-Q: MP3: Commission is 15% if Total Sales (F6) is over 100,000, otherwise 10%. Write the formula.
+Q: Excel Quiz MP3 (commissions): Commission is 15% if Total Sales (F6) is over 100,000, otherwise 10%. Write the formula.
 * =IF(F6>100000,15%,10%)
 - =IF(F6>100000,"15%","10%")
 - =IF(F6<100000,15%,10%)
 - =IF(F6>=100000,10%,15%)
 > Return numbers (no quotes) so =F6*G6 can calculate with them.
 
-Q: MP3: Total Sales = 77,345. Commission rate and Total Commission?
+Q: Excel Quiz MP3 (commissions): The rate is 15% if Total Sales are over 100,000, otherwise 10%. Total Sales = 77,345. Commission rate and Total Commission?
 * 10% and 7,734.50
 - 15% and 11,601.75
 - 10% and 77,345
 - 15% and 7,734.50
 > 77,345 is not over 100,000, so 10%. 77,345 × 10% = 7,734.50.
 
-Q: MP4: Score = average of 3 quizzes (C6:E6) at 60% plus Project (F6) at 40%. Write the formula.
+Q: Excel Quiz MP4 (weighted grades): Score = average of 3 quizzes (C6:E6) at 60% plus Project (F6) at 40%. Write the formula.
 * =((C6+D6+E6)/3*60%)+(F6*40%)
 - =(C6+D6+E6/3*60%)+(F6*40%)
 - =(C6+D6+E6)*60%/3+F6
 - =AVERAGE(C6:F6)*60%
 > The parentheses around the sum come first. Without them, only E6 is divided by 3.
 
-Q: MP4: Quizzes 89, 87, 88 and Project 98. What are the score and the letter grade?
+Q: Excel Quiz MP4: The quiz average counts 60% and the Project 40%. Grades: A ≥ 98, B ≥ 90, C ≥ 85, D ≥ 80, E ≥ 75, else F. Quizzes 89, 87, 88 and Project 98. What are the score and the letter grade?
 * 92.0 and B
 - 90.5 and B
 - 92.0 and A
 - 88.0 and C
 > Average 88 × 60% = 52.8, plus 98 × 40% = 39.2, gives 92.0. That is ≥ 90 but < 98, so B.
 
-Q: MP4: Which score gets "E / Probation"?
+Q: Excel Quiz MP4 (A ≥ 98, B ≥ 90, C ≥ 85, D ≥ 80, E ≥ 75, else F): Which score gets "E / Probation"?
 * 76.6
 - 74.9
 - 80.0
 - 85.0
 > E = 75 to below 80. 74.9 is F, 80 is D, 85 is C.
-```
 
-<a class="jump-link jump-link--back" href="#part-8">↑ Back to Part 8</a>
-
-<a id="quiz-part-10" class="jump-anchor"></a>
-
-### 📝 Part 10 Quiz — Powerpoint
-
-```quiz
-Q: Exercise #11's slides change with a gentle dissolve from one to the next. Which tab and effect was used?
+Q: PowerPoint Exercise #11's slides change with a gentle dissolve from one to the next. Which tab and effect was used?
 * Transitions tab › Fade
 - Animations tab › Fade
 - Design tab › Variants
 - Picture Format › Artistic Effects
 > The effect is between slides, so it is a transition. Exercise #11 used Fade (slow).
 
-Q: Which Picture Format command turns a color photo into a black-and-white version?
+Q: In PowerPoint, which Picture Format command turns a color photo into a black-and-white version?
 * Color › Recolor › Grayscale
 - Remove Background
 - Crop
 - Picture Border
 > Color › Recolor has Grayscale, Black and White, Washout, and more.
 
-Q: An Entrance animation is shown in the gallery with which color?
+Q: In PowerPoint, an Entrance animation is shown in the gallery with which color?
 * Green
 - Yellow
 - Red
 - Blue
 > Entrance = green, Emphasis = yellow, Exit = red, Motion Path = lines.
 
-Q: You want an animation to play automatically right after the previous one finishes. Set Start to:
+Q: In PowerPoint, you want an animation to play automatically right after the previous one finishes. Set Start to:
 * After Previous
 - On Click
 - With Previous
 - Trigger
 > With Previous = at the same time. After Previous = once the previous one ends.
 
-Q: Which shortcut starts the slide show from the CURRENT slide?
+Q: In PowerPoint, which shortcut starts the slide show from the CURRENT slide?
 * Shift + F5
 - F5
 - Ctrl + F5
 - Alt + F5
 > F5 starts from the beginning. Alt + F5 opens Presenter View.
 
-Q: To make clicking a picture of Mars show the Mars info box on the same slide, use:
+Q: In PowerPoint, to make clicking a picture of Mars show the Mars info box on the same slide, use:
 * An animation Trigger (On Click of the Mars picture)
 - A Fade transition
 - Slide Sorter view
@@ -1720,34 +1593,19 @@ Q: The final project requires printing 6 slides on each page. Where is this set?
 - Home › Layout › Six Content
 > Handouts print several slide thumbnails per page.
 
-Q: Which feature makes objects smoothly glide from their position on one slide to their new position on the next slide?
+Q: In PowerPoint, which feature makes objects smoothly glide from their position on one slide to their new position on the next slide?
 * Morph transition
 - Fly In animation
 - Action button
 - Slide Master
 > Duplicate the slide, move the objects, then apply Morph to the second slide.
 
-Q: To add a second animation to an object that already has one, click:
+Q: In PowerPoint, to add a second animation to an object that already has one, click:
 * Add Animation
 - A new effect in the Animation gallery
 - Animation Painter
 - Reorder › Move Earlier
 > Picking from the gallery replaces the existing effect. Add Animation stacks a new one.
-```
-
-<a class="jump-link jump-link--back" href="#part-10">↑ Back to Part 10</a>
-
-<a id="quiz-mock" class="jump-anchor"></a>
-
-### 📝 MOCK EXAM (MIXED)
-
-```quiz
-Q: Which Word command lines up "Introduction to Computer ......... i" with dots and the page number at the right margin?
-* Tabs dialog: right tab stop with leader 2 (dots), then Set
-- Insert › Symbol › dots
-- Paragraph › Justify
-- Home › Bullets
-> Right tab + dot leader. Click Set before OK.
 
 Q: Shortcut to center a paragraph in Word:
 * Ctrl + E
@@ -1755,27 +1613,6 @@ Q: Shortcut to center a paragraph in Word:
 - Ctrl + Shift + C
 - Ctrl + M
 > Ctrl + C is Copy.
-
-Q: The "1" in "melodious¹" that marks a note at the bottom of the page is best made with:
-* References › Insert Footnote
-- Insert › Header
-- Home › Subscript
-- Insert › Symbol
-> A footnote inserts the superscript number and the note itself, and renumbers automatically.
-
-Q: Which option makes a drop cap sit in the left margin instead of inside the paragraph?
-* In margin
-- Dropped
-- Lines to drop: 1
-- Distance from text: 0
-> Insert › Drop Cap › In margin.
-
-Q: The Page Borders command in Word 2016/365 is on which tab?
-* Design
-- Layout
-- Insert
-- Home
-> Design › Page Background › Page Borders.
 
 Q: In Mail Merge, «Title» «Name» «Designation» «Address» are called:
 * Merge fields
@@ -1791,61 +1628,47 @@ Q: Which Word table command turns one cell into several smaller cells?
 - AutoFit
 > Layout › Merge › Split Cells.
 
-Q: Which text will an automatic Table of Contents include?
-* Paragraphs formatted with Heading 1, Heading 2… styles
-- Any bold text
-- Text in a larger font
-- Text with a border
-> References › Table of Contents reads Heading styles.
-
-Q: Starting salary in J5. Withholding tax is 10%. Write the formula.
+Q: Excel: Starting salary in J5. Withholding tax is 10%. Write the formula.
 * =J5*10%
 - =J5+10%
 - =J5/10%
 - =10%-J5
 > Rate × salary.
 
-Q: Salary in J5. Write the formula for the salary increased by 5%.
+Q: Excel: Salary in J5. Write the formula for the salary increased by 5%.
 * =(J5*5%)+J5
 - =J5*5%
 - =J5+5
 - =J5-(J5*5%)
 > Increase = salary plus 5% of the salary (same as =J5*105%).
 
-Q: K5 = tax, L5 = SSS, M5 = Pag-IBIG. Write the Total Deductions formula.
+Q: Excel: K5 = tax, L5 = SSS, M5 = Pag-IBIG. Write the Total Deductions formula.
 * =K5+L5+M5
 - =K5*L5*M5
 - =SUM(K5,M5)
 - =K5+L5-M5
 > =SUM(K5:M5) works too.
 
-Q: Write the formula for the AVERAGE of the October (J5), November (P5) and December (Q5) salaries.
+Q: Write the Excel formula for the AVERAGE of the October (J5), November (P5) and December (Q5) salaries.
 * =AVERAGE(J5,P5,Q5)
 - =AVERAGE(J5:Q5)
 - =SUM(J5,P5,Q5)/2
 - =AVG(J5,P5,Q5)
 > J5:Q5 would include the deduction columns. AVG is not an Excel function (#NAME?).
 
-Q: Write the formula to show "PASSED" if the average in I5 is 75 or higher, otherwise "FAILED".
+Q: Write the Excel formula to show "PASSED" if the average in I5 is 75 or higher, otherwise "FAILED".
 * =IF(I5>=75,"PASSED","FAILED")
 - =IF(I5>75,"PASSED","FAILED")
 - =IF(I5>=75,PASSED,FAILED)
 - =IF(I5=>75,"FAILED","PASSED")
 > 75 and above means >=. Text needs quotes.
 
-Q: Commission is 15% when total sales (F6) exceed 100,000, otherwise 10%. Total sales = 102,912. What is the commission amount?
+Q: Excel: Commission is 15% when total sales (F6) exceed 100,000, otherwise 10%. Total sales = 102,912. What is the commission amount?
 * 15,436.80
 - 10,291.20
 - 15,000.00
 - 102,912.00
 > 102,912 > 100,000, so 15%. 102,912 × 15% = 15,436.80.
-
-Q: Write the weighted score: average of Q1–Q3 (C6:E6) × 60% + Project (F6) × 40%.
-* =((C6+D6+E6)/3*60%)+(F6*40%)
-- =C6+D6+E6/3*60%+F6*40%
-- =(C6+D6+E6+F6)/4
-- =((C6+D6+E6)*60%)+(F6/40%)
-> Sum first (parentheses), divide by 3, then apply the weights.
 
 Q: Using A≥98, B≥90, C≥85, D≥80, E≥75, else F, a score of 85 gets:
 * C
@@ -1861,56 +1684,49 @@ Q: Which nested IF correctly gives "A" for 98+, "B" for 90+, otherwise "C"?
 - =IF(G6>=98,A,IF(G6>=90,B,C))
 > Highest first, the second IF goes inside value_if_false, and the text is in quotes.
 
-Q: The salary level table is in Lookup!B2:C12 (salary in column B, level in column C). Write the lookup for J5.
+Q: Excel: The salary level table is in Lookup!B2:C12 (salary in column B, level in column C). Write the lookup for J5.
 * =VLOOKUP(J5,Lookup!$B$2:$C$12,2)
 - =HLOOKUP(J5,Lookup!$B$2:$C$12,2)
 - =VLOOKUP(J5,Lookup!$B$2:$C$12,3)
 - =VLOOKUP(Lookup!$B$2:$C$12,J5,2)
 > Vertical table, return the 2nd column, lock the table with $.
 
-Q: The bonus table is horizontal: salaries in Lookup!F2:O2, bonuses in F3:O3. Write the lookup for J5.
+Q: Excel: The bonus table is horizontal: salaries in Lookup!F2:O2, bonuses in F3:O3. Write the lookup for J5.
 * =HLOOKUP(J5,Lookup!$F$2:$O$3,2)
 - =VLOOKUP(J5,Lookup!$F$2:$O$3,2)
 - =HLOOKUP(J5,Lookup!$F$2:$O$3,3)
 - =HLOOKUP(Lookup!$F$2:$O$3,J5,2)
 > Row 2 of the table = the bonus row.
 
-Q: Salary level table: 1,000→SL-1, 2,000→SL-2 … 10,000→SL-10 (approximate match). A salary of 5,500 returns:
+Q: Excel salary level table: 1,000→SL-1, 2,000→SL-2 … 10,000→SL-10 (approximate match). A salary of 5,500 returns:
 * SL-5
 - SL-6
 - #N/A
 - SL-55
 > The largest value ≤ 5,500 is 5,000, which is SL-5.
 
-Q: Using the same approximate-match table (which starts at 1,000), a salary of 500 returns:
+Q: In Excel, an approximate-match VLOOKUP uses a salary table that starts at 1,000. A salary of 500 returns:
 * #N/A
 - SL-1
 - 0
 - #REF!
 > Nothing in the table is ≤ 500.
 
-Q: Why must the first column be sorted ascending for an approximate-match VLOOKUP?
-* Approximate mode assumes ascending order to find the largest value ≤ the lookup value. If unsorted, it returns wrong results
-- Excel cannot read descending numbers
-- Sorting turns on exact match
-- It only matters for HLOOKUP
-> An unsorted table often gives a wrong answer with no error message.
-
-Q: You need to look up a product's price by its exact product code. Which range_lookup should you use?
+Q: In Excel, you need to look up a product's price by its exact product code. Which range_lookup should you use?
 * FALSE
 - TRUE
 - Omit it
 - 1
 > IDs and codes need an exact match. Omitted means TRUE.
 
-Q: You copy =J5*B1 down one row, but B1 holds the tax rate for every row. Row 6 shows 0. Fix the original formula to:
+Q: In Excel, you copy =J5*B1 down one row, but B1 holds the tax rate for every row. Row 6 shows 0. Fix the original formula to:
 * =J5*$B$1
 - =$J$5*B1
 - =J5*B$2
 - =J$5*$B1
 > Lock the fixed rate cell. J5 must stay relative.
 
-Q: A formula shows #REF! after you deleted column K. This means:
+Q: An Excel formula shows #REF! after you deleted column K. This means:
 * The formula refers to a cell that no longer exists
 - A value was not found
 - Text was used in math
@@ -1924,35 +1740,14 @@ Q: =IF(A1>=75,PASSED,FAILED) returns which error?
 - #DIV/0!
 > Without quotes, Excel reads PASSED as an unknown name.
 
-Q: In a CF formula rule for J5:J19, which formula highlights the FAILED cells?
-* =J5="FAILED"
-- =J5=FAILED
-- ="FAILED"
-- =$J$5="FAILED"
-> Use the top-left cell, keep the row relative, and put the text in quotes.
-
-Q: Which is the correct order for creating department totals with Data › Subtotal?
-* Sort by Department › Data › Subtotal › At each change in: Department, Use function: Sum
-- Data › Subtotal › then sort by Department
-- Filter by Department › Insert › Chart
-- Insert › PivotTable › Subtotal
-> Always sort the grouping column first.
-
-Q: Which feature HIDES rows that don't meet a condition, without deleting them?
+Q: In Excel, which feature HIDES rows that don't meet a condition, without deleting them?
 * AutoFilter (Data › Filter)
 - Subtotal
 - Conditional formatting
 - Data validation
 > Ctrl + Shift + L. A funnel icon shows which column is filtered.
 
-Q: The column headings in rows 1–4 must print on every page. Use:
-* Page Layout › Print Titles
-- Page Layout › Print Area
-- View › Freeze Panes
-- Page Layout › Breaks
-> Rows to repeat at top: $1:$4.
-
-Q: Exercise #10's chart compares each employee's salary side by side as 3-D vertical bars. This chart type is:
+Q: Excel Exercise #10's chart compares each employee's salary side by side as 3-D vertical bars. This chart type is:
 * 3-D Clustered Column
 - Pie
 - Line
@@ -1966,14 +1761,14 @@ Q: In PowerPoint, the effect applied to a picture so it flies in when clicked is
 - A slide layout
 > Objects get animations. Slides get transitions.
 
-Q: Exercise #11 used which theme?
+Q: PowerPoint Exercise #11 used which theme?
 * Film Burn
 - Office Theme only
 - Ion
 - Facet
 > Design › Themes › Film Burn, with full-slide pictures and Fade transitions.
 
-Q: To make every slide advance automatically after 5 seconds:
+Q: In PowerPoint, to make every slide advance automatically after 5 seconds:
 * Transitions › Advance Slide › After: 00:05.00 › Apply To All
 - Animations › Delay 5 › Apply To All
 - Slide Show › Hide Slide
@@ -1987,14 +1782,7 @@ Q: Which PowerPoint feature adds a clickable "Home" button that jumps to the fir
 - View › Slide Master
 > The Action Settings box opens so you can choose Hyperlink to: First Slide.
 
-Q: The final project PowerPoint printout must use:
-* Handouts, 6 slides per page
-- Full Page Slides
-- Notes Pages
-- Outline
-> File › Print › Handouts › 6 Slides Horizontal.
-
-Q: How many recipients must the final project's mail merge have at minimum?
+Q: How many recipients must the CC1 final project's mail merge have at minimum?
 * 20
 - 10
 - 15
@@ -2008,5 +1796,3 @@ Q: Which group of Excel features is ALL required in the final project?
 - Transitions and animations
 > Plus business formulas, links between sheets, and macros and/or a PivotTable.
 ```
-
-<a class="jump-link jump-link--back" href="#all-quizzes">↑ Back to the quiz list</a>
