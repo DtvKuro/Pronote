@@ -1,18 +1,15 @@
 # GE6 Art Appreciation — Finals
-**Covers:** Topic 1 Elements & Principles of Art · Topic 2 Soul Making, Appropriation, Improvisation, Reading the Image, Art in Early Civilization · Topic 3 Art in Emerging Europe · Topic 4 Modern Art · Topic 5 Contemporary Arts · Topic 6 Art in Asia · Topic 7 The Sound of Music
 
-> **How to use this:** The notes follow the lecture wording, with the words most likely to identify an answer in **bold**. Each topic ends with a **Take the Quiz ↓** button that jumps to its practice quiz. All quizzes, plus a mixed **Mock Exam**, are together at the very bottom. Read **Easy to Confuse** last. Items marked **(added)** are not in the lectures.
+> Covers: Topic 1 Elements & Principles of Art · Topic 2 Soul Making, Appropriation, Improvisation, Reading the Image, Art in Early Civilization · Topic 3 Art in Emerging Europe · Topic 4 Modern Art · Topic 5 Contemporary Arts · Topic 6 Art in Asia · Topic 7 The Sound of Music.
+> Section numbers match the topic numbers. Items marked **(added)** aren't in the lectures.
 
 ---
 
-<a class="jump-link" href="#all-quizzes">Go to All Quizzes ↓</a>
+## 1. Elements and Principles of Art
 
-<a id="part-1" class="jump-anchor"></a>
+### The 7 Elements of Art
 
-## TOPIC 1 — ELEMENTS AND PRINCIPLES OF ART
-
-### 1.1 The 7 Elements of Art
-> 🔑 **L-S-F-S-V-C-T:** Line, Shape, Form, Space, Value, Color, Texture
+> **L-S-F-S-V-C-T:** Line, Shape, Form, Space, Value, Color, Texture
 
 | Element | Key idea |
 |---|---|
@@ -24,7 +21,8 @@
 | **Color** | Perceived through **vision, light, and individual interpretation** |
 | **Texture** | The look of an **actual texture**, mimicked and recreated visually on the picture plane |
 
-### 1.2 Types of Lines
+### Types of Lines
+
 | Line | Effect |
 |---|---|
 | **Thick and thin** | **Thicker** lines give **emphasis**; **thinner** lines **recede** |
@@ -36,7 +34,8 @@
 | **Imaginary (implied)** | Invisible but strong; a **line of sight** is a line along which the viewer's eye travels |
 | **Three-dimensional** | Lines alone create **depth** in a 2D artwork. **Hatching lines** (straight or curved) turn **shape into form using value** |
 
-### 1.3 Space, Value, Color, Texture in Detail
+### Space, Value, Color, Texture in Detail
+
 - **Making distance (space):** **size, perspective, placement**.
 - **The spotlight (value):** a bigger difference in value means **more contrast**. A **highlight** looks brighter when surrounded by a **dark value**. **Decreasing** contrast makes objects **recede** into the picture plane and draw less attention.
 - **Focal point:** where you want the **most contrast**, because high contrast automatically draws the viewer's eye.
@@ -44,7 +43,8 @@
 - **Color theory:** helps the artist **mix desired colors from primary colors**. The lecture says it is only a theory and can't be proven, but it is useful.
 - **Texture** is recreated through **careful observation**, **light and dark values**, and specific **marks or brushstrokes**.
 
-### 1.4 The 7 Principles of Art
+### The 7 Principles of Art
+
 **Principles of art** = **guidelines** artists use to **organize the elements** of art (line, shape, color, texture, form) into an effective **composition**.
 
 | Principle | Meaning | Artwork |
@@ -60,25 +60,23 @@
 | **Unity** | The sense that the parts **belong together** | **Water Lilies** — Claude Monet |
 | **Variety** | **Differences** that make the work interesting and **avoid monotony** | **The Starry Night** — Vincent van Gogh |
 
-> ⚠️ The **7** principles count three pairs as one each: **Rhythm and Pattern**, **Proportion and Scale**, **Unity and Variety**.
+> The **7** principles count three pairs as one each: **Rhythm and Pattern**, **Proportion and Scale**, **Unity and Variety**.
 
-> 🔑 **Visual weight** = how much an element attracts attention because of its **size, color, position**, or other visual qualities.
+> **Visual weight** = how much an element attracts attention because of its **size, color, position**, or other visual qualities.
 
-### 1.5 The Rule of Thirds
+### The Rule of Thirds
+
 - A **photography composition technique** that divides an image into a **3 × 3 grid** using **two horizontal and two vertical lines**.
 - In the lecture's example, the subject is along the **top-right grid line**, creating a balanced, appealing composition and drawing attention to the main subject.
 - **Important parts:** the **grid lines**, the **focus point**, the **Golden Ratio**.
 - **Fun fact:** the Rule of Thirds and the **Golden Ratio** are related. Both help artists and photographers arrange elements to make a picture more visually appealing.
 
-<a class="jump-link" href="#quiz-part-1">Take the Topic 1 Quiz ↓</a>
-
 ---
 
-<a id="part-2" class="jump-anchor"></a>
+## 2. Soul Making, Appropriation, Improvisation, Reading the Image, Early Civilization
 
-## TOPIC 2 — SOUL MAKING, APPROPRIATION, IMPROVISATION, READING THE IMAGE, EARLY CIVILIZATION
+### Soul Making (Art Making)
 
-### 2.1 Soul Making (Art Making)
 - An **alternative venue for knowing ourselves** and looking into the depths and real meaning of what we are doing in our everyday lives (**Narciso, 2012**).
 - The process of **understanding ourselves, our emotions, and our experiences** through art and creativity.
 
@@ -100,7 +98,8 @@
 | **Crafting Movements** | Emotions, experiences, and rhythms of life through **body movements** |
 | **Crafting Techniques** | The **methods and creative approaches** artists use to express life experiences and ideas |
 
-### 2.2 Appropriation
+### Appropriation
+
 - Using **pre-existing objects or images** in art with **little transformation** of the original.
 - **Recontextualization** helps the artist **comment on the original meaning** and the viewer's association with the original image or the real thing.
 - Started in the **early 1900s**; became popular with **Picasso, Duchamp, and Warhol**. Still discussed because of issues of **originality, respect, and cultural sensitivity**.
@@ -121,7 +120,8 @@
 | **Motif** | **Influenced** by another culture's art **without creating works in the same style** | **Les Demoiselles d'Avignon** — Picasso |
 | **Style** | Works with **stylistic elements common** in another culture's works | |
 
-### 2.3 Improvisation
+### Improvisation
+
 - Creating **new ideas**, or a **new interpretation of existing art**, through **spontaneous action**, without complete prior preparation, using available materials, skills, or opportunities.
 - Found in many cultures. Artists may reinterpret established forms, introduce new techniques, or let **unexpected results** influence the work. In performing arts, it often occurs **without a fully scripted performance**.
 - **Artistic individuality:** decisions may change during the process, so the result may **differ from the original plan**. Unexpected changes in color, shape, movement, rhythm, or performance build the work's **identity**, introduce **new meanings**, and invite different perspectives.
@@ -151,7 +151,7 @@
 
 - **Examples:** a **jazz musician** makes a new melody over a familiar chord progression · actors given a **classroom or marketplace** develop a scene · a **painter** keeps an unexpected pattern instead of removing it.
 
-> ⚠️ Pollock's work has improvisational qualities, but **not every aspect of his painting was unplanned**.
+> Pollock's work has improvisational qualities, but **not every aspect of his painting was unplanned**.
 
 **Autumn Rhythm (Pollock)**
 - Does **not** literally depict an autumn landscape. Its **earthy colors and interwoven forms** evoke natural rhythms, movement, and organic complexity.
@@ -160,7 +160,8 @@
 - Helped establish **large-scale abstraction** as a defining achievement of **postwar American art**; its **unprecedented technique** challenged ideas about composition, skill, and representation.
 - **The Metropolitan Museum of Art** acquired it in **1957**, one year after Pollock's death.
 
-### 2.4 Reading Images: The Three Planes
+### Reading Images: The Three Planes
+
 | Plane | Focus |
 |---|---|
 | **Semiotic** | **Signs** and how we interpret their meanings |
@@ -178,7 +179,7 @@
 | **Symbol** | Meaning **learned** through culture or common understanding | A heart symbol representing love |
 | **Index** | **Direct connection or evidence** | Footprints: someone may have passed by |
 
-> 🔑 Two parts of a sign: **signifier + signified**. Three types of signifier: **icon, symbol, index**.
+> Two parts of a sign: **signifier + signified**. Three types of signifier: **icon, symbol, index**.
 
 **Iconic plane: what to observe**
 - **Characters:** Who is shown? What are they wearing? What emotions are visible?
@@ -197,7 +198,8 @@
 | **Political** | Does it relate to **politics or government**? | Campaign posters, protest banners, political cartoons |
 | **Personal** | **Who made it**, and what shaped them? | Creator's background and life experiences |
 
-### 2.5 Art in Early Civilization
+### Art in Early Civilization
+
 Paintings, sculptures, pottery, architecture, and other works by ancient people to express their **beliefs, culture, daily lives, and understanding of the world**.
 
 **The Stone Age:** a very old period when people made and used tools **mainly out of stone**.
@@ -237,30 +239,29 @@ Paintings, sculptures, pottery, architecture, and other works by ancient people 
 
 - **Bronze Ritual Vessels:** used in **religious ceremonies and offerings to ancestors**; sophisticated **bronze casting**; **animal motifs, dragons, birds, geometric patterns**; reflect religious beliefs, respect for ancestors, **social hierarchy**, and rulers' authority.
 
-<a class="jump-link" href="#quiz-part-2">Take the Topic 2 Quiz ↓</a>
-
 ---
 
-<a id="part-3" class="jump-anchor"></a>
+## 3. Art in Emerging Europe
 
-## TOPIC 3 — ART IN EMERGING EUROPE
+### Overview
 
-### 3.1 Overview
 - European art developed through periods reflecting changes in **religion, politics, philosophy, science, and society**.
 - Paintings are a **visual record** of the cultural and historical landscapes they came from.
 - Movements introduced **new styles and techniques**; artists explored **human emotion, beauty, power, and everyday life**.
 - **Museums and galleries** conserve and display these works for public education and enjoyment.
 - **Featured artworks:** **The Last Supper** (c. 1495–1498), **Leonardo da Vinci**, Italy · **Girl with a Pearl Earring** (1665), **Johannes Vermeer**
 
-### 3.2 Classical Foundations (Classical Antiquity)
+### Classical Foundations (Classical Antiquity)
+
 | Ancient Greece | Ancient Rome |
 |---|---|
 | **Ideal beauty** and human proportions | **Arches, domes, and columns** |
 | **Balance and harmony** | **Realistic portraits** |
 | **Mythology** and classical sculpture | **Monumental architecture** (inscription: M. AGRIPPA L. F. COS. TERTIVM FECIT) |
 
-### 3.3 The 7 Movements
-> 🔑 In order: **Renaissance → Mannerism → Baroque → Rococo → Neoclassicism → Romanticism → Realism**
+### The 7 Movements
+
+> In order: **Renaissance → Mannerism → Baroque → Rococo → Neoclassicism → Romanticism → Realism**
 
 | Movement | Timeline | Key focus | Featured masterpiece |
 |---|---|---|---|
@@ -272,7 +273,8 @@ Paintings, sculptures, pottery, architecture, and other works by ancient people 
 | **Romanticism** | Late 18th to mid-19th c. | Emotion, imagination, freedom | **Liberty Leading the People** — Eugène Delacroix |
 | **Realism** | Mid-19th c. | Ordinary people, real life | **The Gleaners** — Jean-François Millet |
 
-### 3.4 What Each Movement Looks Like
+### What Each Movement Looks Like
+
 - **Renaissance** ("**rebirth**"): renewed interest in **classical Greek and Roman knowledge, humanism, scientific discovery**. Realistic figures and proportions; **perspective and depth**; balance, harmony, symmetry; interest in human potential and nature. **Early** (14th–15th c.) and **High** (late 15th to early 16th c.).
 - **Mannerism**: emerged during the High Renaissance and **moved away from its balanced, natural style**. **Elongated figures**; unusual poses and proportions; complex compositions; **artificial colors** and dramatic effects.
 - **Baroque**: drama, movement, emotion, **grandeur**; used by the **Catholic Church and European rulers** to communicate devotion and power. Dramatic light and shadow (**chiaroscuro / tenebrism**); strong emotions; action; rich details, **theatrical** compositions.
@@ -281,7 +283,8 @@ Paintings, sculptures, pottery, architecture, and other works by ancient people 
 - **Romanticism**: emotion, imagination, **individuality, power of nature**; unlike Neoclassicism's reason and order. Intense, dramatic scenes; powerful landscapes; **freedom and revolution**; personal experience.
 - **Realism**: **everyday life and ordinary people** as they appeared. **Workers, peasants**, common social experiences; **social issues**; less emphasis on **idealized heroes or fantasy**.
 
-### 3.5 Masters and Their Titles
+### Masters and Their Titles
+
 | Movement | Artist | Title | Famous artwork |
 |---|---|---|---|
 | Renaissance | **Leonardo da Vinci** | The Polymath | Mona Lisa |
@@ -291,15 +294,12 @@ Paintings, sculptures, pottery, architecture, and other works by ancient people 
 | Mannerism | **Pontormo** | The Master of Color and Emotion | The Deposition from the Cross |
 | Mannerism | **El Greco** | The Master of Spiritual Drama | The Burial of the Count of Orgaz |
 
-<a class="jump-link" href="#quiz-part-3">Take the Topic 3 Quiz ↓</a>
-
 ---
 
-<a id="part-4" class="jump-anchor"></a>
+## 4. Modern Art: Post-Impressionism to Dadaism
 
-## TOPIC 4 — MODERN ART: POST-IMPRESSIONISM TO DADAISM
+### The 10 Movements and Their Exhibits
 
-### 4.1 The 10 Movements and Their Exhibits
 | # | Movement | Exhibit | Artist | Year |
 |---|---|---|---|---|
 | I | **Post-Impressionism** | Starry Night | Vincent van Gogh | 1889 |
@@ -314,13 +314,15 @@ Paintings, sculptures, pottery, architecture, and other works by ancient people 
 | IX | **Surrealism** | The Disintegration of the Persistence of Memory | Salvador Dalí | 1954 |
 | X | **Dadaism** | The Art Critic | Raoul Hausmann | 1919–1920 |
 
-### 4.2 Post-Impressionism
+### Post-Impressionism
+
 - Originated in the **waning years of the 19th century**; a **necessary precursor** to the movements under the **Modernist umbrella**.
 - **Bright and fantastic colors:** color chosen for **feeling and impact**, not accuracy.
 - **Short brushstrokes:** quick, visible marks that give the surface **rhythm and energy**.
 - **Starry Night:** swirling, emotional brushwork and non-literal colors turn a night sky into a **feeling**.
 
-### 4.3 Neo-Impressionism
+### Neo-Impressionism
+
 - Founded by **Georges Seurat and Paul Signac** as a **direct response to Impressionism**.
 - **Painting as science: optics over spontaneity.** Systematic calculation and scientific rules about **optics** make a highly **structured composition** with predetermined visual effects.
 - **No mixing color:** tiny, separate dots sit side by side.
@@ -329,7 +331,8 @@ Paintings, sculptures, pottery, architecture, and other works by ancient people 
 - **Divisionism:** the practice of **separating color** into individual dots or strokes of pigment.
 - **A Sunday on La Grande Jatte:** the ultimate shift from spontaneous brushwork to **structured, scientific dot application**.
 
-### 4.4 Symbolism
+### Symbolism
+
 A **visual language** that conveys complex **ideas, emotions, and narratives** beyond literal representation.
 
 | Term | Meaning |
@@ -348,7 +351,8 @@ A **visual language** that conveys complex **ideas, emotions, and narratives** b
 - **The Guardian Spirit of the Waters:** a **giant floating head** hovers over a **tiny boat**; creepy, surreal nightmare imagery and symbolic mood.
 - **The Crying Spider:** a spider with a **weeping human face**; carries emotion and hidden meaning, not a literal record.
 
-### 4.5 Art Nouveau
+### Art Nouveau
+
 - International **design movement**, **1890–1910**, across **Europe and the United States**. Created as a brand-new style to **reject copying past historical art**.
 - **United fine art and decorative design:** architecture, jewelry, glasswork, posters.
 - **Key characteristic:** the **wavy, asymmetrical, organic line**, inspired by **flower stems, vines, insect wings**.
@@ -362,7 +366,8 @@ A **visual language** that conveys complex **ideas, emotions, and narratives** b
 
 - **Porte Dauphine:** street-level archways of **green cast iron and glass** that look like living vines, flower buds, and insect wings sprouting from the sidewalk.
 
-### 4.6 Fauvism
+### Fauvism
+
 - Revolutionary **avant-garde** movement at the **beginning of the 20th century**. **Evolved from Impressionism** (landscapes, still-lifes) but added a heightened sense of **emotionalism**.
 - Raw, expressive, **non-naturalistic** techniques shocked early audiences and **paved the way for Cubism**.
 
@@ -376,20 +381,23 @@ A **visual language** that conveys complex **ideas, emotions, and narratives** b
 
 - **Open Window, Collioure:** **coral, peacock blue, fuchsia, green** walls and shutters in loose, visible strokes. Color follows **emotion**. Works like this earned **Matisse** the name "fauve."
 
-### 4.7 Expressionism
+### Expressionism
+
 - Late **19th and early 20th centuries**; artists stop painting the real world accurately and show their deepest **emotions, fears, and inner states of mind**.
 - **Distortion and exaggeration:** twisting shapes and lines so they look unnatural.
 - **Intense, clashing colors:** harsh hues that trigger strong emotional reactions.
 - **Rough, sharp brushwork:** jagged, chaotic marks.
 - **The Scream:** **blood-red** wavy sky; **melting, bone-like** figure; a modern **panic attack** and overwhelming anxiety.
 
-### 4.8 Cubism
+### Cubism
+
 - Pioneered by **Pablo Picasso and Georges Braque**, around **1907–1908**.
 - Rejected **traditional perspective** to highlight the **flat dimensionality of the canvas**. Shattered objects into **geometric fragments** shown from **multiple conflicting vantage points at the same time**.
 - **A guitar, two ways:** the **old (realistic) way** paints from one chair, one viewpoint, front only. The **Cubist way** walks around it (front, side profile, soundhole from above) and smashes all views **flat onto one canvas**.
 - **Guitar:** strings from the front, a soundhole, and body shapes that don't match one single viewpoint.
 
-### 4.9 Futurism
+### Futurism
+
 - Controversial movement launched in **1909** by **Filippo Marinetti**; rejected past traditions to glorify **speed, technology, innovation, machines**.
 - **Style:** **Cubism's fractured shapes + Fauvism's bright colors** to show rapid, dynamic movement.
 - **Literature:** stripped poems of **adjectives and adverbs**, using only **action verbs and math symbols** to sound bold and loud.
@@ -397,7 +405,8 @@ A **visual language** that conveys complex **ideas, emotions, and narratives** b
 - **Decline:** lost momentum after the devastation of **World War I**.
 - **Dynamism of a Dog on a Leash:** the dog's **legs and tail** and the owner's **feet** blur and multiply to capture rapid movement.
 
-### 4.10 Surrealism
+### Surrealism
+
 - Launched in **1924** by poet **André Breton's** "**Surrealist Manifesto**."
 - Influenced by **Sigmund Freud's psychoanalysis** and **Dadaist absurdity**.
 - Merges **dreams and subconscious thoughts** with everyday reality into an "**absolute reality**" (**surreality**).
@@ -405,7 +414,8 @@ A **visual language** that conveys complex **ideas, emotions, and narratives** b
 - **On your phone:** **AI image generators and face filters** (Midjourney, ChatGPT, Snapchat, TikTok), like "a cat made of pizza flying through space," or glitchy, cartoonish features on your own face in real time. Surreal because it **merges completely unrelated things**.
 - **The Disintegration of the Persistence of Memory:** **melting watches, a floating fish, a grid of blocks** collide in one dream landscape.
 
-### 4.11 Dadaism
+### Dadaism
+
 - International **anti-art** movement born from the **grief and chaos of World War I**.
 - **No shared visual style**; united by opposition to **rational thought**, which they blamed for corrupt politics and war.
 - Used **absurdity, mockery, and public antics** to shock the elite art establishment and protest oppressive forces (like the early Nazi party). **Anything could be art if an artist chose it.**
@@ -413,19 +423,17 @@ A **visual language** that conveys complex **ideas, emotions, and narratives** b
 - **In your feed:** **internet memes**. People mash random pictures and cut-out news words into a chaotic collage and post it to **mock a serious situation** or laugh at how crazy the world is. Dadaists cut up magazines and newspapers and pasted them randomly (**photomontage**) to mock corrupt politicians and serious galleries.
 - **The Art Critic:** photomontage of cut-up paper, faces, and print mocking a **suited art critic**, with a **banknote behind his neck**.
 
-<a class="jump-link" href="#quiz-part-4">Take the Topic 4 Quiz ↓</a>
-
 ---
 
-<a id="part-5" class="jump-anchor"></a>
+## 5. Contemporary Arts
 
-## TOPIC 5 — CONTEMPORARY ARTS
+### Introduction
 
-### 5.1 Introduction
 - Explores **beyond normal culture, beliefs, traditions, and historical events**, resulting in the **continuous evolution of visual expression** across civilizations.
 - Reflects **modern societies**, challenges traditional boundaries, and introduces innovative **mediums, philosophies, and visual experiences**.
 
-### 5.2 Movements and Key Figures
+### Movements and Key Figures
+
 | Movement | Artist | Artwork |
 |---|---|---|
 | **(Abstract) Expressionism** | Jackson Pollock | Autumn Rhythm (Number 30) |
@@ -446,7 +454,8 @@ A **visual language** that conveys complex **ideas, emotions, and narratives** b
 | **Installation Art** | Anish Kapoor | Cloud Gate |
 | **Installation Art** | Olafur Eliasson | The Weather Project |
 
-### 5.3 What Each Movement Means
+### What Each Movement Means
+
 - **Expressionism (Abstract Expressionism):** per the lecture, emerged primarily in **Germany and Austria** in the **early 20th century**. **Rejects objective realism** for a deeply **subjective, emotionally charged** perspective; **distorts reality** to reflect internal **anxiety, isolation, passion, or existential dread**. (See **Check These**.)
 - **Optical Art (Op Art):** **tricks the eyes and brain** into seeing something different from reality. Shapes, patterns, colors, lines, and contrasting designs appear to **move, change size, or have depth** though flat and stationary. Optical illusions **challenge human perception** and show **how the brain interprets visual information**. **1950s to 1960s**, Europe and the United States.
 - **Pop Art:** emerged **mid-to-late 1950s** in **Great Britain and the United States**, peaked in the **1960s**. Challenged traditional fine art with **popular and mass culture**: advertising, comic books, celebrity portraits, product packaging, household goods.
@@ -457,15 +466,12 @@ A **visual language** that conveys complex **ideas, emotions, and narratives** b
 
 > **Summary:** each movement transforms visual culture through groundbreaking techniques, creativity, and new ways of engaging viewers.
 
-<a class="jump-link" href="#quiz-part-5">Take the Topic 5 Quiz ↓</a>
-
 ---
 
-<a id="part-6" class="jump-anchor"></a>
+## 6. Art in Asia
 
-## TOPIC 6 — ART IN ASIA
+### What Is Art in Asia?
 
-### 6.1 What Is Art in Asia?
 Asian art represents different cultures and is used for **worship, daily life, political power, and personal expression**.
 
 | Country | Shaped by | Known for |
@@ -476,7 +482,8 @@ Asian art represents different cultures and is used for **worship, daily life, p
 | **Korea** | **Buddhist, Confucian, royal, scholarly, folk** traditions | Celadon, white porcelain, landscape painting, folk art, sculpture, colorful architectural patterns |
 | **Philippines** | **Indigenous** traditions; **Spanish, American, modern** history | Weaving, woodcarving, pottery, painting, architecture, religious art, Filipino identity |
 
-### 6.2 India
+### India
+
 - Paintings and carvings tell **sacred stories**. **Gestures and held objects** show which **deity** is represented. Materials: **stone, bronze, pigments, cloth**.
 
 | Artwork | Maker | Date | Materials | Significance |
@@ -487,7 +494,8 @@ Asian art represents different cultures and is used for **worship, daily life, p
 
 - **Background:** diverse communities, royal courts, religions. **Early Buddhist** art: monuments, sculptures, murals. **Hindu** traditions: temple architecture, bronze sculpture. **Mughal courts**: painting and **Indo-Islamic architecture**.
 
-### 6.3 China
+### China
+
 - **Calligraphy:** expressive writing made through **controlled brushstrokes**.
 - **Ink painting:** **line, tone, and open space** suggest a scene. Some combine images with **poetry and calligraphy**.
 - **Porcelain:** a **hard ceramic fired at high temperature**. Other forms: **silk handscrolls**, sculpture, **timber architecture**, ceramics.
@@ -500,7 +508,8 @@ Asian art represents different cultures and is used for **worship, daily life, p
 
 - **Background:** court, scholar, religious, everyday traditions. **Qin**: monumental funerary sculpture. **Tang**: Buddhist imagery, international exchange. **Song**: major landscape and urban paintings. **Confucian ethics, Daoist ideas, and Buddhism** shaped different aims.
 
-### 6.4 Japan
+### Japan
+
 - Values **simplicity, nature, balance, the beauty of imperfection**.
 - **Ukiyo-e** = **woodblock printing**. **Sumi-e** = **ink and brushwork** that create atmosphere.
 - Also **origami, ikebana** (flower arrangement), ceramics, **lacquerware**, sculpture, traditional wooden buildings.
@@ -513,7 +522,8 @@ Asian art represents different cultures and is used for **worship, daily life, p
 
 - **Background:** early Buddhist artworks were connected to **China and Korea**; later artists developed their own styles. In the **Edo period**, the growing **urban population** supported ukiyo-e of **actors, landscapes, everyday life**.
 
-### 6.5 Korea
+### Korea
+
 - Known for **elegant ceramics, symbolic paintings, and colorful architectural designs**.
 - **Celadon** = **green glaze**. **Sanggam** = detailed **inlaid patterns** on pottery. **Buncheong** = pottery. **Minhwa** = **folk paintings**. **Dancheong** = decorations on **traditional buildings**.
 
@@ -525,7 +535,8 @@ Asian art represents different cultures and is used for **worship, daily life, p
 
 - **Background:** **Three Kingdoms**: Buddhist sculptures and tomb paintings. **Goryeo**: celadon. **Joseon**: Confucian scholarship and white porcelain.
 
-### 6.6 Philippines
+### Philippines
+
 - **Weaving** expresses knowledge through **fibers and patterns**. **Woodcarving** often represents **rituals and ancestral beliefs**. Pottery, painting, architecture show **daily life, religious practices, history, identity**.
 
 | Artwork | Maker | Date | Materials | Significance |
@@ -536,19 +547,17 @@ Asian art represents different cultures and is used for **worship, daily life, p
 
 - **Background:** **before colonization**: pottery, carvings, textiles, metalwork. **Spanish**: Catholic art, church architecture. **American**: art education. **Modern**: national identity, social issues.
 
-### 6.7 Cultural Exchange and Why Asian Art Matters
+### Cultural Exchange and Why Asian Art Matters
+
 - Shaped by the movement of **people, religions, ideas, and materials**. **Buddhism** spread religious images and architectural ideas. **Chinese ink painting** influenced **Japan and Korea**. **Trade** spread ceramics. Japanese prints influenced **European artists** through **Japonisme**.
 - Helps us understand **beliefs, history, values, and identity**; preserves **traditional skills and knowledge** across generations. Careful study shows not only appearance but **cultural meaning and purpose**.
 
-<a class="jump-link" href="#quiz-part-6">Take the Topic 6 Quiz ↓</a>
-
 ---
 
-<a id="part-7" class="jump-anchor"></a>
+## 7. The Sound of Music
 
-## TOPIC 7 — THE SOUND OF MUSIC
+### Prehistoric Music
 
-### 7.1 Prehistoric Music
 **Intentional sound-making by humans before writing systems existed.** Before tools: vocal expression and rhythm with hands or objects. Early instruments such as **bone flutes** date back over **35,000 to 40,000 years**, in the **Paleolithic Era**.
 
 | Purpose | Meaning |
@@ -571,9 +580,10 @@ Asian art represents different cultures and is used for **worship, daily life, p
 | **Rasps and Scrapers** | Bones or sticks with **parallel notches** scraped for a rhythmic **clicking** sound |
 | **Membranophones (Drums)** | **Animal hides** over hollow logs, tortoise shells, clay pits; physical evidence rots away |
 
-> ⚠️ **Vocal music leaves no fossil record.** Physical evidence comes from instruments.
+> **Vocal music leaves no fossil record.** Physical evidence comes from instruments.
 
-### 7.2 Philippine Folk Music
+### Philippine Folk Music
+
 - Traditional music of the Filipino people reflecting **culture, history, and daily life**. **Passed down orally**, usually **without a known original composer**, unlike mass-produced pop.
 - Expresses the soul of local communities: **hard work, celebrations, faith, courtship**.
 
@@ -603,7 +613,8 @@ Asian art represents different cultures and is used for **worship, daily life, p
 
 - **Pinoy Folk Rock:** **late 20th century** to the present; folk elements blended with **rock and pop**. Led by **Asin** ("Balita," "Masdan Mo Ang Kapaligiran"), **Joey Ayala**, and **Noel Cabangon**. Keeps heritage alive while addressing **social and environmental issues**.
 
-### 7.3 Romantic / Ballad Music
+### Romantic / Ballad Music
+
 Originated from **European folk traditions** in the **Middle Ages (13th to 15th centuries)** as **storytelling songs by traveling singers** about love, romance, tragedy, and everyday experiences. Evolved into modern romantic songs with meaningful lyrics, gentle melodies, and slow or moderate tempos.
 
 | Characteristic | Meaning |
@@ -623,7 +634,8 @@ Originated from **European folk traditions** in the **Middle Ages (13th to 15th 
 | **All of Me** | John Legend | 2013 |
 | **Die with a Smile** | Lady Gaga and Bruno Mars | 2024 |
 
-### 7.4 Folk and Country Music
+### Folk and Country Music
+
 - Rooted in **tradition, culture, storytelling**. **Folk** developed in communities around the world and was passed down. **Country** originated in the **Southern United States** from **European folk traditions + African American musical influences**.
 
 | Characteristic | Meaning |
@@ -642,7 +654,8 @@ Originated from **European folk traditions** in the **Middle Ages (13th to 15th 
 | **Blowin' in the Wind** — Bob Dylan | **Jolene** — Dolly Parton |
 | **Scarborough Fair** — Simon & Garfunkel | **The Gambler** — Kenny Rogers |
 
-### 7.5 Pop Music
+### Pop Music
+
 - Popular music made to appeal to a **wide audience**. Written by **known songwriters, usually professionals**. Many are about love, heartbreak, friendship, growing up, so pop is closely linked to **romantic and ballad music**.
 
 | When | What happened |
@@ -658,7 +671,8 @@ Originated from **European folk traditions** in the **Middle Ages (13th to 15th 
 - **Famous artists:** Elvis Presley, The Beatles, ABBA, Michael Jackson, Taylor Swift, BTS (K-pop)
 - **Manila Sound** groups: **Hotdog** ("Manila") and **VST & Company** ("Awitin Mo at Isasayaw Ko"). Laid the groundwork for **OPM (Original Pilipino Music)**, letting Filipino artists tell stories in their own language.
 
-### 7.6 Hip-Hop
+### Hip-Hop
+
 - A **cultural movement** for expressing oneself, sharing stories, and communicating experiences through different art forms. The word refers to the **entire culture and movement**.
 - **Origin:** **the Bronx, New York City, early 1970s**.
 
@@ -674,11 +688,9 @@ Originated from **European folk traditions** in the **Middle Ages (13th to 15th 
 
 - **In the Philippines:** as hip-hop became popular worldwide, it let Filipino artists express feelings and stories in their **own style, language, and creativity**.
 
-<a class="jump-link" href="#quiz-part-7">Take the Topic 7 Quiz ↓</a>
-
 ---
 
-## ⚠️ EASY TO CONFUSE
+## 8. Easy to Confuse
 
 | Pair | How to tell them apart |
 |---|---|
@@ -706,6 +718,7 @@ Originated from **European folk traditions** in the **Middle Ages (13th to 15th 
 | MCing vs DJing | Oral vs **aural** |
 
 ### Artworks and Artists in More Than One Topic
+
 | Artwork / artist | Where it appears |
 |---|---|
 | **Starry Night** | Variety (T1) · Post-Impressionism, 1889 (T4) |
@@ -716,7 +729,8 @@ Originated from **European folk traditions** in the **Middle Ages (13th to 15th 
 | **Warhol** | Campbell's Soup Cans (T2) · Marilyn Diptych (T5) |
 
 ### Check These With Your Instructor (added)
-> The notes keep the lecture's version. These points differ from standard references, so confirm them before the exam. They are not asked in the quizzes.
+
+> The notes keep the lecture's version. These points differ from standard references, so confirm them before the exam. They are not asked in the Quick Check.
 
 - **Expressionism (Topic 5):** the description is **German/Austrian Expressionism**, but Pollock and de Kooning belong to **Abstract Expressionism** (New York, 1940s–1950s).
 - **Dada (Topic 2):** listed only as "1900s." It began around **1916**, during World War I, which matches Topic 4.
@@ -726,20 +740,10 @@ Originated from **European folk traditions** in the **Middle Ages (13th to 15th 
 
 ---
 
-<a id="all-quizzes" class="jump-anchor"></a>
-
-## 📝 ALL QUIZZES
-
-> Every practice quiz is here in one place. The **Take the Quiz ↓** button at the end of each topic jumps you to its quiz, and **↑ Back** takes you back to the lesson. Jump to:
-
-<a href="#quiz-part-1">Topic 1</a> · <a href="#quiz-part-2">Topic 2</a> · <a href="#quiz-part-3">Topic 3</a> · <a href="#quiz-part-4">Topic 4</a> · <a href="#quiz-part-5">Topic 5</a> · <a href="#quiz-part-6">Topic 6</a> · <a href="#quiz-part-7">Topic 7</a> · <a href="#quiz-mock">Mock Exam</a>
-
-<a id="quiz-part-1" class="jump-anchor"></a>
-
-### 📝 Topic 1 Quiz — Elements and Principles of Art
+## Quick Check
 
 ```quiz
-Q: Which element has a beginning and an end and creates an edge?
+Q: Which element of art has a beginning and an end and creates an edge?
 * Line
 - Shape
 - Form
@@ -788,7 +792,7 @@ Q: What are the two formations of shape?
 - Actual and implied
 > A shape is an enclosed space.
 
-Q: Which is NOT one of the lecture's ways of making distance?
+Q: Which is NOT one of the lecture's ways of making distance (space) in an artwork?
 * Texture
 - Size
 - Perspective
@@ -809,35 +813,35 @@ Q: Which is one of the three main components of color perception?
 - Placement
 > The three: vision, light, individual interpretation.
 
-Q: Which principle is the distribution of visual weight?
+Q: Which principle of art is the distribution of visual weight?
 * Balance
 - Emphasis
 - Unity
 - Contrast
 > Visual weight = how much an element attracts attention.
 
-Q: Which artwork illustrates emphasis?
+Q: Which artwork is the lecture's example of the principle of emphasis?
 * The Gulf Stream
 - Water Lilies
 - The Vitruvian Man
 - The Starry Night
 > The Gulf Stream by Winslow Homer.
 
-Q: The size of an object in relation to the viewer or another object is:
+Q: Which principle of art is the size of an object in relation to the viewer or another object?
 * Scale
 - Proportion
 - Balance
 - Variety
 > Proportion compares parts of an object or parts and the whole.
 
-Q: Which artwork illustrates unity?
+Q: Which artwork is the lecture's example of the principle of unity?
 * Water Lilies
 - The Great Wave off Kanagawa
 - The Gulf Stream
 - The Vitruvian Man
 > Water Lilies by Claude Monet.
 
-Q: Repetition or variation that creates visual flow or tempo is:
+Q: Which principle of art is repetition or variation that creates visual flow or tempo?
 * Rhythm
 - Pattern
 - Movement
@@ -850,15 +854,7 @@ Q: The Rule of Thirds divides an image using:
 - Two diagonal lines
 - One horizontal and one vertical line
 > Result: a 3 × 3 grid.
-```
 
-<a class="jump-link jump-link--back" href="#part-1">↑ Back to Topic 1</a>
-
-<a id="quiz-part-2" class="jump-anchor"></a>
-
-### 📝 Topic 2 Quiz — Soul Making, Appropriation, Improvisation, Reading the Image, Early Civilization
-
-```quiz
 Q: Who described soul making as an alternative venue for knowing ourselves (2012)?
 * Narciso
 - Bringhurst
@@ -866,28 +862,28 @@ Q: Who described soul making as an alternative venue for knowing ourselves (2012
 - Paxton
 > Narciso, 2012.
 
-Q: Which is the correct order of the phases?
+Q: Which is the correct order of the phases of soul making?
 * Seeking, Settling, Surrender, Soul Making, Soaring
 - Settling, Seeking, Surrender, Soaring, Soul Making
 - Seeking, Surrender, Settling, Soul Making, Soaring
 - Seeking, Settling, Soul Making, Surrender, Soaring
 > All five begin with S.
 
-Q: Accepting struggles and uncertainties instead of controlling everything is:
+Q: Accepting struggles and uncertainties instead of controlling everything is which phase of soul making?
 * Surrender
 - Settling
 - Soaring
 - Seeking
 > Settling = choosing and committing.
 
-Q: Which phase brings freedom, fulfillment, and purpose?
+Q: Which phase of soul making brings freedom, fulfillment, and purpose?
 * Soaring
 - Soul Making
 - Settling
 - Seeking
 > Soaring is the last phase.
 
-Q: Using methods and creative approaches to express life experiences is:
+Q: Using methods and creative approaches to express life experiences is which category of soul making?
 * Crafting Techniques
 - Crafting Images
 - Crafting Stories
@@ -943,7 +939,7 @@ Q: Making artistic decisions in the moment is which step of improvisation?
 - Development and Interpretation
 > It follows Exploration.
 
-Q: Responding to mistakes and incorporating them is:
+Q: Responding to mistakes and incorporating them is which step of improvisation?
 * Adaptation
 - Exploration
 - Preparation
@@ -999,21 +995,21 @@ Q: A sign that resembles the object it represents is a/an:
 - Signified
 > Example: a drawing of a cat.
 
-Q: In the iconic plane, what can red suggest?
+Q: When reading the iconic plane of an image, what can red suggest?
 * Passion or danger
 - Calm
 - Mystery or mourning
 - Luck
-> Blue = calm; black = mystery or mourning.
+> In the iconic plane, blue = calm and black = mystery or mourning.
 
-Q: Which plane covers the circumstances around the image?
+Q: In reading images, which plane covers the circumstances around the image?
 * Contextual
 - Iconic
 - Semiotic
 - Personal
 > Time, place, audience, and background.
 
-Q: "Who made it, and what shaped them?" refers to which context?
+Q: "Who made it, and what shaped them?" refers to which type of context in reading images?
 * Personal
 - Social
 - Cultural
@@ -1069,21 +1065,13 @@ Q: The Parthenon is dedicated to:
 - Nefertiti
 > Goddess of wisdom and warfare; Doric columns.
 
-Q: The bronze ritual vessels were used for:
+Q: Ancient Chinese bronze ritual vessels were used for:
 * Ceremonies and offerings to ancestors
 - Everyday cooking
 - Storing sheet music
 - Recording taxes
 > They also showed social hierarchy.
-```
 
-<a class="jump-link jump-link--back" href="#part-2">↑ Back to Topic 2</a>
-
-<a id="quiz-part-3" class="jump-anchor"></a>
-
-### 📝 Topic 3 Quiz — Art in Emerging Europe
-
-```quiz
 Q: Renaissance means:
 * Rebirth
 - Elegance
@@ -1195,15 +1183,7 @@ Q: Who painted Girl with a Pearl Earring?
 - Raphael
 - Fragonard
 > 1665.
-```
 
-<a class="jump-link jump-link--back" href="#part-3">↑ Back to Topic 3</a>
-
-<a id="quiz-part-4" class="jump-anchor"></a>
-
-### 📝 Topic 4 Quiz — Modern Art
-
-```quiz
 Q: Which movement was a necessary precursor to those under the Modernist umbrella?
 * Post-Impressionism
 - Dadaism
@@ -1350,15 +1330,7 @@ Q: Who made The Art Critic?
 - Marcel Duchamp
 - Georges Seurat
 > A photomontage, 1919–1920.
-```
 
-<a class="jump-link jump-link--back" href="#part-4">↑ Back to Topic 4</a>
-
-<a id="quiz-part-5" class="jump-anchor"></a>
-
-### 📝 Topic 5 Quiz — Contemporary Arts
-
-```quiz
 Q: Contemporary art results in the continuous evolution of:
 * Visual expression
 - Sheet music
@@ -1373,14 +1345,14 @@ Q: Which movement tricks the eyes and brain?
 - Conceptual Art
 > Flat images seem to move or have depth.
 
-Q: Who made Zebra?
+Q: Who made the artwork Zebra?
 * Victor Vasarely
 - Bridget Riley
 - Frank Stella
 - Donald Judd
 > Op Art.
 
-Q: Current was made by:
+Q: The artwork Current was made by:
 * Bridget Riley
 - Yayoi Kusama
 - Victor Vasarely
@@ -1401,7 +1373,7 @@ Q: Who made Whaam!?
 - Tom Blackwell
 > Pop Art.
 
-Q: Clothespin was made by:
+Q: The artwork Clothespin was made by:
 * Claes Oldenburg
 - Anish Kapoor
 - Donald Judd
@@ -1427,7 +1399,7 @@ Q: Photorealism was a counter-reaction to:
 - Minimalism
 - Pop Art
 - Op Art
-> It favored free, gestural brushwork.
+> Abstract Expressionism favored free, gestural brushwork.
 
 Q: Who made People's Flowers?
 * Richard Estes
@@ -1484,15 +1456,7 @@ Q: Woman I was made by:
 - Chuck Close
 - Bridget Riley
 > Listed with Autumn Rhythm (Number 30) by Pollock.
-```
 
-<a class="jump-link jump-link--back" href="#part-5">↑ Back to Topic 5</a>
-
-<a id="quiz-part-6" class="jump-anchor"></a>
-
-### 📝 Topic 6 Quiz — Art in Asia
-
-```quiz
 Q: In Indian art, what shows which deity is represented?
 * Gestures and held objects
 - Size and frame
@@ -1632,15 +1596,7 @@ Q: Japanese prints influenced European artists through:
 - Minhwa
 - Les Vingt
 > Part of cultural exchange.
-```
 
-<a class="jump-link jump-link--back" href="#part-6">↑ Back to Topic 6</a>
-
-<a id="quiz-part-7" class="jump-anchor"></a>
-
-### 📝 Topic 7 Quiz — The Sound of Music
-
-```quiz
 Q: Bone flutes date back over:
 * 35,000 to 40,000 years
 - 3,500 to 4,000 years
@@ -1648,21 +1604,21 @@ Q: Bone flutes date back over:
 - 5,000 years
 > During the Paleolithic Era.
 
-Q: Imitating bird calls and animal cries is:
+Q: In prehistoric music, imitating bird calls and animal cries is:
 * Biomimicry
 - Acoustic manipulation
 - Rhythmic dominance
 - Strophic form
 > Early melodies imitated nature.
 
-Q: Group chanting that bonded tribes served which purpose?
+Q: Group chanting that bonded tribes served which purpose of prehistoric music?
 * Social cohesion
 - Ritual and spirituality
 - Communication and survival
 - Biomimicry
 > Shared beat fostered cooperation.
 
-Q: Which instrument is swung overhead on a cord?
+Q: Which prehistoric instrument is swung overhead on a cord?
 * Bullroarer
 - Lithophone
 - Rasp
@@ -1676,7 +1632,7 @@ Q: Lithophones are also called:
 - Drums
 > Struck rocks, stalactites, and stalagmites.
 
-Q: Which instrument uses stretched animal hide?
+Q: Which prehistoric instrument uses stretched animal hide?
 * Membranophone
 - Bullroarer
 - Lithophone
@@ -1690,14 +1646,14 @@ Q: Philippine folk songs are usually:
 - Purely instrumental
 > They are passed down orally.
 
-Q: Which instruments came with the colonization periods?
+Q: Which instruments were introduced to Philippine folk music during the colonization periods?
 * Guitar and bandurria
 - Kulintang and bamboo flute
 - Gongs and lutes
 - Banjo and fiddle
 > Kulintang gongs are pre-colonial.
 
-Q: Using the same melody for every stanza is:
+Q: In folk songs, using the same melody for every stanza is:
 * Strophic form
 - Oral tradition
 - Simple structure
@@ -1732,7 +1688,7 @@ Q: Romantic ballads originated in:
 - Southern United States
 > From European folk traditions in the Middle Ages.
 
-Q: All of Me (2013) is by:
+Q: The song All of Me (2013) is by:
 * John Legend
 - Bruno Mars
 - Elvis Presley
@@ -1753,7 +1709,7 @@ Q: Blowin' in the Wind is by:
 - Simon & Garfunkel
 > Listed as folk.
 
-Q: The Gambler is by:
+Q: The song The Gambler is by:
 * Kenny Rogers
 - John Denver
 - Bob Dylan
@@ -1801,15 +1757,7 @@ Q: Which hip-hop element is mental?
 - MCing
 - DJing
 > Understanding its history, values, identity, and messages.
-```
 
-<a class="jump-link jump-link--back" href="#part-7">↑ Back to Topic 7</a>
-
-<a id="quiz-mock" class="jump-anchor"></a>
-
-### 📝 MOCK EXAM (MIXED)
-
-```quiz
 Q: When a line meets up to enclose a space, it forms a:
 * Shape
 - Form
@@ -1824,14 +1772,14 @@ Q: Where should an artist put the most contrast?
 - Along the horizon
 > High contrast draws the eye.
 
-Q: Which artwork illustrates proportion?
+Q: Which artwork is the lecture's example of the principle of proportion?
 * The Vitruvian Man
 - The Great Wave off Kanagawa
 - The Gulf Stream
 - Water Lilies
 > The Great Wave illustrates scale.
 
-Q: Which principle avoids monotony through differences?
+Q: Which principle of art avoids monotony through differences?
 * Variety
 - Unity
 - Balance
@@ -1845,7 +1793,7 @@ Q: Curved lines suggest:
 - Dynamism
 > They relate to the natural world.
 
-Q: Choosing a meaningful practice and starting to commit is:
+Q: Choosing a meaningful practice and starting to commit is which phase of soul making?
 * Settling
 - Seeking
 - Surrender
@@ -1866,7 +1814,7 @@ Q: Campbell's Soup Cans explored mass media and:
 - Anxiety
 > By Andy Warhol, Pop Art.
 
-Q: The worry about mistakes or judgment is which challenge?
+Q: The worry about mistakes or judgment is which challenge in improvisation?
 * Fear and Self-Doubt
 - Mental Blocks
 - Organizing Ideas
@@ -1887,14 +1835,14 @@ Q: The concept represented by a sign's physical form is the:
 - Index
 > Example: love.
 
-Q: A photograph of a soldier holding a flag is the example for which plane?
+Q: A photograph of a soldier holding a flag is the lecture's example for which plane of reading images?
 * Iconic
 - Semiotic
 - Contextual
 - Historical
 > What the audience literally sees.
 
-Q: Protest banners fall under which context?
+Q: In reading images, protest banners fall under which type of context?
 * Political
 - Personal
 - Cultural
@@ -1929,12 +1877,12 @@ Q: The Discobolus shows an athlete preparing to:
 - Wrestle
 > It shows the ideal human form.
 
-Q: Which movement came right after the Baroque in the lecture?
+Q: In European art, which movement developed from the Baroque style?
 * Rococo
 - Mannerism
 - Neoclassicism
 - Realism
-> Rococo developed from the Baroque style.
+> It was lighter, more playful, and more decorative.
 
 Q: Who painted The Creation of Adam?
 * Michelangelo
@@ -2020,7 +1968,7 @@ Q: Cloud Gate is by:
 - Donald Judd
 > Listed under Installation Art.
 
-Q: The Stack is by:
+Q: The artwork The Stack is by:
 * Donald Judd
 - Frank Stella
 - Sol LeWitt
@@ -2034,7 +1982,7 @@ Q: Black Harley, Late Afternoon is by:
 - Victor Vasarely
 > Photorealism.
 
-Q: Dancheong decorates:
+Q: Korean dancheong decorates:
 * Traditional buildings
 - Pottery
 - Handscrolls
@@ -2104,5 +2052,3 @@ Q: MC stands for:
 - Mix Controller
 > MCing is the oral element.
 ```
-
-<a class="jump-link jump-link--back" href="#all-quizzes">↑ Back to the quiz list</a>
