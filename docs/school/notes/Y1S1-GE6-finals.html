@@ -1,0 +1,2071 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-mode="school">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'dark');</script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%237c3aed'/><text x='16' y='23' font-family='Arial' font-weight='bold' font-size='20' fill='white' text-anchor='middle'>P</text></svg>">
+  <title>Pronote | GE6 Art Appreciation — Finals</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/school.css">
+</head>
+<body data-page-type="note">
+  <div class="progress-bar" id="progressBar"></div>
+  <nav class="nav">
+    <div class="nav-container">
+      <button class="notes-menu-toggle" aria-label="Browse notes" aria-expanded="false"><span></span><span></span><span></span></button>
+      <a href="../index.html" class="nav-logo">Pronote</a>
+      <div class="mode-switch" role="group" aria-label="Switch notes collection"><a href="../../index.html" class="mode-switch-btn" data-mode-target="dev">Dev</a><a href="../../school/index.html" class="mode-switch-btn active" data-mode-target="school">School</a></div>
+      <div class="nav-search" id="navSearch">
+        <input type="text" class="nav-search-input" id="searchInput" placeholder="Search..." aria-label="Search">
+        <button class="nav-search-close" id="searchClose" aria-label="Close search">&times;</button>
+        <div class="search-nav-panel" id="searchNavPanel" style="display:none">
+          <span id="searchMatchInfo"></span>
+          <button class="search-nav-btn" id="searchPrevBtn" aria-label="Previous match">&uarr;</button>
+          <button class="search-nav-btn" id="searchNextBtn" aria-label="Next match">&darr;</button>
+        </div>
+      </div>
+      <button class="nav-search-toggle" id="searchToggle" aria-label="Search" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+      <a href="../../cysql/index.html" class="nav-cysql" title="CySQL Playground" target="_blank">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"/></svg>
+        <span>CySQL</span>
+      </a>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="notes-menu-overlay"></div>
+  <aside class="notes-menu">
+    <div class="notes-menu-header">
+      <h3>All Notes</h3>
+      <button class="notes-menu-close" aria-label="Close menu">&times;</button>
+    </div>
+    <div class="notes-menu-body">
+      <a href="../../cysql/index.html" class="notes-menu-cysql" target="_blank">CySQL Playground</a>
+      <div class="notes-menu-category">
+  <h4 class="notes-menu-category-title">1st Year · 1st Sem</h4>
+  <ul class="notes-menu-list">
+        <li><a href="Y1S1-CC1-finals.html" class="notes-menu-link"><span class="notes-menu-code">CC1</span> Introduction to Computing</a></li>
+        <li><a href="Y1S1-CC2-midterm.html" class="notes-menu-link"><span class="notes-menu-code">CC2</span> Fundamentals of Programming</a></li>
+        <li><a href="Y1S1-HCI101-midterm.html" class="notes-menu-link"><span class="notes-menu-code">HCI101</span> Introduction to Human-Computer Interaction</a></li>
+        <li><a href="Y1S1-GE4-finals.html" class="notes-menu-link"><span class="notes-menu-code">GE4</span> Mathematics in the Modern World</a></li>
+        <li><a href="Y1S1-GE5-midterm.html" class="notes-menu-link"><span class="notes-menu-code">GE5</span> Purposive Communication</a></li>
+        <li><a href="Y1S1-GE6-finals.html" class="notes-menu-link active"><span class="notes-menu-code">GE6</span> Art Appreciation</a></li>
+        <li><a href="Y1S1-GE9-midterm.html" class="notes-menu-link"><span class="notes-menu-code">GE9</span> Readings in Philippine History</a></li>
+        <li><a href="Y1S1-PATHFIT1-midterm.html" class="notes-menu-link"><span class="notes-menu-code">PATHFIT1</span> Physical Activity Towards Health and Fitness 1</a></li>
+  </ul>
+</div>
+
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="skeleton-loader" id="skeletonLoader">
+      <div class="skeleton-bar skeleton-bar--title"></div>
+      <div class="skeleton-bar skeleton-bar--text"></div>
+      <div class="skeleton-bar skeleton-bar--text skeleton-bar--short"></div>
+      <div class="skeleton-bar skeleton-bar--text"></div>
+    </div>
+    <article class="note-page">
+  <div class="note-header">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a>
+      <span class="breadcrumb-sep">&rsaquo;</span>
+      <span>1st Year · 1st Sem</span>
+      <span class="breadcrumb-sep">&rsaquo;</span>
+      <span class="breadcrumb-current">Art Appreciation</span>
+    </nav>
+    <div class="note-actions">
+      <button class="note-action-btn" id="shareBtn" aria-label="Copy link" title="Share">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+      </button>
+      <button class="note-action-btn" id="exportPdfBtn" aria-label="Export PDF" title="Export PDF">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      </button>
+    </div>
+  </div>
+  <p class="note-eyebrow"><span class="note-code">GE6</span><span class="note-units">1st Year · 1st Sem</span></p>
+  <h1 class="note-title">Art Appreciation</h1>
+  <p class="note-meta">Last updated: December 1, 2026</p>
+  <nav class="term-tabs" aria-label="Exam period"><a href="Y1S1-GE6-midterm.html" class="term-tab">Midterm</a><a href="Y1S1-GE6-finals.html" class="term-tab active" aria-current="page">Finals</a></nav>
+  <div class="note-content">
+    <p><strong>Covers:</strong> Topic 1 Elements &amp; Principles of Art · Topic 2 Soul Making, Appropriation, Improvisation, Reading the Image, Art in Early Civilization · Topic 3 Art in Emerging Europe · Topic 4 Modern Art · Topic 5 Contemporary Arts · Topic 6 Art in Asia · Topic 7 The Sound of Music</p>
+<blockquote>
+<p><strong>How to use this:</strong> The notes follow the lecture wording, with the words most likely to identify an answer in <strong>bold</strong>. Each topic ends with a <strong>Take the Quiz ↓</strong> button that jumps to its practice quiz. All quizzes, plus a mixed <strong>Mock Exam</strong>, are together at the very bottom. Read <strong>Easy to Confuse</strong> last. Items marked <strong>(added)</strong> are not in the lectures.</p>
+</blockquote>
+<hr>
+<p><a class="jump-link" href="#all-quizzes">Go to All Quizzes ↓</a></p>
+<p><a id="part-1" class="jump-anchor"></a></p>
+<h2>TOPIC 1 — ELEMENTS AND PRINCIPLES OF ART</h2>
+<h3>1.1 The 7 Elements of Art</h3>
+<blockquote>
+<p>🔑 <strong>L-S-F-S-V-C-T:</strong> Line, Shape, Form, Space, Value, Color, Texture</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Key idea</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Line</strong></td>
+<td>Has a <strong>beginning and an end</strong>; by its existence, it creates an <strong>edge</strong></td>
+</tr>
+<tr>
+<td><strong>Shape</strong></td>
+<td>Formed when a line meets up to <strong>enclose a space</strong>. Formations: <strong>geometric</strong> and <strong>organic</strong></td>
+</tr>
+<tr>
+<td><strong>Form</strong></td>
+<td>The next step up from shape: adds <strong>depth</strong> to create a <strong>three-dimensional</strong> form</td>
+</tr>
+<tr>
+<td><strong>Space</strong></td>
+<td>The <strong>illusion of space</strong> between items that are really on a flat surface</td>
+</tr>
+<tr>
+<td><strong>Value</strong></td>
+<td>How <strong>light or dark</strong> something is</td>
+</tr>
+<tr>
+<td><strong>Color</strong></td>
+<td>Perceived through <strong>vision, light, and individual interpretation</strong></td>
+</tr>
+<tr>
+<td><strong>Texture</strong></td>
+<td>The look of an <strong>actual texture</strong>, mimicked and recreated visually on the picture plane</td>
+</tr>
+</tbody></table>
+<h3>1.2 Types of Lines</h3>
+<table>
+<thead>
+<tr>
+<th>Line</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Thick and thin</strong></td>
+<td><strong>Thicker</strong> lines give <strong>emphasis</strong>; <strong>thinner</strong> lines <strong>recede</strong></td>
+</tr>
+<tr>
+<td><strong>Straight</strong></td>
+<td>Found more in <strong>human-made</strong> art because they come off as <strong>mechanistic</strong></td>
+</tr>
+<tr>
+<td><strong>Curved</strong></td>
+<td>Change direction <strong>gently</strong>, no sharp angles; suggest <strong>comfort and ease</strong>; most often relate to the <strong>natural world</strong></td>
+</tr>
+<tr>
+<td><strong>Zigzag</strong></td>
+<td>Alter direction <strong>fast</strong>; create <strong>unrest, turmoil, and movement</strong></td>
+</tr>
+<tr>
+<td><strong>Diagonal</strong></td>
+<td>Give <strong>movement and dynamism</strong> to a composition</td>
+</tr>
+<tr>
+<td><strong>Vertical</strong></td>
+<td>Give <strong>height and strength</strong>; often have a <strong>spiritual</strong> connotation</td>
+</tr>
+<tr>
+<td><strong>Imaginary (implied)</strong></td>
+<td>Invisible but strong; a <strong>line of sight</strong> is a line along which the viewer&#39;s eye travels</td>
+</tr>
+<tr>
+<td><strong>Three-dimensional</strong></td>
+<td>Lines alone create <strong>depth</strong> in a 2D artwork. <strong>Hatching lines</strong> (straight or curved) turn <strong>shape into form using value</strong></td>
+</tr>
+</tbody></table>
+<h3>1.3 Space, Value, Color, Texture in Detail</h3>
+<ul>
+<li><strong>Making distance (space):</strong> <strong>size, perspective, placement</strong>.</li>
+<li><strong>The spotlight (value):</strong> a bigger difference in value means <strong>more contrast</strong>. A <strong>highlight</strong> looks brighter when surrounded by a <strong>dark value</strong>. <strong>Decreasing</strong> contrast makes objects <strong>recede</strong> into the picture plane and draw less attention.</li>
+<li><strong>Focal point:</strong> where you want the <strong>most contrast</strong>, because high contrast automatically draws the viewer&#39;s eye.</li>
+<li><strong>Light (color):</strong> vision is necessary for perceiving color, but it needs a <strong>certain intensity of light</strong> to distinguish different colors.</li>
+<li><strong>Color theory:</strong> helps the artist <strong>mix desired colors from primary colors</strong>. The lecture says it is only a theory and can&#39;t be proven, but it is useful.</li>
+<li><strong>Texture</strong> is recreated through <strong>careful observation</strong>, <strong>light and dark values</strong>, and specific <strong>marks or brushstrokes</strong>.</li>
+</ul>
+<h3>1.4 The 7 Principles of Art</h3>
+<p><strong>Principles of art</strong> = <strong>guidelines</strong> artists use to <strong>organize the elements</strong> of art (line, shape, color, texture, form) into an effective <strong>composition</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Principle</th>
+<th>Meaning</th>
+<th>Artwork</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Balance</strong></td>
+<td><strong>Distribution of visual weight</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Contrast</strong></td>
+<td>The <strong>difference</strong> between visual elements that makes them <strong>stand apart</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Emphasis</strong></td>
+<td>Creates a <strong>focal point</strong>, the area that attracts attention most strongly</td>
+<td><strong>The Gulf Stream</strong> — Winslow Homer</td>
+</tr>
+<tr>
+<td><strong>Movement</strong></td>
+<td><strong>Guides the viewer&#39;s eyes</strong> through the work; can create the <strong>illusion of physical action</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Pattern</strong></td>
+<td><strong>Repetition</strong> of visual elements in a <strong>recognizable arrangement</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Rhythm</strong></td>
+<td><strong>Repetition or variation</strong> that creates <strong>visual flow or tempo</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Proportion</strong></td>
+<td>Size relationship <strong>between parts</strong> of an object, or <strong>parts and the whole</strong></td>
+<td><strong>The Vitruvian Man</strong> — Leonardo da Vinci</td>
+</tr>
+<tr>
+<td><strong>Scale</strong></td>
+<td>Size of an object in relation to a <strong>reference, another object, or the viewer</strong></td>
+<td><strong>The Great Wave off Kanagawa</strong> — Katsushika Hokusai</td>
+</tr>
+<tr>
+<td><strong>Unity</strong></td>
+<td>The sense that the parts <strong>belong together</strong></td>
+<td><strong>Water Lilies</strong> — Claude Monet</td>
+</tr>
+<tr>
+<td><strong>Variety</strong></td>
+<td><strong>Differences</strong> that make the work interesting and <strong>avoid monotony</strong></td>
+<td><strong>The Starry Night</strong> — Vincent van Gogh</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>⚠️ The <strong>7</strong> principles count three pairs as one each: <strong>Rhythm and Pattern</strong>, <strong>Proportion and Scale</strong>, <strong>Unity and Variety</strong>.</p>
+</blockquote>
+<blockquote>
+<p>🔑 <strong>Visual weight</strong> = how much an element attracts attention because of its <strong>size, color, position</strong>, or other visual qualities.</p>
+</blockquote>
+<h3>1.5 The Rule of Thirds</h3>
+<ul>
+<li>A <strong>photography composition technique</strong> that divides an image into a <strong>3 × 3 grid</strong> using <strong>two horizontal and two vertical lines</strong>.</li>
+<li>In the lecture&#39;s example, the subject is along the <strong>top-right grid line</strong>, creating a balanced, appealing composition and drawing attention to the main subject.</li>
+<li><strong>Important parts:</strong> the <strong>grid lines</strong>, the <strong>focus point</strong>, the <strong>Golden Ratio</strong>.</li>
+<li><strong>Fun fact:</strong> the Rule of Thirds and the <strong>Golden Ratio</strong> are related. Both help artists and photographers arrange elements to make a picture more visually appealing.</li>
+</ul>
+<p><a class="jump-link" href="#quiz-part-1">Take the Topic 1 Quiz ↓</a></p>
+<hr>
+<p><a id="part-2" class="jump-anchor"></a></p>
+<h2>TOPIC 2 — SOUL MAKING, APPROPRIATION, IMPROVISATION, READING THE IMAGE, EARLY CIVILIZATION</h2>
+<h3>2.1 Soul Making (Art Making)</h3>
+<ul>
+<li>An <strong>alternative venue for knowing ourselves</strong> and looking into the depths and real meaning of what we are doing in our everyday lives (<strong>Narciso, 2012</strong>).</li>
+<li>The process of <strong>understanding ourselves, our emotions, and our experiences</strong> through art and creativity.</li>
+</ul>
+<p><strong>5 phases, in order:</strong> Seeking → Settling → Surrender → Soul Making → Soaring</p>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>1. Seeking</strong></td>
+<td><strong>Search</strong> for knowledge, purpose, and practices that help us understand ourselves and the world</td>
+</tr>
+<tr>
+<td><strong>2. Settling</strong></td>
+<td><strong>Choose</strong> a meaningful practice or direction and begin to <strong>commit</strong></td>
+</tr>
+<tr>
+<td><strong>3. Surrender</strong></td>
+<td><strong>Accept</strong> struggles, weaknesses, and uncertainties instead of trying to control everything</td>
+</tr>
+<tr>
+<td><strong>4. Soul Making</strong></td>
+<td><strong>Use</strong> experiences, struggles, and creative practices to develop <strong>wisdom, compassion</strong>, and a deeper understanding of life</td>
+</tr>
+<tr>
+<td><strong>5. Soaring</strong></td>
+<td>Experience a greater sense of <strong>freedom, fulfillment, and purpose</strong></td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Crafting Images</strong></td>
+<td><strong>Visual representations</strong> of thoughts, feelings, and experiences through different art forms</td>
+</tr>
+<tr>
+<td><strong>Crafting Stories</strong></td>
+<td>Experiences, values, emotions, and ideas through <strong>storytelling</strong> (words, pictures, music, other creative forms)</td>
+</tr>
+<tr>
+<td><strong>Crafting Instruments</strong></td>
+<td>Creating or using <strong>musical instruments</strong> to express emotions and explore the connection of <strong>music, mind, and soul</strong></td>
+</tr>
+<tr>
+<td><strong>Crafting Movements</strong></td>
+<td>Emotions, experiences, and rhythms of life through <strong>body movements</strong></td>
+</tr>
+<tr>
+<td><strong>Crafting Techniques</strong></td>
+<td>The <strong>methods and creative approaches</strong> artists use to express life experiences and ideas</td>
+</tr>
+</tbody></table>
+<h3>2.2 Appropriation</h3>
+<ul>
+<li>Using <strong>pre-existing objects or images</strong> in art with <strong>little transformation</strong> of the original.</li>
+<li><strong>Recontextualization</strong> helps the artist <strong>comment on the original meaning</strong> and the viewer&#39;s association with the original image or the real thing.</li>
+<li>Started in the <strong>early 1900s</strong>; became popular with <strong>Picasso, Duchamp, and Warhol</strong>. Still discussed because of issues of <strong>originality, respect, and cultural sensitivity</strong>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Period</th>
+<th>What artists did</th>
+<th>Artist and artwork</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Cubism</strong> (early 1900s)</td>
+<td>Put newspaper, printed images, and everyday materials into <strong>collages</strong></td>
+<td><strong>Pablo Picasso</strong> — Bottle of Vieux Marc, Glass, Guitar and Newspaper</td>
+</tr>
+<tr>
+<td><strong>Dada</strong> (1900s)</td>
+<td>The <strong>readymade</strong>: manufactured objects presented as art; challenged definitions of artistic creativity</td>
+<td><strong>Marcel Duchamp</strong> — Fountain (1917)</td>
+</tr>
+<tr>
+<td><strong>Pop Art</strong> (1950s–1960s)</td>
+<td>Reused ads, consumer products, popular culture to explore <strong>mass media and consumerism</strong></td>
+<td><strong>Andy Warhol</strong> — Campbell&#39;s Soup Cans</td>
+</tr>
+<tr>
+<td><strong>Contemporary Appropriation</strong> (1980s)</td>
+<td>Reused existing photographs and artworks to question <strong>originality, authorship, ownership, artistic value</strong></td>
+<td><strong>Sherrie Levine</strong> — After Walker Evans</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>What is taken</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Cultural</strong></td>
+<td>Elements (symbols, clothing, music, hairstyles, language, traditions) of a culture <strong>not your own</strong>, especially without understanding or respect</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Object</strong></td>
+<td><strong>Physical objects</strong>, artifacts, or symbols, often without permission or understanding</td>
+<td><strong>Vierge au Cyprès</strong> (Virgin with Cypress)</td>
+</tr>
+<tr>
+<td><strong>Content</strong></td>
+<td>Cultural stories, symbols, traditions without permission; <strong>non-tangible</strong> works like stories, music, dramatic compositions</td>
+<td><strong>Robert Bringhurst&#39;s</strong> version of <strong>Haida Myths</strong></td>
+</tr>
+<tr>
+<td><strong>Subject</strong></td>
+<td><strong>Portraying or telling stories</strong> about another culture&#39;s experiences, people, or history as an outsider without proper understanding and permission</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Motif</strong></td>
+<td><strong>Influenced</strong> by another culture&#39;s art <strong>without creating works in the same style</strong></td>
+<td><strong>Les Demoiselles d&#39;Avignon</strong> — Picasso</td>
+</tr>
+<tr>
+<td><strong>Style</strong></td>
+<td>Works with <strong>stylistic elements common</strong> in another culture&#39;s works</td>
+<td></td>
+</tr>
+</tbody></table>
+<h3>2.3 Improvisation</h3>
+<ul>
+<li>Creating <strong>new ideas</strong>, or a <strong>new interpretation of existing art</strong>, through <strong>spontaneous action</strong>, without complete prior preparation, using available materials, skills, or opportunities.</li>
+<li>Found in many cultures. Artists may reinterpret established forms, introduce new techniques, or let <strong>unexpected results</strong> influence the work. In performing arts, it often occurs <strong>without a fully scripted performance</strong>.</li>
+<li><strong>Artistic individuality:</strong> decisions may change during the process, so the result may <strong>differ from the original plan</strong>. Unexpected changes in color, shape, movement, rhythm, or performance build the work&#39;s <strong>identity</strong>, introduce <strong>new meanings</strong>, and invite different perspectives.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Process</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>1. Preparation</strong></td>
+<td><strong>Identify</strong> an idea, theme, emotion, or situation; <strong>gather materials</strong></td>
+</tr>
+<tr>
+<td><strong>2. Exploration</strong></td>
+<td><strong>Experiment</strong> with techniques, movements, sounds, or materials</td>
+</tr>
+<tr>
+<td><strong>3. Spontaneous Action</strong></td>
+<td>Decide <strong>in the moment</strong> instead of following a fixed plan</td>
+</tr>
+<tr>
+<td><strong>4. Adaptation</strong></td>
+<td><strong>Respond</strong> to unexpected outcomes, mistakes, or new ideas and incorporate them</td>
+</tr>
+<tr>
+<td><strong>5. Development and Interpretation</strong></td>
+<td><strong>Refine or present</strong> the work; consider how its final form communicates</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Challenge</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Mental Blocks</strong></td>
+<td>Struggling to <strong>generate</strong> new ideas or movements</td>
+</tr>
+<tr>
+<td><strong>Remembering Movements</strong></td>
+<td>Hard to <strong>remember</strong> spontaneous sequences they want to develop</td>
+</tr>
+<tr>
+<td><strong>Organizing Ideas</strong></td>
+<td>Elements may seem <strong>disconnected</strong> and need refinement</td>
+</tr>
+<tr>
+<td><strong>Unexpected Changes</strong></td>
+<td>New ideas lead the work <strong>away from its original direction</strong></td>
+</tr>
+<tr>
+<td><strong>Fear and Self-Doubt</strong></td>
+<td><strong>Worry</strong> about mistakes or judgment limits expression</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Key idea</th>
+<th>Key person</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Contact-Body</strong></td>
+<td><strong>Dance</strong>: physical contact, shared movement, momentum, and changes in balance start spontaneous movement between <strong>two or more people</strong>; spatial awareness, shared rhythm</td>
+<td><strong>Steve Paxton</strong>, developed Contact Improvisation in <strong>1972</strong></td>
+</tr>
+<tr>
+<td><strong>Sound / Musical</strong></td>
+<td>Also <strong>musical extemporization</strong>: inventing melodies, varying rhythms, changing harmonies, responding to musicians. Still relies on <strong>knowledge</strong> of techniques, instruments, structures</td>
+<td><strong>Charlie Parker</strong>, major figure in <strong>bebop jazz</strong> (complex melodies, spontaneous solos)</td>
+</tr>
+<tr>
+<td><strong>Theater</strong></td>
+<td>Actors create <strong>dialogue, actions, characters, plot</strong> without a complete script; needs <strong>active listening, imagination, concentration, cooperation</strong>; may use <strong>audience suggestions</strong></td>
+<td><strong>Viola Spolin</strong>, American theater educator, director, actress, author; created <strong>Theater Games</strong></td>
+</tr>
+<tr>
+<td><strong>Visual Arts</strong></td>
+<td>Spontaneous changes while <strong>painting, drawing, sculpting, combining materials</strong></td>
+<td><strong>Jackson Pollock</strong>, gestural painting, <strong>dripping and pouring</strong> paint</td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>Examples:</strong> a <strong>jazz musician</strong> makes a new melody over a familiar chord progression · actors given a <strong>classroom or marketplace</strong> develop a scene · a <strong>painter</strong> keeps an unexpected pattern instead of removing it.</li>
+</ul>
+<blockquote>
+<p>⚠️ Pollock&#39;s work has improvisational qualities, but <strong>not every aspect of his painting was unplanned</strong>.</p>
+</blockquote>
+<p><strong>Autumn Rhythm (Pollock)</strong></p>
+<ul>
+<li>Does <strong>not</strong> literally depict an autumn landscape. Its <strong>earthy colors and interwoven forms</strong> evoke natural rhythms, movement, and organic complexity.</li>
+<li>Balances <strong>spontaneity with deliberate control</strong>; apparent disorder can contain intricate visual relationships.</li>
+<li>Viewers experience painting as a <strong>record of creative action</strong> rather than an illustration of recognizable objects.</li>
+<li>Helped establish <strong>large-scale abstraction</strong> as a defining achievement of <strong>postwar American art</strong>; challenged ideas about composition, skill, and representation.</li>
+<li><strong>The Metropolitan Museum of Art</strong> acquired it in <strong>1957</strong>, one year after Pollock&#39;s death.</li>
+</ul>
+<h3>2.4 Reading Images: The Three Planes</h3>
+<table>
+<thead>
+<tr>
+<th>Plane</th>
+<th>Focus</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Semiotic</strong></td>
+<td><strong>Signs</strong> and how we interpret their meanings</td>
+</tr>
+<tr>
+<td><strong>Iconic</strong></td>
+<td><strong>Visual appearance</strong> and representational content: objects, people, sceneries, anything the audience <strong>literally sees</strong>. Example: a photograph of a <strong>soldier holding a flag</strong></td>
+</tr>
+<tr>
+<td><strong>Contextual</strong></td>
+<td>The <strong>circumstances around the image</strong>: time, place, audience, and social, historical, political, cultural background. Example: a <strong>political cartoon</strong> read differently in different countries</td>
+</tr>
+</tbody></table>
+<p><strong>Semiotic plane</strong></p>
+<table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Meaning</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Sign</strong></td>
+<td><strong>Anything that creates meaning</strong> or represents something else</td>
+<td>Words, numbers, sounds, photographs, paintings, road signs</td>
+</tr>
+<tr>
+<td><strong>Signifier</strong></td>
+<td>The <strong>physical form</strong> that can be seen, heard, or recognized</td>
+<td>The <strong>shape</strong> of a heart</td>
+</tr>
+<tr>
+<td><strong>Signified</strong></td>
+<td>The <strong>concept or idea</strong> represented by the signifier</td>
+<td><strong>Love</strong> or affection</td>
+</tr>
+<tr>
+<td><strong>Icon</strong></td>
+<td><strong>Resembles</strong> the object it represents</td>
+<td>A drawing of a cat</td>
+</tr>
+<tr>
+<td><strong>Symbol</strong></td>
+<td>Meaning <strong>learned</strong> through culture or common understanding</td>
+<td>A heart symbol representing love</td>
+</tr>
+<tr>
+<td><strong>Index</strong></td>
+<td><strong>Direct connection or evidence</strong></td>
+<td>Footprints: someone may have passed by</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>🔑 Two parts of a sign: <strong>signifier + signified</strong>. Three types of signifier: <strong>icon, symbol, index</strong>.</p>
+</blockquote>
+<p><strong>Iconic plane: what to observe</strong></p>
+<ul>
+<li><strong>Characters:</strong> Who is shown? What are they wearing? What emotions are visible?</li>
+<li><strong>Setting:</strong> Where is it occurring? Indoors or outdoors? Modern or traditional?</li>
+<li><strong>Colors:</strong> <strong>Red</strong> = passion or danger · <strong>Blue</strong> = calm · <strong>Black</strong> = mystery or mourning</li>
+<li><strong>Composition:</strong> Which object is the largest? What is in the center? What catches the eyes first?</li>
+<li><strong>Others:</strong> clothing, camera angles and positions, sizes, lighting, shapes</li>
+</ul>
+<p><strong>Contextual plane: types of context</strong></p>
+<table>
+<thead>
+<tr>
+<th>Context</th>
+<th>Question</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Historical</strong></td>
+<td>What <strong>event</strong> influenced the work?</td>
+<td>Wartime painting reflecting fear and survival</td>
+</tr>
+<tr>
+<td><strong>Cultural</strong></td>
+<td>What <strong>beliefs or traditions</strong> shape the meaning?</td>
+<td>Dragon: <strong>luck</strong> in China, often <strong>danger</strong> in the West</td>
+</tr>
+<tr>
+<td><strong>Social</strong></td>
+<td>What <strong>social issue</strong> does it raise?</td>
+<td>Poverty, gender equality, education, mental health</td>
+</tr>
+<tr>
+<td><strong>Political</strong></td>
+<td>Does it relate to <strong>politics or government</strong>?</td>
+<td>Campaign posters, protest banners, political cartoons</td>
+</tr>
+<tr>
+<td><strong>Personal</strong></td>
+<td><strong>Who made it</strong>, and what shaped them?</td>
+<td>Creator&#39;s background and life experiences</td>
+</tr>
+</tbody></table>
+<h3>2.5 Art in Early Civilization</h3>
+<p>Paintings, sculptures, pottery, architecture, and other works by ancient people to express their <strong>beliefs, culture, daily lives, and understanding of the world</strong>.</p>
+<p><strong>The Stone Age:</strong> a very old period when people made and used tools <strong>mainly out of stone</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Era</th>
+<th>Art</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Paleolithic</strong></td>
+<td>Animals and hunting scenes <strong>deep inside caves</strong>; small stone or bone statues</td>
+<td><strong>Lascaux</strong> Cave Paintings</td>
+</tr>
+<tr>
+<td><strong>Mesolithic</strong></td>
+<td><strong>Outdoor rock walls</strong>; more human figures in <strong>active group scenes</strong>; tools and weapons with simple <strong>geometric patterns</strong></td>
+<td><strong>Bhimbetka</strong> Rock Paintings</td>
+</tr>
+<tr>
+<td><strong>Neolithic</strong></td>
+<td><strong>Farming villages</strong>: decorated pottery, woven textiles; massive stone <strong>monuments</strong></td>
+<td><strong>Stonehenge</strong></td>
+</tr>
+</tbody></table>
+<p><strong>Prehistoric art:</strong> the <strong>earliest form of artistic expression</strong>, before writing systems. Shows how early humans communicated, expressed beliefs, and documented daily life. Mostly found in <strong>caves, rocks, and archaeological sites</strong>.</p>
+<ul>
+<li><strong>Chad&#39;s Prehistoric Rock Art:</strong> <strong>Ennedi Plateau</strong> and <strong>Tibesti Mountains</strong>; spans over <strong>9,000 years</strong>; records the <strong>Sahara&#39;s</strong> change from lush savanna (elephants, cattle) to dry desert (camels, warriors).</li>
+</ul>
+<p><strong>Mesopotamian art:</strong> between the <strong>Tigris and Euphrates</strong>; made to <strong>honor gods, show the power of kings, and decorate temples and palaces</strong>. Sculptures, carvings, pottery, large buildings.</p>
+<ul>
+<li><strong>Ishtar Gate:</strong> gate in <strong>Babylon</strong>; <strong>blue glazed bricks</strong> and animal figures; symbolizes the city&#39;s power and religious beliefs.</li>
+<li><strong>Lamassu:</strong> celestial being and <strong>protective guardian</strong> of palaces and city gates; a winged bull or lion with a human head. <strong>Human head = intelligence · bull&#39;s body = strength · eagle&#39;s wings = freedom</strong>.</li>
+</ul>
+<p><strong>Ancient Egyptian art:</strong> <strong>Old, Middle, and New Kingdoms</strong>; <strong>anonymous royal craftsmen</strong>; tombs, temples, statues of gods and pharaohs. Strict conventions: <strong>registers, hierarchy of scale, composite view</strong>. Served <strong>religion, kingship, and the afterlife</strong>.</p>
+<ul>
+<li><strong>Great Pyramid of Giza:</strong> the Pyramids of Giza are <strong>royal tombs</strong> on a rocky plateau on the <strong>west bank of the Nile</strong> near <strong>Cairo</strong>; <strong>Old Kingdom</strong>, around <strong>2600–2500 BCE</strong>.</li>
+<li><strong>Narmer Palette:</strong> <strong>5,000-year-old</strong> ceremonial stone tablet; records the <strong>unification of Upper and Lower Egypt</strong> under <strong>King Narmer</strong>.</li>
+<li><strong>Bust of Queen Nefertiti:</strong> <strong>3,300-year-old</strong> painted <strong>stucco-coated limestone</strong> portrait; Great Royal Wife of Pharaoh <strong>Akhenaten</strong>.</li>
+<li><strong>Tutankhamun&#39;s Funerary Mask:</strong> <strong>hammered gold</strong> sheets inlaid with semi-precious stones and colored glass; <strong>54 cm</strong> (21.3 in), about <strong>10.23 kg</strong> (22.5 lb).</li>
+</ul>
+<p><strong>Ancient Greek art:</strong> <strong>beauty, balance, proportion, realistic human body</strong>; humans, mythology, gods, heroes, everyday life; around <strong>900–31 BCE</strong>.</p>
+<ul>
+<li><strong>Discobolus:</strong> athlete <strong>preparing to throw a discus</strong>; shows interest in anatomy, physical movement, and the <strong>ideal human form</strong>.</li>
+<li><strong>Parthenon:</strong> <strong>marble temple</strong> in <strong>Athens</strong> dedicated to <strong>Athena</strong> (goddess of <strong>wisdom and warfare</strong>); <strong>Doric columns</strong>, symmetrical proportions, detailed sculptures; still influences modern architecture.</li>
+</ul>
+<p><strong>Ancient Chinese art:</strong> more than decorative; served <strong>religious, political, social, and practical</strong> purposes. Showed <strong>respect for ancestors</strong>, beliefs about the <strong>afterlife</strong>, and <strong>authority of rulers</strong>, and preserved traditions. Forms: <strong>bronze casting, jade carving, sculpture, painting, calligraphy, music</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Period</th>
+<th>Date</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Neolithic</strong></td>
+<td>c. 6000–1750 BCE</td>
+</tr>
+<tr>
+<td><strong>Shang</strong></td>
+<td>c. 1600–1046 BCE</td>
+</tr>
+<tr>
+<td><strong>Zhou</strong></td>
+<td>c. 1046–256 BCE</td>
+</tr>
+<tr>
+<td><strong>Qin</strong></td>
+<td>221–206 BCE</td>
+</tr>
+<tr>
+<td><strong>Han</strong></td>
+<td>206 BCE–220 CE</td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>Bronze Ritual Vessels:</strong> used in <strong>religious ceremonies and offerings to ancestors</strong>; sophisticated <strong>bronze casting</strong>; <strong>animal motifs, dragons, birds, geometric patterns</strong>; reflect religious beliefs, respect for ancestors, <strong>social hierarchy</strong>, and rulers&#39; authority.</li>
+</ul>
+<p><a class="jump-link" href="#quiz-part-2">Take the Topic 2 Quiz ↓</a></p>
+<hr>
+<p><a id="part-3" class="jump-anchor"></a></p>
+<h2>TOPIC 3 — ART IN EMERGING EUROPE</h2>
+<h3>3.1 Overview</h3>
+<ul>
+<li>European art developed through periods reflecting changes in <strong>religion, politics, philosophy, science, and society</strong>.</li>
+<li>Paintings are a <strong>visual record</strong> of the cultural and historical landscapes they came from.</li>
+<li>Movements introduced <strong>new styles and techniques</strong>; artists explored <strong>human emotion, beauty, power, and everyday life</strong>.</li>
+<li><strong>Museums and galleries</strong> conserve and display these works for public education and enjoyment.</li>
+<li><strong>Featured artworks:</strong> <strong>The Last Supper</strong> (c. 1495–1498), <strong>Leonardo da Vinci</strong>, Italy · <strong>Girl with a Pearl Earring</strong> (1665), <strong>Johannes Vermeer</strong></li>
+</ul>
+<h3>3.2 Classical Foundations (Classical Antiquity)</h3>
+<table>
+<thead>
+<tr>
+<th>Ancient Greece</th>
+<th>Ancient Rome</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Ideal beauty</strong> and human proportions</td>
+<td><strong>Arches, domes, and columns</strong></td>
+</tr>
+<tr>
+<td><strong>Balance and harmony</strong></td>
+<td><strong>Realistic portraits</strong></td>
+</tr>
+<tr>
+<td><strong>Mythology</strong> and classical sculpture</td>
+<td><strong>Monumental architecture</strong> (inscription: M. AGRIPPA L. F. COS. TERTIVM FECIT)</td>
+</tr>
+</tbody></table>
+<h3>3.3 The 7 Movements</h3>
+<blockquote>
+<p>🔑 In order: <strong>Renaissance → Mannerism → Baroque → Rococo → Neoclassicism → Romanticism → Realism</strong></p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>Movement</th>
+<th>Timeline</th>
+<th>Key focus</th>
+<th>Featured masterpiece</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Renaissance</strong></td>
+<td>14th–16th c., <strong>Florence</strong></td>
+<td>Balance, realism, humanism</td>
+<td><strong>Mona Lisa</strong> (1503–1506) — Leonardo da Vinci</td>
+</tr>
+<tr>
+<td><strong>Mannerism</strong></td>
+<td>c. 1520–1600, <strong>Florence</strong></td>
+<td>Stylization, unusual proportions</td>
+<td><strong>Madonna with the Long Neck</strong> (1535–1540) — Parmigianino</td>
+</tr>
+<tr>
+<td><strong>Baroque</strong></td>
+<td>c. 1600–1750</td>
+<td>Drama, movement, emotion</td>
+<td><strong>The Calling of Saint Matthew</strong> (1599–1600) — Caravaggio</td>
+</tr>
+<tr>
+<td><strong>Rococo</strong></td>
+<td>Early to mid-18th c.</td>
+<td>Elegance, playfulness, decoration</td>
+<td><strong>The Swing</strong> — Jean-Honoré Fragonard</td>
+</tr>
+<tr>
+<td><strong>Neoclassicism</strong></td>
+<td>Mid-18th to early 19th c.</td>
+<td>Discipline, order, classical ideals</td>
+<td><strong>Oath of the Horatii</strong> — Jacques-Louis David</td>
+</tr>
+<tr>
+<td><strong>Romanticism</strong></td>
+<td>Late 18th to mid-19th c.</td>
+<td>Emotion, imagination, freedom</td>
+<td><strong>Liberty Leading the People</strong> — Eugène Delacroix</td>
+</tr>
+<tr>
+<td><strong>Realism</strong></td>
+<td>Mid-19th c.</td>
+<td>Ordinary people, real life</td>
+<td><strong>The Gleaners</strong> — Jean-François Millet</td>
+</tr>
+</tbody></table>
+<h3>3.4 What Each Movement Looks Like</h3>
+<ul>
+<li><strong>Renaissance</strong> (&quot;<strong>rebirth</strong>&quot;): renewed interest in <strong>classical Greek and Roman knowledge, humanism, scientific discovery</strong>. Realistic figures and proportions; <strong>perspective and depth</strong>; balance, harmony, symmetry; interest in human potential and nature. <strong>Early</strong> (14th–15th c.) and <strong>High</strong> (late 15th to early 16th c.).</li>
+<li><strong>Mannerism</strong>: emerged during the High Renaissance and <strong>moved away from its balanced, natural style</strong>. <strong>Elongated figures</strong>; unusual poses and proportions; complex compositions; <strong>artificial colors</strong> and dramatic effects.</li>
+<li><strong>Baroque</strong>: drama, movement, emotion, <strong>grandeur</strong>; used by the <strong>Catholic Church and European rulers</strong> to communicate devotion and power. Dramatic light and shadow (<strong>chiaroscuro / tenebrism</strong>); strong emotions; action; rich details, <strong>theatrical</strong> compositions.</li>
+<li><strong>Rococo</strong>: theme <strong>elegance, lightness, whimsy</strong>; developed from Baroque but <strong>lighter, more playful, decorative</strong>. <strong>Pastel colors</strong>, delicate details; curved lines; romantic, playful themes; <strong>leisure and aristocratic life</strong>.</li>
+<li><strong>Neoclassicism</strong>: revived <strong>ancient Greece and Rome</strong> as a <strong>response to Rococo</strong>. Simplicity, discipline, order, symmetry, <strong>civic duty, moral values</strong>. Clear lines, balanced compositions; calm, controlled figures; classical subjects and architecture; <strong>patriotism and sacrifice</strong>.</li>
+<li><strong>Romanticism</strong>: emotion, imagination, <strong>individuality, power of nature</strong>; unlike Neoclassicism&#39;s reason and order. Intense, dramatic scenes; powerful landscapes; <strong>freedom and revolution</strong>; personal experience.</li>
+<li><strong>Realism</strong>: <strong>everyday life and ordinary people</strong> as they appeared. <strong>Workers, peasants</strong>, common social experiences; <strong>social issues</strong>; less emphasis on <strong>idealized heroes or fantasy</strong>.</li>
+</ul>
+<h3>3.5 Masters and Their Titles</h3>
+<table>
+<thead>
+<tr>
+<th>Movement</th>
+<th>Artist</th>
+<th>Title</th>
+<th>Famous artwork</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Renaissance</td>
+<td><strong>Leonardo da Vinci</strong></td>
+<td>The Polymath</td>
+<td>Mona Lisa</td>
+</tr>
+<tr>
+<td>Renaissance</td>
+<td><strong>Michelangelo</strong></td>
+<td>The Master Sculptor</td>
+<td>The Creation of Adam</td>
+</tr>
+<tr>
+<td>Renaissance</td>
+<td><strong>Raphael</strong></td>
+<td>The Master of Harmony</td>
+<td>The School of Athens</td>
+</tr>
+<tr>
+<td>Mannerism</td>
+<td><strong>Parmigianino</strong></td>
+<td>The Master of Elegance</td>
+<td>Madonna with the Long Neck</td>
+</tr>
+<tr>
+<td>Mannerism</td>
+<td><strong>Pontormo</strong></td>
+<td>The Master of Color and Emotion</td>
+<td>The Deposition from the Cross</td>
+</tr>
+<tr>
+<td>Mannerism</td>
+<td><strong>El Greco</strong></td>
+<td>The Master of Spiritual Drama</td>
+<td>The Burial of the Count of Orgaz</td>
+</tr>
+</tbody></table>
+<p><a class="jump-link" href="#quiz-part-3">Take the Topic 3 Quiz ↓</a></p>
+<hr>
+<p><a id="part-4" class="jump-anchor"></a></p>
+<h2>TOPIC 4 — MODERN ART: POST-IMPRESSIONISM TO DADAISM</h2>
+<h3>4.1 The 10 Movements and Their Exhibits</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Movement</th>
+<th>Exhibit</th>
+<th>Artist</th>
+<th>Year</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>I</td>
+<td><strong>Post-Impressionism</strong></td>
+<td>Starry Night</td>
+<td>Vincent van Gogh</td>
+<td>1889</td>
+</tr>
+<tr>
+<td>II</td>
+<td><strong>Neo-Impressionism</strong></td>
+<td>A Sunday on La Grande Jatte</td>
+<td>Georges Seurat</td>
+<td>1884 (begun; finished 1886)</td>
+</tr>
+<tr>
+<td>III</td>
+<td><strong>Symbolism</strong></td>
+<td>The Guardian Spirit of the Waters</td>
+<td>Odilon Redon</td>
+<td>1878</td>
+</tr>
+<tr>
+<td>III</td>
+<td><strong>Symbolism</strong></td>
+<td>The Crying Spider</td>
+<td>Odilon Redon</td>
+<td>1881</td>
+</tr>
+<tr>
+<td>IV</td>
+<td><strong>Art Nouveau</strong></td>
+<td>Paris Subway Entrance / Porte Dauphine</td>
+<td>Hector Guimard</td>
+<td>1900</td>
+</tr>
+<tr>
+<td>V</td>
+<td><strong>Fauvism</strong></td>
+<td>Open Window, Collioure</td>
+<td>Henri Matisse</td>
+<td>1905</td>
+</tr>
+<tr>
+<td>VI</td>
+<td><strong>Expressionism</strong></td>
+<td>The Scream</td>
+<td>Edvard Munch</td>
+<td>1893</td>
+</tr>
+<tr>
+<td>VII</td>
+<td><strong>Cubism</strong></td>
+<td>Guitar</td>
+<td>Pablo Picasso</td>
+<td>Around 1920</td>
+</tr>
+<tr>
+<td>VIII</td>
+<td><strong>Futurism</strong></td>
+<td>Dynamism of a Dog on a Leash</td>
+<td>Giacomo Balla</td>
+<td>1912</td>
+</tr>
+<tr>
+<td>IX</td>
+<td><strong>Surrealism</strong></td>
+<td>The Disintegration of the Persistence of Memory</td>
+<td>Salvador Dalí</td>
+<td>1954</td>
+</tr>
+<tr>
+<td>X</td>
+<td><strong>Dadaism</strong></td>
+<td>The Art Critic</td>
+<td>Raoul Hausmann</td>
+<td>1919–1920</td>
+</tr>
+</tbody></table>
+<h3>4.2 Post-Impressionism</h3>
+<ul>
+<li>Originated in the <strong>waning years of the 19th century</strong>; a <strong>necessary precursor</strong> to the movements under the <strong>Modernist umbrella</strong>.</li>
+<li><strong>Bright and fantastic colors:</strong> color chosen for <strong>feeling and impact</strong>, not accuracy.</li>
+<li><strong>Short brushstrokes:</strong> quick, visible marks that give the surface <strong>rhythm and energy</strong>.</li>
+<li><strong>Starry Night:</strong> swirling, emotional brushwork and non-literal colors turn a night sky into a <strong>feeling</strong>.</li>
+</ul>
+<h3>4.3 Neo-Impressionism</h3>
+<ul>
+<li>Founded by <strong>Georges Seurat and Paul Signac</strong> as a <strong>direct response to Impressionism</strong>.</li>
+<li><strong>Painting as science: optics over spontaneity.</strong> Systematic calculation and scientific rules about <strong>optics</strong> make a highly <strong>structured composition</strong> with predetermined visual effects.</li>
+<li><strong>No mixing color:</strong> tiny, separate dots sit side by side.</li>
+<li><strong>Optical mixing:</strong> from a distance, the <strong>viewer&#39;s eye</strong> mixes the colors instead of the paintbrush. Up close: separate dots. From far away: orange.</li>
+<li><strong>Pointillism:</strong> the practice of <strong>applying small strokes or dots</strong> so that from a distance they visually blend.</li>
+<li><strong>Divisionism:</strong> the practice of <strong>separating color</strong> into individual dots or strokes of pigment.</li>
+<li><strong>A Sunday on La Grande Jatte:</strong> the ultimate shift from spontaneous brushwork to <strong>structured, scientific dot application</strong>.</li>
+</ul>
+<h3>4.4 Symbolism</h3>
+<p>A <strong>visual language</strong> that conveys complex <strong>ideas, emotions, and narratives</strong> beyond literal representation.</p>
+<table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Visual language</strong></td>
+<td>Communicating through <strong>imagery</strong> rather than text or speech</td>
+</tr>
+<tr>
+<td><strong>Literal representation</strong></td>
+<td>Reality <strong>exactly as it appears</strong>, no hidden meaning</td>
+</tr>
+<tr>
+<td><strong>Layers of interpretation</strong></td>
+<td><strong>Multiple depths of meaning</strong> in a single piece</td>
+</tr>
+<tr>
+<td><strong>Connotations / associations</strong></td>
+<td><strong>Cultural or emotional meanings</strong> connected to a symbol</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Meaning</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Universal</strong></td>
+<td>Understood across <strong>most cultures and eras</strong></td>
+<td>Skull = mortality · Dove = peace</td>
+</tr>
+<tr>
+<td><strong>Cultural</strong></td>
+<td>Specific to a <strong>group, history, or tradition</strong></td>
+<td>Dragon = <strong>imperial power</strong> in China</td>
+</tr>
+<tr>
+<td><strong>Color</strong></td>
+<td>Hues that evoke <strong>moods, emotions, mental states</strong></td>
+<td>Blue = <strong>grief, sadness, isolation</strong></td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>The Guardian Spirit of the Waters:</strong> a <strong>giant floating head</strong> hovers over a <strong>tiny boat</strong>; creepy, surreal nightmare imagery and symbolic mood.</li>
+<li><strong>The Crying Spider:</strong> a spider with a <strong>weeping human face</strong>; carries emotion and hidden meaning, not a literal record.</li>
+</ul>
+<h3>4.5 Art Nouveau</h3>
+<ul>
+<li>International <strong>design movement</strong>, <strong>1890–1910</strong>, across <strong>Europe and the United States</strong>. Created as a brand-new style to <strong>reject copying past historical art</strong>.</li>
+<li><strong>United fine art and decorative design:</strong> architecture, jewelry, glasswork, posters.</li>
+<li><strong>Key characteristic:</strong> the <strong>wavy, asymmetrical, organic line</strong>, inspired by <strong>flower stems, vines, insect wings</strong>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Historical imitation</strong></td>
+<td>19th-century tendency to <strong>copy past styles</strong> (Renaissance, Gothic) instead of inventing</td>
+</tr>
+<tr>
+<td><strong>Organic lines</strong></td>
+<td><strong>Continuous, flowing curves</strong> that mimic nature&#39;s fluid, irregular shapes</td>
+</tr>
+<tr>
+<td><strong>Asymmetrical line</strong></td>
+<td>Curved design <strong>uneven on both sides</strong>; avoids geometric symmetry to feel alive</td>
+</tr>
+<tr>
+<td><strong>Les Vingt</strong></td>
+<td>Progressive group of <strong>twenty Belgian artists</strong>, among the first described as &quot;Art Nouveau&quot;</td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>Porte Dauphine:</strong> street-level archways of <strong>green cast iron and glass</strong> that look like living vines, flower buds, and insect wings sprouting from the sidewalk.</li>
+</ul>
+<h3>4.6 Fauvism</h3>
+<ul>
+<li>Revolutionary <strong>avant-garde</strong> movement at the <strong>beginning of the 20th century</strong>. <strong>Evolved from Impressionism</strong> (landscapes, still-lifes) but added a heightened sense of <strong>emotionalism</strong>.</li>
+<li>Raw, expressive, <strong>non-naturalistic</strong> techniques shocked early audiences and <strong>paved the way for Cubism</strong>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Fauves (&quot;Wild Beasts&quot;)</strong></td>
+<td>Mocking nickname by critic <strong>Louis Vauxcelles</strong> for their wild, raw, aggressive styles</td>
+</tr>
+<tr>
+<td><strong>Non-naturalistic depictions</strong></td>
+<td>Colors and shapes that <strong>don&#39;t match real life</strong> (green face, bright yellow sky)</td>
+</tr>
+<tr>
+<td><strong>Vivid colors straight from tubes</strong></td>
+<td>Intense, <strong>unmixed, pure paint</strong> directly on canvas</td>
+</tr>
+<tr>
+<td><strong>Crude and blatant brushstrokes</strong></td>
+<td>Rough, textured, obvious marks showing the <strong>movement of the artist&#39;s hand</strong></td>
+</tr>
+<tr>
+<td><strong>Emotionalism</strong></td>
+<td>Prioritizing <strong>intense internal feelings and moods</strong> over realistic details</td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>Open Window, Collioure:</strong> <strong>coral, peacock blue, fuchsia, green</strong> walls and shutters in loose, visible strokes. Color follows <strong>emotion</strong>. Works like this earned <strong>Matisse</strong> the name &quot;fauve.&quot;</li>
+</ul>
+<h3>4.7 Expressionism</h3>
+<ul>
+<li>Late <strong>19th and early 20th centuries</strong>; artists stop painting the real world accurately and show their deepest <strong>emotions, fears, and inner states of mind</strong>.</li>
+<li><strong>Distortion and exaggeration:</strong> twisting shapes and lines so they look unnatural.</li>
+<li><strong>Intense, clashing colors:</strong> harsh hues that trigger strong emotional reactions.</li>
+<li><strong>Rough, sharp brushwork:</strong> jagged, chaotic marks.</li>
+<li><strong>The Scream:</strong> <strong>blood-red</strong> wavy sky; <strong>melting, bone-like</strong> figure; a modern <strong>panic attack</strong> and overwhelming anxiety.</li>
+</ul>
+<h3>4.8 Cubism</h3>
+<ul>
+<li>Pioneered by <strong>Pablo Picasso and Georges Braque</strong>, around <strong>1907–1908</strong>.</li>
+<li>Rejected <strong>traditional perspective</strong> to highlight the <strong>flat dimensionality of the canvas</strong>. Shattered objects into <strong>geometric fragments</strong> shown from <strong>multiple conflicting vantage points at the same time</strong>.</li>
+<li><strong>A guitar, two ways:</strong> the <strong>old (realistic) way</strong> paints from one chair, one viewpoint, front only. The <strong>Cubist way</strong> walks around it (front, side profile, soundhole from above) and smashes all views <strong>flat onto one canvas</strong>.</li>
+<li><strong>Guitar:</strong> strings from the front, a soundhole, and body shapes that don&#39;t match one single viewpoint.</li>
+</ul>
+<h3>4.9 Futurism</h3>
+<ul>
+<li>Controversial movement launched in <strong>1909</strong> by <strong>Filippo Marinetti</strong>; rejected past traditions to glorify <strong>speed, technology, innovation, machines</strong>.</li>
+<li><strong>Style:</strong> <strong>Cubism&#39;s fractured shapes + Fauvism&#39;s bright colors</strong> to show rapid, dynamic movement.</li>
+<li><strong>Literature:</strong> stripped poems of <strong>adjectives and adverbs</strong>, using only <strong>action verbs and math symbols</strong> to sound bold and loud.</li>
+<li><strong>Dark ideology:</strong> openly glorified <strong>war and misogyny</strong>; saw combat as a <strong>cleansing agent</strong>.</li>
+<li><strong>Decline:</strong> lost momentum after the devastation of <strong>World War I</strong>.</li>
+<li><strong>Dynamism of a Dog on a Leash:</strong> the dog&#39;s <strong>legs and tail</strong> and the owner&#39;s <strong>feet</strong> blur and multiply to capture rapid movement.</li>
+</ul>
+<h3>4.10 Surrealism</h3>
+<ul>
+<li>Launched in <strong>1924</strong> by poet <strong>André Breton&#39;s</strong> &quot;<strong>Surrealist Manifesto</strong>.&quot;</li>
+<li>Influenced by <strong>Sigmund Freud&#39;s psychoanalysis</strong> and <strong>Dadaist absurdity</strong>.</li>
+<li>Merges <strong>dreams and subconscious thoughts</strong> with everyday reality into an &quot;<strong>absolute reality</strong>&quot; (<strong>surreality</strong>).</li>
+<li>Famous for bizarre, visceral paintings, but spanned <strong>literature, sculpture, and film</strong>. <strong>Strict internal leadership</strong> caused members to splinter into new art forms.</li>
+<li><strong>On your phone:</strong> <strong>AI image generators and face filters</strong> (Midjourney, ChatGPT, Snapchat, TikTok), like &quot;a cat made of pizza flying through space.&quot; Surreal because it <strong>merges completely unrelated things</strong>.</li>
+<li><strong>The Disintegration of the Persistence of Memory:</strong> <strong>melting watches, a floating fish, a grid of blocks</strong> collide in one dream landscape.</li>
+</ul>
+<h3>4.11 Dadaism</h3>
+<ul>
+<li>International <strong>anti-art</strong> movement born from the <strong>grief and chaos of World War I</strong>.</li>
+<li><strong>No shared visual style</strong>; united by opposition to <strong>rational thought</strong>, which they blamed for corrupt politics and war.</li>
+<li>Used <strong>absurdity, mockery, and public antics</strong> to shock the elite art establishment and protest oppressive forces (like the early Nazi party). <strong>Anything could be art if an artist chose it.</strong></li>
+<li><strong>Goal:</strong> art as a <strong>weapon</strong> to criticize society, mock elitism, and destroy traditional, rational rules.</li>
+<li><strong>In your feed:</strong> <strong>internet memes</strong>. Dadaists cut up magazines and newspapers and pasted them randomly (<strong>photomontage</strong>) to mock corrupt politicians and serious galleries.</li>
+<li><strong>The Art Critic:</strong> photomontage of cut-up paper, faces, and print mocking a <strong>suited art critic</strong>, with a <strong>banknote behind his neck</strong>.</li>
+</ul>
+<p><a class="jump-link" href="#quiz-part-4">Take the Topic 4 Quiz ↓</a></p>
+<hr>
+<p><a id="part-5" class="jump-anchor"></a></p>
+<h2>TOPIC 5 — CONTEMPORARY ARTS</h2>
+<h3>5.1 Introduction</h3>
+<ul>
+<li>Explores <strong>beyond normal culture, beliefs, traditions, and historical events</strong>, resulting in the <strong>continuous evolution of visual expression</strong> across civilizations.</li>
+<li>Reflects <strong>modern societies</strong>, challenges traditional boundaries, and introduces innovative <strong>mediums, philosophies, and visual experiences</strong>.</li>
+</ul>
+<h3>5.2 Movements and Key Figures</h3>
+<table>
+<thead>
+<tr>
+<th>Movement</th>
+<th>Artist</th>
+<th>Artwork</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>(Abstract) Expressionism</strong></td>
+<td>Jackson Pollock</td>
+<td>Autumn Rhythm (Number 30)</td>
+</tr>
+<tr>
+<td><strong>(Abstract) Expressionism</strong></td>
+<td>Willem de Kooning</td>
+<td>Woman I</td>
+</tr>
+<tr>
+<td><strong>Optical Art</strong></td>
+<td>Victor Vasarely</td>
+<td>Zebra</td>
+</tr>
+<tr>
+<td><strong>Optical Art</strong></td>
+<td>Bridget Riley</td>
+<td>Current</td>
+</tr>
+<tr>
+<td><strong>Pop Art</strong></td>
+<td>Andy Warhol</td>
+<td>Marilyn Diptych</td>
+</tr>
+<tr>
+<td><strong>Pop Art</strong></td>
+<td>Roy Lichtenstein</td>
+<td>Whaam!</td>
+</tr>
+<tr>
+<td><strong>Pop Art</strong></td>
+<td>Claes Oldenburg</td>
+<td>Clothespin</td>
+</tr>
+<tr>
+<td><strong>Photorealism</strong></td>
+<td>Chuck Close</td>
+<td>Big Self-Portrait</td>
+</tr>
+<tr>
+<td><strong>Photorealism</strong></td>
+<td>Richard Estes</td>
+<td>People&#39;s Flowers</td>
+</tr>
+<tr>
+<td><strong>Photorealism</strong></td>
+<td>Tom Blackwell</td>
+<td>Black Harley, Late Afternoon</td>
+</tr>
+<tr>
+<td><strong>Minimalism</strong></td>
+<td>Donald Judd</td>
+<td>The Stack</td>
+</tr>
+<tr>
+<td><strong>Minimalism</strong></td>
+<td>Frank Stella</td>
+<td>The Marriage of Reason and Squalor</td>
+</tr>
+<tr>
+<td><strong>Conceptual Art</strong></td>
+<td>Sol LeWitt</td>
+<td>Wall Drawing #65</td>
+</tr>
+<tr>
+<td><strong>Conceptual Art</strong></td>
+<td>Joseph Kosuth</td>
+<td>One and Three Chairs</td>
+</tr>
+<tr>
+<td><strong>Installation Art</strong></td>
+<td>Yayoi Kusama</td>
+<td>Infinity Mirrored Room: The Souls of Millions of Light Years Away</td>
+</tr>
+<tr>
+<td><strong>Installation Art</strong></td>
+<td>Anish Kapoor</td>
+<td>Cloud Gate</td>
+</tr>
+<tr>
+<td><strong>Installation Art</strong></td>
+<td>Olafur Eliasson</td>
+<td>The Weather Project</td>
+</tr>
+</tbody></table>
+<h3>5.3 What Each Movement Means</h3>
+<ul>
+<li><strong>Expressionism (Abstract Expressionism):</strong> per the lecture, emerged primarily in <strong>Germany and Austria</strong> in the <strong>early 20th century</strong>. <strong>Rejects objective realism</strong> for a deeply <strong>subjective, emotionally charged</strong> perspective; <strong>distorts reality</strong> to reflect internal <strong>anxiety, isolation, passion, or existential dread</strong>. (See <strong>Check These</strong>.)</li>
+<li><strong>Optical Art (Op Art):</strong> <strong>tricks the eyes and brain</strong> into seeing something different from reality. Shapes, patterns, colors, lines, and contrasting designs appear to <strong>move, change size, or have depth</strong> though flat and stationary. Shows <strong>how the brain interprets visual information</strong>. <strong>1950s to 1960s</strong>, Europe and the United States.</li>
+<li><strong>Pop Art:</strong> emerged <strong>mid-to-late 1950s</strong> in <strong>Great Britain and the United States</strong>, peaked in the <strong>1960s</strong>. Challenged traditional fine art with <strong>popular and mass culture</strong>: advertising, comic books, celebrity portraits, product packaging, household goods.</li>
+<li><strong>Photorealism (Superrealism):</strong> the artist studies a <strong>photograph</strong> and recreates it as closely as possible in <strong>oil paint, acrylic, charcoal, or pencil</strong>. Goal: nearly <strong>indistinguishable from a high-resolution photograph</strong>. <strong>Late 1960s</strong>, United States and Europe; a <strong>counter-reaction to Abstract Expressionism</strong> (free, gestural brushwork), alongside Pop Art and Minimalism. New York art dealer <strong>Louis K. Meisel</strong> coined the term in <strong>1969</strong>.</li>
+<li><strong>Minimalism:</strong> strips away <strong>narrative, emotion, and decorative clutter</strong> to focus on <strong>shape, color, line, and material</strong>. &quot;<strong>What you see is what you see.</strong>&quot;</li>
+<li><strong>Conceptual Art:</strong> the <strong>idea or concept</strong> matters most, rather than the object, craftsmanship, or beauty. &quot;<strong>The idea becomes a machine that makes the art.</strong>&quot; — <strong>Sol LeWitt</strong></li>
+<li><strong>Installation Art:</strong> popular in the <strong>1960s</strong>; turns <strong>entire rooms or spaces</strong> into artworks using <strong>lights, mirrors, sounds, everyday objects</strong>. Viewers can <strong>enter, explore, and interact</strong> with the space.</li>
+</ul>
+<blockquote>
+<p><strong>Summary:</strong> each movement transforms visual culture through groundbreaking techniques, creativity, and new ways of engaging viewers.</p>
+</blockquote>
+<p><a class="jump-link" href="#quiz-part-5">Take the Topic 5 Quiz ↓</a></p>
+<hr>
+<p><a id="part-6" class="jump-anchor"></a></p>
+<h2>TOPIC 6 — ART IN ASIA</h2>
+<h3>6.1 What Is Art in Asia?</h3>
+<p>Asian art represents different cultures and is used for <strong>worship, daily life, political power, and personal expression</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Country</th>
+<th>Shaped by</th>
+<th>Known for</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>India</strong></td>
+<td><strong>Hinduism, Buddhism, Islam</strong>, long history</td>
+<td>Temple sculptures, paintings, textiles, architecture, religious art</td>
+</tr>
+<tr>
+<td><strong>China</strong></td>
+<td><strong>Confucianism, Daoism, Buddhism</strong></td>
+<td>Calligraphy, ink painting, ceramics, landscape art, architecture</td>
+</tr>
+<tr>
+<td><strong>Japan</strong></td>
+<td><strong>Buddhism, Shinto</strong>, Chinese and Korean traditions, imperial court, urban society</td>
+<td>Ukiyo-e, ink painting, ceramics, origami, flower arrangement, sculpture, architecture</td>
+</tr>
+<tr>
+<td><strong>Korea</strong></td>
+<td><strong>Buddhist, Confucian, royal, scholarly, folk</strong> traditions</td>
+<td>Celadon, white porcelain, landscape painting, folk art, sculpture, colorful architectural patterns</td>
+</tr>
+<tr>
+<td><strong>Philippines</strong></td>
+<td><strong>Indigenous</strong> traditions; <strong>Spanish, American, modern</strong> history</td>
+<td>Weaving, woodcarving, pottery, painting, architecture, religious art, Filipino identity</td>
+</tr>
+</tbody></table>
+<h3>6.2 India</h3>
+<ul>
+<li>Paintings and carvings tell <strong>sacred stories</strong>. <strong>Gestures and held objects</strong> show which <strong>deity</strong> is represented. Materials: <strong>stone, bronze, pigments, cloth</strong>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Artwork</th>
+<th>Maker</th>
+<th>Date</th>
+<th>Materials</th>
+<th>Significance</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Taj Mahal</strong></td>
+<td>Commissioned by <strong>Shah Jahan</strong></td>
+<td>1632–1648; complex completed <strong>1653</strong></td>
+<td>Marble and stone inlay</td>
+<td><strong>Love, remembrance, Mughal craftsmanship</strong></td>
+</tr>
+<tr>
+<td><strong>Ajanta: Padmapani</strong></td>
+<td>Unknown</td>
+<td>Around <strong>5th c. CE</strong></td>
+<td>Pigments on prepared walls</td>
+<td><strong>Buddhist compassion</strong>, narrative painting</td>
+</tr>
+<tr>
+<td><strong>Shiva as Lord of Dance</strong></td>
+<td>Unknown</td>
+<td>Late <strong>11th c.</strong> (<strong>Chola</strong> period)</td>
+<td><strong>Copper alloy</strong></td>
+<td>Dance = <strong>creation, destruction, spiritual release</strong></td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>Background:</strong> diverse communities, royal courts, religions. <strong>Early Buddhist</strong> art: monuments, sculptures, murals. <strong>Hindu</strong> traditions: temple architecture, bronze sculpture. <strong>Mughal courts</strong>: painting and <strong>Indo-Islamic architecture</strong>.</li>
+</ul>
+<h3>6.3 China</h3>
+<ul>
+<li><strong>Calligraphy:</strong> expressive writing made through <strong>controlled brushstrokes</strong>.</li>
+<li><strong>Ink painting:</strong> <strong>line, tone, and open space</strong> suggest a scene. Some combine images with <strong>poetry and calligraphy</strong>.</li>
+<li><strong>Porcelain:</strong> a <strong>hard ceramic fired at high temperature</strong>. Other forms: <strong>silk handscrolls</strong>, sculpture, <strong>timber architecture</strong>, ceramics.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Artwork</th>
+<th>Maker</th>
+<th>Date</th>
+<th>Materials</th>
+<th>Significance</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Terracotta Army</strong></td>
+<td>Imperial workshops</td>
+<td>Late <strong>3rd c. BCE</strong></td>
+<td><strong>Fired clay</strong></td>
+<td><strong>Qin Shi Huang&#39;s</strong> power and protection in the afterlife</td>
+</tr>
+<tr>
+<td><strong>Qingming Festival River Detail</strong></td>
+<td><strong>Zhang Zeduan</strong></td>
+<td>Early <strong>12th c.</strong></td>
+<td>Ink and light color on <strong>silk</strong></td>
+<td>Transport, trade, urban life</td>
+</tr>
+<tr>
+<td><strong>David Vases</strong></td>
+<td>Unknown <strong>Jingdezhen</strong> makers</td>
+<td><strong>1351</strong></td>
+<td>Porcelain, <strong>cobalt underglaze</strong></td>
+<td>Dated temple offerings, ceramic history</td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>Background:</strong> court, scholar, religious, everyday traditions. <strong>Qin</strong>: monumental funerary sculpture. <strong>Tang</strong>: Buddhist imagery, international exchange. <strong>Song</strong>: major landscape and urban paintings. <strong>Confucian ethics, Daoist ideas, and Buddhism</strong> shaped different aims.</li>
+</ul>
+<h3>6.4 Japan</h3>
+<ul>
+<li>Values <strong>simplicity, nature, balance, the beauty of imperfection</strong>.</li>
+<li><strong>Ukiyo-e</strong> = <strong>woodblock printing</strong>. <strong>Sumi-e</strong> = <strong>ink and brushwork</strong> that create atmosphere.</li>
+<li>Also <strong>origami, ikebana</strong> (flower arrangement), ceramics, <strong>lacquerware</strong>, sculpture, traditional wooden buildings.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Artwork</th>
+<th>Artist</th>
+<th>Date</th>
+<th>Materials</th>
+<th>Significance</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>The Great Wave off Kanagawa</strong></td>
+<td><strong>Katsushika Hokusai</strong></td>
+<td>c. <strong>1830–1832</strong></td>
+<td>Color woodblock print</td>
+<td><strong>Dramatic nature, human vulnerability</strong></td>
+</tr>
+<tr>
+<td><strong>Sudden Shower over Shin-Ohashi</strong></td>
+<td><strong>Utagawa Hiroshige</strong></td>
+<td><strong>1857</strong></td>
+<td>Color woodblock print</td>
+<td><strong>Rain and ordinary life</strong> as a vivid moment</td>
+</tr>
+<tr>
+<td><strong>Splashed-Ink Landscape</strong></td>
+<td><strong>Sesshu Toyo</strong></td>
+<td><strong>1495</strong></td>
+<td>Ink on paper</td>
+<td>Suggestive brushwork, <strong>misty landscape</strong></td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>Background:</strong> early Buddhist artworks were connected to <strong>China and Korea</strong>; later artists developed their own styles. In the <strong>Edo period</strong>, the growing <strong>urban population</strong> supported ukiyo-e of <strong>actors, landscapes, everyday life</strong>.</li>
+</ul>
+<h3>6.5 Korea</h3>
+<ul>
+<li><strong>Celadon</strong> = <strong>green glaze</strong>. <strong>Sanggam</strong> = detailed <strong>inlaid patterns</strong> on pottery. <strong>Buncheong</strong> = pottery. <strong>Minhwa</strong> = <strong>folk paintings</strong>. <strong>Dancheong</strong> = decorations on <strong>traditional buildings</strong>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Artwork</th>
+<th>Artist</th>
+<th>Date</th>
+<th>Type / Materials</th>
+<th>Characteristics</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Celadon Maebyeong</strong></td>
+<td>Unknown</td>
+<td>Late <strong>12th–13th c.</strong>, <strong>Goryeo</strong></td>
+<td>Inlaid celadon</td>
+<td><strong>Crane and cloud</strong> motifs, green glaze</td>
+</tr>
+<tr>
+<td><strong>The Moon Jar</strong></td>
+<td>Unknown</td>
+<td>2nd half of <strong>18th c.</strong>, <strong>Joseon</strong></td>
+<td>White porcelain</td>
+<td>Rounded, <strong>subtle irregularity</strong></td>
+</tr>
+<tr>
+<td><strong>Clearing After Rain on Mount Inwang</strong></td>
+<td><strong>Jeong Seon</strong></td>
+<td><strong>1751</strong></td>
+<td>Ink on paper</td>
+<td>Strong ink, empty mist; <strong>Korean scenery</strong></td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>Background:</strong> <strong>Three Kingdoms</strong>: Buddhist sculptures and tomb paintings. <strong>Goryeo</strong>: celadon. <strong>Joseon</strong>: Confucian scholarship and white porcelain.</li>
+</ul>
+<h3>6.6 Philippines</h3>
+<ul>
+<li><strong>Weaving</strong> expresses knowledge through <strong>fibers and patterns</strong>. <strong>Woodcarving</strong> often represents <strong>rituals and ancestral beliefs</strong>. Pottery, painting, architecture show <strong>daily life, religious practices, history, identity</strong>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Artwork</th>
+<th>Maker</th>
+<th>Date</th>
+<th>Materials</th>
+<th>Significance</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Spoliarium</strong></td>
+<td><strong>Juan Luna</strong></td>
+<td><strong>1884</strong></td>
+<td>Oil on canvas</td>
+<td><strong>Roman gladiators&#39; suffering</strong>; later connected to <strong>Filipino nationalism</strong></td>
+</tr>
+<tr>
+<td><strong>The Manunggul Jar</strong></td>
+<td>Unknown (<strong>Palawan</strong>)</td>
+<td>c. <strong>890–710 BCE</strong></td>
+<td>Earthenware</td>
+<td><strong>Secondary burial</strong>, journey after death</td>
+</tr>
+<tr>
+<td><strong>Bulul Male Rice Figure</strong></td>
+<td>Unidentified <strong>Ifugao</strong> artist</td>
+<td><strong>19th c. or earlier</strong></td>
+<td>Wood</td>
+<td><strong>Ancestral guardianship</strong>, rice rituals</td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>Background:</strong> <strong>before colonization</strong>: pottery, carvings, textiles, metalwork. <strong>Spanish</strong>: Catholic art, church architecture. <strong>American</strong>: art education. <strong>Modern</strong>: national identity, social issues.</li>
+</ul>
+<h3>6.7 Cultural Exchange and Why Asian Art Matters</h3>
+<ul>
+<li>Shaped by the movement of <strong>people, religions, ideas, and materials</strong>. <strong>Buddhism</strong> spread religious images and architectural ideas. <strong>Chinese ink painting</strong> influenced <strong>Japan and Korea</strong>. <strong>Trade</strong> spread ceramics. Japanese prints influenced <strong>European artists</strong> through <strong>Japonisme</strong>.</li>
+<li>Helps us understand <strong>beliefs, history, values, and identity</strong>; preserves <strong>traditional skills and knowledge</strong> across generations. Careful study shows not only appearance but <strong>cultural meaning and purpose</strong>.</li>
+</ul>
+<p><a class="jump-link" href="#quiz-part-6">Take the Topic 6 Quiz ↓</a></p>
+<hr>
+<p><a id="part-7" class="jump-anchor"></a></p>
+<h2>TOPIC 7 — THE SOUND OF MUSIC</h2>
+<h3>7.1 Prehistoric Music</h3>
+<p><strong>Intentional sound-making by humans before writing systems existed.</strong> Before tools: vocal expression and rhythm with hands or objects. Early instruments such as <strong>bone flutes</strong> date back over <strong>35,000 to 40,000 years</strong>, in the <strong>Paleolithic Era</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Purpose</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Social Cohesion</strong></td>
+<td><strong>Rhythmic synchronization</strong> bonded tribes; chanting and a shared beat fostered <strong>cooperation</strong> for hunting and survival</td>
+</tr>
+<tr>
+<td><strong>Ritual and Spirituality</strong></td>
+<td><strong>Shamanic practices, burial rites</strong>, ceremonies; trance-like <strong>cave acoustics</strong> helped altered states of consciousness</td>
+</tr>
+<tr>
+<td><strong>Communication and Survival</strong></td>
+<td>Loud sounds to <strong>signal across distances</strong>, coordinate hunting, drive animals toward traps</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Characteristic</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Biomimicry</strong></td>
+<td><strong>Imitating nature</strong>: bird calls, animal cries, weather</td>
+</tr>
+<tr>
+<td><strong>Acoustic Manipulation</strong></td>
+<td>Using <strong>cave acoustics</strong>; cave paintings cluster where <strong>resonance is highest</strong>, suggesting chanting and percussion were paired with visual art</td>
+</tr>
+<tr>
+<td><strong>Rhythmic Dominance</strong></td>
+<td><strong>Melody secondary to rhythm</strong>; repetitive striking and scraping</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Instrument</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Bone and Ivory Flutes</strong></td>
+<td><strong>Most advanced</strong>; hollow bird bones (<strong>swans, griffon vultures</strong>) or carved <strong>mammoth ivory</strong> bound into a sealed tube with <strong>finger holes</strong></td>
+</tr>
+<tr>
+<td><strong>Bullroarers</strong></td>
+<td>Flat wood, bone, or stone on a <strong>long cord</strong>, <strong>swung overhead</strong> in a circle; low, pulsating, guttural roar that travels far</td>
+</tr>
+<tr>
+<td><strong>Lithophones (Rock Gongs)</strong></td>
+<td><strong>Struck</strong> rocks, stalactites, stalagmites; ringing, <strong>bell-like</strong> tones</td>
+</tr>
+<tr>
+<td><strong>Rasps and Scrapers</strong></td>
+<td>Bones or sticks with <strong>parallel notches</strong> scraped for a rhythmic <strong>clicking</strong> sound</td>
+</tr>
+<tr>
+<td><strong>Membranophones (Drums)</strong></td>
+<td><strong>Animal hides</strong> over hollow logs, tortoise shells, clay pits; physical evidence rots away</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>⚠️ <strong>Vocal music leaves no fossil record.</strong> Physical evidence comes from instruments.</p>
+</blockquote>
+<h3>7.2 Philippine Folk Music</h3>
+<ul>
+<li>Traditional music of the Filipino people reflecting <strong>culture, history, and daily life</strong>. <strong>Passed down orally</strong>, usually <strong>without a known original composer</strong>, unlike mass-produced pop.</li>
+<li>Expresses the soul of local communities: <strong>hard work, celebrations, faith, courtship</strong>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Origin</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Pre-Colonial Era</strong></td>
+<td>Indigenous groups used <strong>gongs (kulintang), bamboo flutes, lutes</strong> for <strong>rituals, harvests, weddings</strong></td>
+</tr>
+<tr>
+<td><strong>Spanish and American Influences</strong></td>
+<td>Western styles merged with local traditions; introduced the <strong>guitar and bandurria</strong></td>
+</tr>
+<tr>
+<td><strong>Regional Diversity</strong></td>
+<td>An <strong>archipelago</strong>; regions made songs in <strong>Tagalog, Ilocano, Cebuano, Kapampangan</strong></td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Fun fact:</strong> many were originally <strong>work songs</strong> sung by <strong>farmers and fishermen</strong> to keep entertained under the sun.</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>Characteristic</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Simple Structure</strong></td>
+<td>Basic melodies, short repetitive chords; easy to memorize and sing</td>
+</tr>
+<tr>
+<td><strong>Oral Tradition</strong></td>
+<td>Not written as sheet music; learned by <strong>listening to parents and elders</strong></td>
+</tr>
+<tr>
+<td><strong>Sung in Local Dialects</strong></td>
+<td>Regional languages make them meaningful to their communities</td>
+</tr>
+<tr>
+<td><strong>Strophic Form</strong></td>
+<td><strong>Same melody for every stanza</strong>, even if the lyrics change</td>
+</tr>
+<tr>
+<td><strong>Acoustic Instrumentation</strong></td>
+<td>Simple, <strong>non-electric</strong> instruments: acoustic guitar or traditional percussion</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Song</th>
+<th>Language</th>
+<th>About</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Bahay Kubo</strong></td>
+<td>Tagalog</td>
+<td><strong>Vegetables</strong> around a humble <strong>nipa hut</strong></td>
+</tr>
+<tr>
+<td><strong>Leron Leron Sinta</strong></td>
+<td>Tagalog</td>
+<td><strong>Courtship, papaya climbing</strong>, resilience after a minor accident</td>
+</tr>
+<tr>
+<td><strong>Atin Cu Pung Singsing</strong></td>
+<td><strong>Kapampangan</strong></td>
+<td>A <strong>missing heirloom ring</strong> and the hope of finding it</td>
+</tr>
+<tr>
+<td><strong>Dandansoy</strong></td>
+<td><strong>Hiligaynon</strong> (Visayan)</td>
+<td>Soulful <strong>farewell</strong> to a loved one</td>
+</tr>
+<tr>
+<td><strong>Paruparong Bukid</strong></td>
+<td>Tagalog</td>
+<td>Humorous; fashion movements of a <strong>field butterfly</strong></td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>Pinoy Folk Rock:</strong> <strong>late 20th century</strong> to the present; folk elements blended with <strong>rock and pop</strong>. Led by <strong>Asin</strong> (&quot;Balita,&quot; &quot;Masdan Mo Ang Kapaligiran&quot;), <strong>Joey Ayala</strong>, and <strong>Noel Cabangon</strong>. Keeps heritage alive while addressing <strong>social and environmental issues</strong>.</li>
+</ul>
+<h3>7.3 Romantic / Ballad Music</h3>
+<p>Originated from <strong>European folk traditions</strong> in the <strong>Middle Ages (13th to 15th centuries)</strong> as <strong>storytelling songs by traveling singers</strong> about love, romance, tragedy, and everyday experiences. Evolved into modern romantic songs with meaningful lyrics, gentle melodies, and slow or moderate tempos.</p>
+<table>
+<thead>
+<tr>
+<th>Characteristic</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Slow or Moderate Tempo</strong></td>
+<td>Lets listeners appreciate melody and emotional message</td>
+</tr>
+<tr>
+<td><strong>Emotional Lyrics</strong></td>
+<td>Love, affection, heartbreak, longing, commitment</td>
+</tr>
+<tr>
+<td><strong>Melodic and Gentle Tune</strong></td>
+<td>Smooth, memorable; calm, sentimental atmosphere</td>
+</tr>
+<tr>
+<td><strong>Expressive Vocals</strong></td>
+<td>Soft singing, <strong>sustained notes</strong>, changes in vocal intensity</td>
+</tr>
+<tr>
+<td><strong>Simple Instrumentation</strong></td>
+<td>Piano, acoustic guitar, violin, drums, strings; support without overpowering vocals</td>
+</tr>
+<tr>
+<td><strong>Emotional Connection</strong></td>
+<td>Feelings many people can <strong>relate to</strong></td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Song</th>
+<th>Artist</th>
+<th>Year</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Serenade (Ständchen)</strong></td>
+<td>Franz Schubert</td>
+<td>1826</td>
+</tr>
+<tr>
+<td><strong>Can&#39;t Help Falling in Love</strong></td>
+<td>Elvis Presley</td>
+<td>1961</td>
+</tr>
+<tr>
+<td><strong>I Will Always Love You</strong></td>
+<td>Whitney Houston</td>
+<td>1992</td>
+</tr>
+<tr>
+<td><strong>All of Me</strong></td>
+<td>John Legend</td>
+<td>2013</td>
+</tr>
+<tr>
+<td><strong>Die with a Smile</strong></td>
+<td>Lady Gaga and Bruno Mars</td>
+<td>2024</td>
+</tr>
+</tbody></table>
+<h3>7.4 Folk and Country Music</h3>
+<ul>
+<li>Rooted in <strong>tradition, culture, storytelling</strong>. <strong>Folk</strong> developed in communities around the world and was passed down. <strong>Country</strong> originated in the <strong>Southern United States</strong> from <strong>European folk traditions + African American musical influences</strong>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Characteristic</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Storytelling Lyrics</strong></td>
+<td>Love, family, traditions, personal experiences, everyday life</td>
+</tr>
+<tr>
+<td><strong>Simple Melodies</strong></td>
+<td>Easy to follow, memorable, singable</td>
+</tr>
+<tr>
+<td><strong>Acoustic Instruments</strong></td>
+<td><strong>Guitars, banjos, fiddles, mandolins</strong></td>
+</tr>
+<tr>
+<td><strong>Cultural Influence</strong></td>
+<td>Reflects culture, history, beliefs, traditions of its communities</td>
+</tr>
+<tr>
+<td><strong>Emotional Expression</strong></td>
+<td>Happiness, sadness, love, heartbreak, nostalgia</td>
+</tr>
+<tr>
+<td><strong>Traditional Roots</strong></td>
+<td>Passed down; preserves stories and heritage</td>
+</tr>
+<tr>
+<td><strong>Vocal Expression</strong></td>
+<td>Expressive singing communicates meaning and emotion</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Folk songs</th>
+<th>Country songs</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>This Land Is Your Land</strong> — Woody Guthrie</td>
+<td><strong>Take Me Home, Country Roads</strong> — John Denver</td>
+</tr>
+<tr>
+<td><strong>Blowin&#39; in the Wind</strong> — Bob Dylan</td>
+<td><strong>Jolene</strong> — Dolly Parton</td>
+</tr>
+<tr>
+<td><strong>Scarborough Fair</strong> — Simon &amp; Garfunkel</td>
+<td><strong>The Gambler</strong> — Kenny Rogers</td>
+</tr>
+</tbody></table>
+<h3>7.5 Pop Music</h3>
+<ul>
+<li>Popular music made to appeal to a <strong>wide audience</strong>. Written by <strong>known songwriters, usually professionals</strong>. Many are about love, heartbreak, friendship, growing up, so pop is closely linked to <strong>romantic and ballad music</strong>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>When</th>
+<th>What happened</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>1890s</strong></td>
+<td><strong>Tin Pan Alley</strong>, a New York song-publishing industry, mass-produced <strong>sheet music</strong></td>
+</tr>
+<tr>
+<td><strong>1950s</strong></td>
+<td>Modern form in the <strong>US and UK</strong> with <strong>rock and roll</strong>, led by <strong>Elvis Presley</strong></td>
+</tr>
+<tr>
+<td><strong>1960s</strong></td>
+<td>Went worldwide with groups like <strong>The Beatles</strong></td>
+</tr>
+<tr>
+<td><strong>Mid-1970s</strong> (Philippines)</td>
+<td><strong>Manila Sound</strong>: pop, rock, disco with <strong>Tagalog and Taglish</strong> lyrics</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Fun fact:</strong> <strong>records and radio</strong> gradually overtook sheet music, so people everywhere could hear the same hits.</p>
+</blockquote>
+<ul>
+<li><strong>5 characteristics:</strong> <strong>Catchy Melody</strong> (a memorable hook) · <strong>Relatable Lyrics</strong> (simple words about love, life, emotions) · <strong>Danceable Rhythm</strong> (a steady beat, slow ballads to upbeat dance) · <strong>Simple Structure</strong> (verse-chorus, about 3–4 minutes) · <strong>Professional Production</strong> (written, recorded, promoted by the industry for a mass audience)</li>
+<li><strong>Famous artists:</strong> Elvis Presley, The Beatles, ABBA, Michael Jackson, Taylor Swift, BTS (K-pop)</li>
+<li><strong>Manila Sound</strong> groups: <strong>Hotdog</strong> (&quot;Manila&quot;) and <strong>VST &amp; Company</strong> (&quot;Awitin Mo at Isasayaw Ko&quot;). Laid the groundwork for <strong>OPM (Original Pilipino Music)</strong>, letting Filipino artists tell stories in their own language.</li>
+</ul>
+<h3>7.6 Hip-Hop</h3>
+<ul>
+<li>A <strong>cultural movement</strong> for expressing oneself, sharing stories, and communicating experiences through different art forms. The word refers to the <strong>entire culture and movement</strong>.</li>
+<li><strong>Origin:</strong> <strong>the Bronx, New York City, early 1970s</strong>.</li>
+</ul>
+<blockquote>
+<p><strong>Fun fact:</strong> old-school hip-hop helped <strong>reduce violence between gangs</strong> by offering <strong>artistic competition</strong> as an alternative.</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Aspect</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>MCing</strong> (Master of Ceremonies)</td>
+<td><strong>Oral</strong></td>
+<td>Rhythmic speech with <strong>rhymes, storytelling, wordplay, freestyle</strong> to hype crowds and deliver messages</td>
+</tr>
+<tr>
+<td><strong>DJing</strong></td>
+<td><strong>Aural</strong></td>
+<td>Manipulating music with <strong>records, mixers</strong>, other equipment</td>
+</tr>
+<tr>
+<td><strong>Breaking</strong></td>
+<td><strong>Physical</strong></td>
+<td>Dance: <strong>footwork, spins, freestyle</strong>, creative body movements</td>
+</tr>
+<tr>
+<td><strong>Graffiti Art</strong></td>
+<td><strong>Visual</strong></td>
+<td>Lettering, colors, symbols, designs on <strong>walls and public surfaces</strong></td>
+</tr>
+<tr>
+<td><strong>Knowledge</strong></td>
+<td><strong>Mental</strong></td>
+<td>Understanding its <strong>history, values, identity, messages</strong>; awareness of oneself and the culture</td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>In the Philippines:</strong> as hip-hop became popular worldwide, it let Filipino artists express feelings and stories in their <strong>own style, language, and creativity</strong>.</li>
+</ul>
+<p><a class="jump-link" href="#quiz-part-7">Take the Topic 7 Quiz ↓</a></p>
+<hr>
+<h2>⚠️ EASY TO CONFUSE</h2>
+<table>
+<thead>
+<tr>
+<th>Pair</th>
+<th>How to tell them apart</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Shape vs Form</td>
+<td>Enclosed space vs <strong>3D with depth</strong></td>
+</tr>
+<tr>
+<td>Pattern vs Rhythm</td>
+<td>Recognizable repetition vs <strong>flow or tempo</strong></td>
+</tr>
+<tr>
+<td>Proportion vs Scale</td>
+<td>Parts to the whole vs <strong>object to a reference or viewer</strong></td>
+</tr>
+<tr>
+<td>Signifier vs Signified</td>
+<td>Physical form vs <strong>idea</strong></td>
+</tr>
+<tr>
+<td>Icon vs Symbol vs Index</td>
+<td>Resembles vs <strong>learned meaning</strong> vs evidence</td>
+</tr>
+<tr>
+<td>Iconic plane vs Icon</td>
+<td>What you literally see vs <strong>a sign that resembles its object</strong></td>
+</tr>
+<tr>
+<td>Object vs Content appropriation</td>
+<td>Physical vs <strong>non-tangible</strong></td>
+</tr>
+<tr>
+<td>Motif vs Style appropriation</td>
+<td>Influenced, not the same style vs <strong>uses the culture&#39;s style elements</strong></td>
+</tr>
+<tr>
+<td>Paleolithic vs Mesolithic vs Neolithic</td>
+<td>Deep caves vs <strong>outdoor walls</strong> vs farming villages and monuments</td>
+</tr>
+<tr>
+<td>Baroque vs Rococo</td>
+<td>Dark, dramatic vs <strong>light, pastel, playful</strong></td>
+</tr>
+<tr>
+<td>Neoclassicism vs Romanticism</td>
+<td>Reason and order vs <strong>emotion and nature</strong></td>
+</tr>
+<tr>
+<td>Romanticism vs Realism</td>
+<td>Imagination and drama vs <strong>ordinary life</strong></td>
+</tr>
+<tr>
+<td>Post- vs Neo-Impressionism</td>
+<td>Feeling, short brushstrokes vs <strong>science, dots</strong></td>
+</tr>
+<tr>
+<td>Pointillism vs Divisionism</td>
+<td><strong>Applying</strong> dots vs <strong>separating</strong> color</td>
+</tr>
+<tr>
+<td>Fauvism vs Expressionism</td>
+<td>Wild pure color vs <strong>distorted inner fears</strong></td>
+</tr>
+<tr>
+<td>Dadaism vs Surrealism</td>
+<td>Anti-art, WWI, memes vs <strong>dreams, Freud, 1924, AI filters</strong></td>
+</tr>
+<tr>
+<td>Minimalism vs Conceptual Art</td>
+<td>Only essential elements vs <strong>idea matters most</strong></td>
+</tr>
+<tr>
+<td>Dragon in China</td>
+<td><strong>Luck</strong> (Topic 2) · <strong>imperial power</strong> (Topic 4)</td>
+</tr>
+<tr>
+<td>Blue</td>
+<td><strong>Calm</strong> (Topic 2) · <strong>grief, sadness, isolation</strong> (Topic 4)</td>
+</tr>
+<tr>
+<td>Sanggam vs Dancheong vs Minhwa</td>
+<td>Inlaid pottery vs <strong>building decoration</strong> vs folk painting</td>
+</tr>
+<tr>
+<td>Folk vs Pop music</td>
+<td>Oral, unknown composer vs <strong>known songwriters, industry</strong></td>
+</tr>
+<tr>
+<td>MCing vs DJing</td>
+<td>Oral vs <strong>aural</strong></td>
+</tr>
+</tbody></table>
+<h3>Artworks and Artists in More Than One Topic</h3>
+<table>
+<thead>
+<tr>
+<th>Artwork / artist</th>
+<th>Where it appears</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Starry Night</strong></td>
+<td>Variety (T1) · Post-Impressionism, 1889 (T4)</td>
+</tr>
+<tr>
+<td><strong>The Great Wave</strong></td>
+<td>Scale (T1) · Japan (T6)</td>
+</tr>
+<tr>
+<td><strong>Autumn Rhythm</strong></td>
+<td>Improvisation (T2) · Expressionism (T5)</td>
+</tr>
+<tr>
+<td><strong>Leonardo da Vinci</strong></td>
+<td>Vitruvian Man (T1) · Last Supper, Mona Lisa (T3)</td>
+</tr>
+<tr>
+<td><strong>Picasso</strong></td>
+<td>Bottle of Vieux Marc, Glass, Guitar and Newspaper; Les Demoiselles d&#39;Avignon (T2) · Guitar (T4)</td>
+</tr>
+<tr>
+<td><strong>Warhol</strong></td>
+<td>Campbell&#39;s Soup Cans (T2) · Marilyn Diptych (T5)</td>
+</tr>
+</tbody></table>
+<h3>Check These With Your Instructor (added)</h3>
+<blockquote>
+<p>The notes keep the lecture&#39;s version. These points differ from standard references, so confirm them before the exam. They are not asked in the quizzes.</p>
+</blockquote>
+<ul>
+<li><strong>Expressionism (Topic 5):</strong> the description is <strong>German/Austrian Expressionism</strong>, but Pollock and de Kooning belong to <strong>Abstract Expressionism</strong> (New York, 1940s–1950s).</li>
+<li><strong>Dada (Topic 2):</strong> listed only as &quot;1900s.&quot; It began around <strong>1916</strong>, during World War I, which matches Topic 4.</li>
+<li><strong>Serenade (Topic 7):</strong> Schubert has two songs titled Ständchen. The <strong>1826</strong> one is &quot;Hark, hark, the lark&quot;; the famous Serenade is from <strong>1828</strong>.</li>
+<li><strong>I Will Always Love You (Topic 7):</strong> 1992 is Whitney Houston&#39;s version. <strong>Dolly Parton</strong> wrote it and released it in <strong>1974</strong>.</li>
+<li><strong>Thick and &quot;short&quot; lines (Topic 1):</strong> the lecture heading says &quot;Thick &amp; Short,&quot; but the text compares <strong>thicker and thinner</strong> lines.</li>
+</ul>
+<hr>
+<p><a id="all-quizzes" class="jump-anchor"></a></p>
+<h2>📝 ALL QUIZZES</h2>
+<blockquote>
+<p>Every practice quiz is here in one place. The <strong>Take the Quiz ↓</strong> button at the end of each topic jumps you to its quiz, and <strong>↑ Back</strong> takes you back to the lesson. Jump to:</p>
+</blockquote>
+<p><a href="#quiz-part-1">Topic 1</a> · <a href="#quiz-part-2">Topic 2</a> · <a href="#quiz-part-3">Topic 3</a> · <a href="#quiz-part-4">Topic 4</a> · <a href="#quiz-part-5">Topic 5</a> · <a href="#quiz-part-6">Topic 6</a> · <a href="#quiz-part-7">Topic 7</a> · <a href="#quiz-mock">Mock Exam</a></p>
+<p><a id="quiz-part-1" class="jump-anchor"></a></p>
+<h3>📝 Topic 1 Quiz — Elements and Principles of Art</h3>
+<div class="quiz" data-quiz><script type="application/json" class="quiz-data">[{"q":"Which element has a beginning and an end and creates an edge?","c":"Line","w":["Shape","Form","Texture"],"e":"A line creates an edge by its existence."},{"q":"Which line creates feelings of unrest, turmoil, and movement?","c":"Zigzag","w":["Curved","Vertical","Straight"],"e":"Zigzag lines alter direction fast."},{"q":"Which lines give height and strength and often have a spiritual connotation?","c":"Vertical","w":["Diagonal","Curved","Zigzag"],"e":"Diagonal lines give movement and dynamism instead."},{"q":"Straight lines are found more in human-made art because they come off as:","c":"Mechanistic","w":["Spiritual","Natural","Dynamic"],"e":"Curved lines relate to the natural world."},{"q":"A strong, invisible line along which the viewer's eye travels is a/an:","c":"Imaginary line","w":["Hatching line","Diagonal line","Zigzag line"],"e":"Example: a line of sight."},{"q":"Hatching lines turn shape into form using:","c":"Value","w":["Color","Pattern","Scale"],"e":"Hatching creates a three-dimensional effect."},{"q":"What are the two formations of shape?","c":"Geometric and organic","w":["Straight and curved","Light and dark","Actual and implied"],"e":"A shape is an enclosed space."},{"q":"Which is NOT one of the lecture's ways of making distance?","c":"Texture","w":["Size","Perspective","Placement"],"e":"Distance: size, perspective, placement."},{"q":"Decreasing contrast makes an object:","c":"Recede and draw less attention","w":["Become the focal point","Look closer to the viewer","Turn into a 3D form"],"e":"Increasing contrast does the opposite."},{"q":"Which is one of the three main components of color perception?","c":"Individual interpretation","w":["Visual weight","Repetition","Placement"],"e":"The three: vision, light, individual interpretation."},{"q":"Which principle is the distribution of visual weight?","c":"Balance","w":["Emphasis","Unity","Contrast"],"e":"Visual weight = how much an element attracts attention."},{"q":"Which artwork illustrates emphasis?","c":"The Gulf Stream","w":["Water Lilies","The Vitruvian Man","The Starry Night"],"e":"The Gulf Stream by Winslow Homer."},{"q":"The size of an object in relation to the viewer or another object is:","c":"Scale","w":["Proportion","Balance","Variety"],"e":"Proportion compares parts of an object or parts and the whole."},{"q":"Which artwork illustrates unity?","c":"Water Lilies","w":["The Great Wave off Kanagawa","The Gulf Stream","The Vitruvian Man"],"e":"Water Lilies by Claude Monet."},{"q":"Repetition or variation that creates visual flow or tempo is:","c":"Rhythm","w":["Pattern","Movement","Unity"],"e":"Pattern is repetition in a recognizable arrangement."},{"q":"The Rule of Thirds divides an image using:","c":"Two horizontal and two vertical lines","w":["Three horizontal and three vertical lines","Two diagonal lines","One horizontal and one vertical line"],"e":"Result: a 3 × 3 grid."}]</script></div>
+<p><a class="jump-link jump-link--back" href="#part-1">↑ Back to Topic 1</a></p>
+<p><a id="quiz-part-2" class="jump-anchor"></a></p>
+<h3>📝 Topic 2 Quiz — Soul Making, Appropriation, Improvisation, Reading the Image, Early Civilization</h3>
+<div class="quiz" data-quiz><script type="application/json" class="quiz-data">[{"q":"Who described soul making as an alternative venue for knowing ourselves (2012)?","c":"Narciso","w":["Bringhurst","Spolin","Paxton"],"e":"Narciso, 2012."},{"q":"Which is the correct order of the phases?","c":"Seeking, Settling, Surrender, Soul Making, Soaring","w":["Settling, Seeking, Surrender, Soaring, Soul Making","Seeking, Surrender, Settling, Soul Making, Soaring","Seeking, Settling, Soul Making, Surrender, Soaring"],"e":"All five begin with S."},{"q":"Accepting struggles and uncertainties instead of controlling everything is:","c":"Surrender","w":["Settling","Soaring","Seeking"],"e":"Settling = choosing and committing."},{"q":"Which phase brings freedom, fulfillment, and purpose?","c":"Soaring","w":["Soul Making","Settling","Seeking"],"e":"Soaring is the last phase."},{"q":"Using methods and creative approaches to express life experiences is:","c":"Crafting Techniques","w":["Crafting Images","Crafting Stories","Crafting Movements"],"e":"Techniques = methods and approaches."},{"q":"Using pre-existing objects or images with little transformation is:","c":"Appropriation","w":["Improvisation","Soul making","Semiotics"],"e":"Recontextualization comments on the original meaning."},{"q":"Who introduced the readymade?","c":"Marcel Duchamp","w":["Andy Warhol","Pablo Picasso","Sherrie Levine"],"e":"His Fountain (1917) is a readymade."},{"q":"Who made After Walker Evans?","c":"Sherrie Levine","w":["Andy Warhol","Marcel Duchamp","Bridget Riley"],"e":"Contemporary Appropriation, 1980s."},{"q":"Robert Bringhurst's version of Haida Myths is an example of:","c":"Content appropriation","w":["Object appropriation","Motif appropriation","Style appropriation"],"e":"Content covers non-tangible works like stories."},{"q":"Les Demoiselles d'Avignon is an example of:","c":"Motif appropriation","w":["Style appropriation","Object appropriation","Subject appropriation"],"e":"Influenced by another culture without the same style."},{"q":"\"Vierge au Cyprès\" is an example of:","c":"Object appropriation","w":["Content appropriation","Subject appropriation","Motif appropriation"],"e":"Object appropriation involves physical objects."},{"q":"Making artistic decisions in the moment is which step of improvisation?","c":"Spontaneous Action","w":["Preparation","Adaptation","Development and Interpretation"],"e":"It follows Exploration."},{"q":"Responding to mistakes and incorporating them is:","c":"Adaptation","w":["Exploration","Preparation","Spontaneous Action"],"e":"Adaptation is step 4."},{"q":"Who developed Contact Improvisation in 1972?","c":"Steve Paxton","w":["Viola Spolin","Charlie Parker","Jackson Pollock"],"e":"It is a dance form."},{"q":"Who created Theater Games?","c":"Viola Spolin","w":["Steve Paxton","Willem de Kooning","Charlie Parker"],"e":"A systematic approach to teaching acting."},{"q":"Musical improvisation is also called musical:","c":"Extemporization","w":["Appropriation","Recontextualization","Synchronization"],"e":"Charlie Parker is the example figure."},{"q":"Autumn Rhythm was acquired in 1957 by:","c":"The Metropolitan Museum of Art","w":["The Louvre","The British Museum","The Prado"],"e":"One year after Pollock's death."},{"q":"The physical form of a sign is the:","c":"Signifier","w":["Signified","Context","Referent"],"e":"The signified is the concept."},{"q":"Footprints showing that someone passed by are a/an:","c":"Index","w":["Icon","Symbol","Signified"],"e":"An index works through direct connection or evidence."},{"q":"A sign that resembles the object it represents is a/an:","c":"Icon","w":["Symbol","Index","Signified"],"e":"Example: a drawing of a cat."},{"q":"In the iconic plane, what can red suggest?","c":"Passion or danger","w":["Calm","Mystery or mourning","Luck"],"e":"Blue = calm; black = mystery or mourning."},{"q":"Which plane covers the circumstances around the image?","c":"Contextual","w":["Iconic","Semiotic","Personal"],"e":"Time, place, audience, and background."},{"q":"\"Who made it, and what shaped them?\" refers to which context?","c":"Personal","w":["Social","Cultural","Historical"],"e":"The creator's background and life experiences."},{"q":"The Bhimbetka Rock Paintings belong to the:","c":"Mesolithic Era","w":["Paleolithic Era","Neolithic Era","Shang Dynasty"],"e":"Outdoor rock walls, group scenes."},{"q":"Stonehenge is connected with the:","c":"Neolithic Era","w":["Paleolithic Era","Mesolithic Era","Zhou Dynasty"],"e":"Farming villages and massive monuments."},{"q":"In the Lamassu, the eagle's wings symbolize:","c":"Freedom","w":["Strength","Intelligence","Protection"],"e":"Head = intelligence; bull's body = strength."},{"q":"The Ishtar Gate is located in:","c":"Babylon","w":["Athens","Giza","Ennedi"],"e":"Blue glazed bricks and animal figures."},{"q":"The Narmer Palette records:","c":"The unification of Upper and Lower Egypt","w":["The death of Tutankhamun","The building of the pyramids","The marriage of Akhenaten"],"e":"Under King Narmer."},{"q":"Registers, hierarchy of scale, and composite view are conventions of:","c":"Egyptian art","w":["Greek art","Mesopotamian art","Chinese art"],"e":"They served religion, kingship, and the afterlife."},{"q":"The Parthenon is dedicated to:","c":"Athena","w":["Ishtar","Narmer","Nefertiti"],"e":"Goddess of wisdom and warfare; Doric columns."},{"q":"The bronze ritual vessels were used for:","c":"Ceremonies and offerings to ancestors","w":["Everyday cooking","Storing sheet music","Recording taxes"],"e":"They also showed social hierarchy."}]</script></div>
+<p><a class="jump-link jump-link--back" href="#part-2">↑ Back to Topic 2</a></p>
+<p><a id="quiz-part-3" class="jump-anchor"></a></p>
+<h3>📝 Topic 3 Quiz — Art in Emerging Europe</h3>
+<div class="quiz" data-quiz><script type="application/json" class="quiz-data">[{"q":"Renaissance means:","c":"Rebirth","w":["Elegance","Wild beasts","Order"],"e":"Renewed interest in classical knowledge."},{"q":"The Renaissance was centered in:","c":"Florence, Italy","w":["Paris, France","Athens, Greece","Vienna, Austria"],"e":"14th–16th centuries."},{"q":"Arches, domes, columns, and realistic portraits are linked to:","c":"Ancient Rome","w":["Ancient Greece","Egypt","Mesopotamia"],"e":"Greece: ideal beauty, balance, mythology."},{"q":"Elongated figures and artificial colors are traits of:","c":"Mannerism","w":["Rococo","Realism","Neoclassicism"],"e":"Madonna with the Long Neck is the masterpiece."},{"q":"Chiaroscuro and tenebrism are linked to:","c":"Baroque","w":["Rococo","Renaissance","Realism"],"e":"Dramatic lighting and shadows."},{"q":"Who painted The Calling of Saint Matthew?","c":"Caravaggio","w":["El Greco","Raphael","Pontormo"],"e":"Baroque, 1599–1600."},{"q":"Which movement shows pastels and scenes of aristocratic leisure?","c":"Rococo","w":["Baroque","Romanticism","Mannerism"],"e":"Theme: elegance, lightness, whimsy."},{"q":"Who painted The Swing?","c":"Jean-Honoré Fragonard","w":["Jacques-Louis David","Eugène Delacroix","Jean-François Millet"],"e":"Rococo."},{"q":"Which movement was a response to Rococo's decorative style?","c":"Neoclassicism","w":["Baroque","Romanticism","Realism"],"e":"It revived ancient Greece and Rome."},{"q":"Who painted Oath of the Horatii?","c":"Jacques-Louis David","w":["Eugène Delacroix","Caravaggio","Parmigianino"],"e":"Themes of patriotism and sacrifice."},{"q":"Liberty Leading the People belongs to:","c":"Romanticism","w":["Neoclassicism","Realism","Rococo"],"e":"By Eugène Delacroix."},{"q":"Which movement portrayed workers and peasants as they appeared?","c":"Realism","w":["Romanticism","Baroque","Mannerism"],"e":"Masterpiece: The Gleaners by Millet."},{"q":"\"The Master of Harmony\" is:","c":"Raphael","w":["Michelangelo","Pontormo","Parmigianino"],"e":"Famous work: The School of Athens."},{"q":"\"The Master of Spiritual Drama\" is:","c":"El Greco","w":["Pontormo","Caravaggio","Leonardo da Vinci"],"e":"The Burial of the Count of Orgaz."},{"q":"Who painted The Deposition from the Cross?","c":"Pontormo","w":["El Greco","Raphael","Michelangelo"],"e":"The Master of Color and Emotion."},{"q":"Who painted Girl with a Pearl Earring?","c":"Johannes Vermeer","w":["Leonardo da Vinci","Raphael","Fragonard"],"e":"1665."}]</script></div>
+<p><a class="jump-link jump-link--back" href="#part-3">↑ Back to Topic 3</a></p>
+<p><a id="quiz-part-4" class="jump-anchor"></a></p>
+<h3>📝 Topic 4 Quiz — Modern Art</h3>
+<div class="quiz" data-quiz><script type="application/json" class="quiz-data">[{"q":"Which movement was a necessary precursor to those under the Modernist umbrella?","c":"Post-Impressionism","w":["Dadaism","Surrealism","Futurism"],"e":"It began in the waning 19th century."},{"q":"Who founded Neo-Impressionism with Georges Seurat?","c":"Paul Signac","w":["Georges Braque","Odilon Redon","Giacomo Balla"],"e":"A response to Impressionism."},{"q":"In optical mixing, what mixes the colors?","c":"The viewer's eye","w":["The paintbrush","The palette","The light bulb"],"e":"Separate dots blend from a distance."},{"q":"Separating color into individual dots or strokes of pigment is:","c":"Divisionism","w":["Pointillism","Emotionalism","Photomontage"],"e":"Pointillism is the applying of the dots."},{"q":"A skull representing mortality is an example of:","c":"Universal symbolism","w":["Cultural symbolism","Color symbolism","Literal representation"],"e":"Understood across most cultures and eras."},{"q":"Who made The Crying Spider?","c":"Odilon Redon","w":["Edvard Munch","Salvador Dalí","Raoul Hausmann"],"e":"1881, Symbolism."},{"q":"Depicting reality exactly as it appears is:","c":"Literal representation","w":["Visual language","Connotation","Emotionalism"],"e":"It has no hidden meaning."},{"q":"The key characteristic of Art Nouveau is the:","c":"Wavy, asymmetrical, organic line","w":["Straight geometric grid","Separate color dot","Cut-up photograph"],"e":"Inspired by stems, vines, and insect wings."},{"q":"Les Vingt was a group of:","c":"Twenty Belgian artists","w":["Ten French critics","Twenty Italian poets","Twelve German painters"],"e":"Among the first described as Art Nouveau."},{"q":"Who designed the Porte Dauphine entrance?","c":"Hector Guimard","w":["Henri Matisse","Paul Signac","Giacomo Balla"],"e":"1900, green cast iron and glass."},{"q":"Who gave the Fauves their nickname?","c":"Louis Vauxcelles","w":["André Breton","Filippo Marinetti","Sigmund Freud"],"e":"Fauves = Wild Beasts."},{"q":"Open Window, Collioure was painted by:","c":"Henri Matisse","w":["Vincent van Gogh","Edvard Munch","Georges Braque"],"e":"1905, Fauvism."},{"q":"Distortion, clashing colors, and rough brushwork that show inner fears describe:","c":"Expressionism","w":["Neo-Impressionism","Cubism","Art Nouveau"],"e":"Example: The Scream."},{"q":"Who pioneered Cubism?","c":"Picasso and Braque","w":["Seurat and Signac","Breton and Dalí","Marinetti and Balla"],"e":"Around 1907–1908."},{"q":"Showing an object from multiple viewpoints on one flat canvas is:","c":"Cubism","w":["Fauvism","Symbolism","Post-Impressionism"],"e":"The Cubist walks around the guitar."},{"q":"Futurism combined the shapes of Cubism with the colors of:","c":"Fauvism","w":["Symbolism","Surrealism","Dadaism"],"e":"To show rapid, dynamic movement."},{"q":"What made Futurism lose momentum?","c":"The devastation of World War I","w":["Its strict leadership","The invention of photography","The rise of Pop Art"],"e":"Reality contradicted its glorified war."},{"q":"Surrealism was launched in 1924 by:","c":"André Breton","w":["Salvador Dalí","Raoul Hausmann","Filippo Marinetti"],"e":"Through the Surrealist Manifesto."},{"q":"The lecture's modern example of Surrealism is:","c":"AI image generators and face filters","w":["Internet memes","Street graffiti","Movie posters"],"e":"They merge unrelated things."},{"q":"Dadaists were united by their opposition to:","c":"Rational thought","w":["Bright color","Dreams","Nature"],"e":"They blamed it for corrupt politics and war."},{"q":"Who made The Art Critic?","c":"Raoul Hausmann","w":["Pablo Picasso","Marcel Duchamp","Georges Seurat"],"e":"A photomontage, 1919–1920."}]</script></div>
+<p><a class="jump-link jump-link--back" href="#part-4">↑ Back to Topic 4</a></p>
+<p><a id="quiz-part-5" class="jump-anchor"></a></p>
+<h3>📝 Topic 5 Quiz — Contemporary Arts</h3>
+<div class="quiz" data-quiz><script type="application/json" class="quiz-data">[{"q":"Contemporary art results in the continuous evolution of:","c":"Visual expression","w":["Sheet music","Religious law","Ancient writing"],"e":"Across civilizations."},{"q":"Which movement tricks the eyes and brain?","c":"Optical Art","w":["Pop Art","Minimalism","Conceptual Art"],"e":"Flat images seem to move or have depth."},{"q":"Who made Zebra?","c":"Victor Vasarely","w":["Bridget Riley","Frank Stella","Donald Judd"],"e":"Op Art."},{"q":"Current was made by:","c":"Bridget Riley","w":["Yayoi Kusama","Victor Vasarely","Sol LeWitt"],"e":"Op Art."},{"q":"Comic books, ads, and packaging are typical of:","c":"Pop Art","w":["Op Art","Minimalism","Photorealism"],"e":"Popular and mass culture."},{"q":"Who made Whaam!?","c":"Roy Lichtenstein","w":["Andy Warhol","Claes Oldenburg","Tom Blackwell"],"e":"Pop Art."},{"q":"Clothespin was made by:","c":"Claes Oldenburg","w":["Anish Kapoor","Donald Judd","Joseph Kosuth"],"e":"Pop Art."},{"q":"Photorealism is also called:","c":"Superrealism","w":["Surrealism","Social realism","Magic realism"],"e":"Goal: nearly indistinguishable from a photograph."},{"q":"Who coined \"Photorealism\" in 1969?","c":"Louis K. Meisel","w":["Chuck Close","Louis Vauxcelles","Sol LeWitt"],"e":"A New York art dealer."},{"q":"Photorealism was a counter-reaction to:","c":"Abstract Expressionism","w":["Minimalism","Pop Art","Op Art"],"e":"It favored free, gestural brushwork."},{"q":"Who made People's Flowers?","c":"Richard Estes","w":["Tom Blackwell","Chuck Close","Frank Stella"],"e":"Photorealism."},{"q":"\"What you see is what you see\" is the philosophy of:","c":"Minimalism","w":["Conceptual Art","Pop Art","Installation Art"],"e":"Only essential elements remain."},{"q":"The Marriage of Reason and Squalor was made by:","c":"Frank Stella","w":["Donald Judd","Joseph Kosuth","Roy Lichtenstein"],"e":"Minimalism."},{"q":"\"The idea becomes a machine that makes the art\" was said by:","c":"Sol LeWitt","w":["Joseph Kosuth","Donald Judd","Andy Warhol"],"e":"Conceptual Art."},{"q":"One and Three Chairs belongs to:","c":"Conceptual Art","w":["Minimalism","Installation Art","Pop Art"],"e":"By Joseph Kosuth."},{"q":"Art that viewers can enter, explore, and interact with is:","c":"Installation Art","w":["Photorealism","Op Art","Minimalism"],"e":"It turns rooms or spaces into artworks."},{"q":"Who made The Weather Project?","c":"Olafur Eliasson","w":["Anish Kapoor","Yayoi Kusama","Sol LeWitt"],"e":"Installation Art."},{"q":"Woman I was made by:","c":"Willem de Kooning","w":["Jackson Pollock","Chuck Close","Bridget Riley"],"e":"Listed with Autumn Rhythm (Number 30) by Pollock."}]</script></div>
+<p><a class="jump-link jump-link--back" href="#part-5">↑ Back to Topic 5</a></p>
+<p><a id="quiz-part-6" class="jump-anchor"></a></p>
+<h3>📝 Topic 6 Quiz — Art in Asia</h3>
+<div class="quiz" data-quiz><script type="application/json" class="quiz-data">[{"q":"In Indian art, what shows which deity is represented?","c":"Gestures and held objects","w":["Size and frame","Color of the wall","Calligraphy"],"e":"Artworks tell sacred stories."},{"q":"Who commissioned the Taj Mahal?","c":"Shah Jahan","w":["Qin Shi Huang","Zhang Zeduan","Jeong Seon"],"e":"Complex completed in 1653."},{"q":"Shiva as Lord of Dance is made of:","c":"Copper alloy","w":["Marble","Fired clay","Wood"],"e":"From the Chola period."},{"q":"Ajanta: Padmapani represents:","c":"Buddhist compassion","w":["Mughal craftsmanship","Rice rituals","Imperial power"],"e":"Around the 5th century CE."},{"q":"Expressive writing with controlled brushstrokes is:","c":"Calligraphy","w":["Sanggam","Ukiyo-e","Dancheong"],"e":"A major Chinese art form."},{"q":"The Terracotta Army represents the power of:","c":"Qin Shi Huang","w":["Shah Jahan","Jeong Seon","Zhang Zeduan"],"e":"Fired clay, late 3rd century BCE."},{"q":"The David Vases are dated:","c":"1351","w":["1495","1751","1857"],"e":"Porcelain with cobalt underglaze."},{"q":"Which Chinese dynasty developed major landscape and urban paintings?","c":"Song","w":["Tang","Qin","Han"],"e":"Tang expanded Buddhist imagery."},{"q":"Ukiyo-e uses:","c":"Woodblock printing","w":["Ink and brush only","Inlaid clay","Copper casting"],"e":"Sumi-e uses ink and brushwork."},{"q":"Who made Sudden Shower over Shin-Ohashi?","c":"Utagawa Hiroshige","w":["Katsushika Hokusai","Sesshu Toyo","Jeong Seon"],"e":"1857."},{"q":"Who made Splashed-Ink Landscape?","c":"Sesshu Toyo","w":["Zhang Zeduan","Hiroshige","Hokusai"],"e":"1495, ink on paper."},{"q":"Ukiyo-e was supported by the urban population of which period?","c":"Edo","w":["Goryeo","Joseon","Chola"],"e":"It showed actors, landscapes, and everyday life."},{"q":"Sanggam refers to:","c":"Inlaid patterns on pottery","w":["Folk painting","Building decoration","Flower arrangement"],"e":"Minhwa = folk painting; dancheong = building decoration."},{"q":"Celadon is associated with which Korean period?","c":"Goryeo","w":["Joseon","Three Kingdoms","Edo"],"e":"Joseon is known for white porcelain."},{"q":"Clearing After Rain on Mount Inwang was made by:","c":"Jeong Seon","w":["Sesshu Toyo","Juan Luna","Zhang Zeduan"],"e":"1751, ink on paper."},{"q":"The Manunggul Jar represents:","c":"Secondary burial","w":["Rice harvest","Royal marriage","Buddhist prayer"],"e":"Earthenware from Palawan."},{"q":"Spoliarium shows the suffering of:","c":"Roman gladiators","w":["Filipino farmers","Spanish priests","Ifugao warriors"],"e":"By Juan Luna, 1884."},{"q":"The Bulul was made by an unidentified artist from the:","c":"Ifugao","w":["Tagalog","Cebuano","Kapampangan"],"e":"Represents ancestral guardianship and rice rituals."},{"q":"American rule in the Philippines influenced:","c":"Art education","w":["Church architecture","Secondary burial","Celadon making"],"e":"Spanish rule brought Catholic art and churches."},{"q":"Japanese prints influenced European artists through:","c":"Japonisme","w":["Mannerism","Minhwa","Les Vingt"],"e":"Part of cultural exchange."}]</script></div>
+<p><a class="jump-link jump-link--back" href="#part-6">↑ Back to Topic 6</a></p>
+<p><a id="quiz-part-7" class="jump-anchor"></a></p>
+<h3>📝 Topic 7 Quiz — The Sound of Music</h3>
+<div class="quiz" data-quiz><script type="application/json" class="quiz-data">[{"q":"Bone flutes date back over:","c":"35,000 to 40,000 years","w":["3,500 to 4,000 years","9,000 years","5,000 years"],"e":"During the Paleolithic Era."},{"q":"Imitating bird calls and animal cries is:","c":"Biomimicry","w":["Acoustic manipulation","Rhythmic dominance","Strophic form"],"e":"Early melodies imitated nature."},{"q":"Group chanting that bonded tribes served which purpose?","c":"Social cohesion","w":["Ritual and spirituality","Communication and survival","Biomimicry"],"e":"Shared beat fostered cooperation."},{"q":"Which instrument is swung overhead on a cord?","c":"Bullroarer","w":["Lithophone","Rasp","Membranophone"],"e":"It makes a low, pulsating roar."},{"q":"Lithophones are also called:","c":"Rock gongs","w":["Bone flutes","Scrapers","Drums"],"e":"Struck rocks, stalactites, and stalagmites."},{"q":"Which instrument uses stretched animal hide?","c":"Membranophone","w":["Bullroarer","Lithophone","Rasp"],"e":"Membranophones are drums."},{"q":"Philippine folk songs are usually:","c":"Without a known original composer","w":["Written by professionals","Published by Tin Pan Alley","Purely instrumental"],"e":"They are passed down orally."},{"q":"Which instruments came with the colonization periods?","c":"Guitar and bandurria","w":["Kulintang and bamboo flute","Gongs and lutes","Banjo and fiddle"],"e":"Kulintang gongs are pre-colonial."},{"q":"Using the same melody for every stanza is:","c":"Strophic form","w":["Oral tradition","Simple structure","Verse-chorus form"],"e":"Even when the lyrics change."},{"q":"Atin Cu Pung Singsing is a folk song in:","c":"Kapampangan","w":["Tagalog","Hiligaynon","Ilocano"],"e":"About a missing heirloom ring."},{"q":"Dandansoy is a:","c":"Farewell song","w":["Courtship song","Song about vegetables","Song about a butterfly"],"e":"Visayan, sung in Hiligaynon."},{"q":"Masdan Mo Ang Kapaligiran is by:","c":"Asin","w":["Hotdog","VST & Company","Noel Cabangon"],"e":"Pinoy Folk Rock."},{"q":"Romantic ballads originated in:","c":"Europe, 13th to 15th centuries","w":["New York, 1890s","The Bronx, 1970s","Southern United States"],"e":"From European folk traditions in the Middle Ages."},{"q":"All of Me (2013) is by:","c":"John Legend","w":["Bruno Mars","Elvis Presley","Kenny Rogers"],"e":"Listed as a romantic ballad."},{"q":"Country music combined European folk traditions with:","c":"African American influences","w":["Manila Sound","Japanese prints","Indigenous gongs"],"e":"It originated in the Southern United States."},{"q":"Blowin' in the Wind is by:","c":"Bob Dylan","w":["Woody Guthrie","John Denver","Simon & Garfunkel"],"e":"Listed as folk."},{"q":"The Gambler is by:","c":"Kenny Rogers","w":["John Denver","Bob Dylan","Woody Guthrie"],"e":"Listed as country."},{"q":"Tin Pan Alley was a:","c":"New York song-publishing industry","w":["British rock band","Bronx dance style","Manila recording studio"],"e":"It mass-produced sheet music in the 1890s."},{"q":"Who led the rise of rock and roll in the 1950s?","c":"Elvis Presley","w":["The Beatles","ABBA","Michael Jackson"],"e":"The Beatles took pop worldwide in the 1960s."},{"q":"Which group performed \"Awitin Mo at Isasayaw Ko\"?","c":"VST & Company","w":["Hotdog","Asin","ABBA"],"e":"Manila Sound, mid-1970s."},{"q":"Hip-hop originated in:","c":"The Bronx, New York City","w":["Los Angeles","Nashville","London"],"e":"Early 1970s."},{"q":"Which hip-hop element is aural?","c":"DJing","w":["MCing","Breaking","Knowledge"],"e":"MCing is oral."},{"q":"Which hip-hop element is mental?","c":"Knowledge","w":["Graffiti Art","MCing","DJing"],"e":"Understanding its history, values, identity, and messages."}]</script></div>
+<p><a class="jump-link jump-link--back" href="#part-7">↑ Back to Topic 7</a></p>
+<p><a id="quiz-mock" class="jump-anchor"></a></p>
+<h3>📝 MOCK EXAM (MIXED)</h3>
+<div class="quiz" data-quiz><script type="application/json" class="quiz-data">[{"q":"When a line meets up to enclose a space, it forms a:","c":"Shape","w":["Form","Value","Texture"],"e":"Form adds depth."},{"q":"Where should an artist put the most contrast?","c":"At the focal point","w":["At the edges","In the background","Along the horizon"],"e":"High contrast draws the eye."},{"q":"Which artwork illustrates proportion?","c":"The Vitruvian Man","w":["The Great Wave off Kanagawa","The Gulf Stream","Water Lilies"],"e":"The Great Wave illustrates scale."},{"q":"Which principle avoids monotony through differences?","c":"Variety","w":["Unity","Balance","Pattern"],"e":"Example: The Starry Night."},{"q":"Curved lines suggest:","c":"Comfort and ease","w":["Turmoil","Strength","Dynamism"],"e":"They relate to the natural world."},{"q":"Choosing a meaningful practice and starting to commit is:","c":"Settling","w":["Seeking","Surrender","Soaring"],"e":"Phase 2 of soul making."},{"q":"What helps an artist comment on an image's original meaning?","c":"Recontextualization","w":["Extemporization","Divisionism","Biomimicry"],"e":"A key idea in appropriation."},{"q":"Campbell's Soup Cans explored mass media and:","c":"Consumerism","w":["Spirituality","Nature","Anxiety"],"e":"By Andy Warhol, Pop Art."},{"q":"The worry about mistakes or judgment is which challenge?","c":"Fear and Self-Doubt","w":["Mental Blocks","Organizing Ideas","Unexpected Changes"],"e":"It may limit creative expression."},{"q":"Charlie Parker is associated with:","c":"Bebop jazz","w":["Contact dance","Theater Games","Drip painting"],"e":"Complex melodies and spontaneous solos."},{"q":"The concept represented by a sign's physical form is the:","c":"Signified","w":["Signifier","Icon","Index"],"e":"Example: love."},{"q":"A photograph of a soldier holding a flag is the example for which plane?","c":"Iconic","w":["Semiotic","Contextual","Historical"],"e":"What the audience literally sees."},{"q":"Protest banners fall under which context?","c":"Political","w":["Personal","Cultural","Historical"],"e":"Along with campaign posters and political cartoons."},{"q":"The Lascaux Cave Paintings belong to the:","c":"Paleolithic Era","w":["Mesolithic Era","Neolithic Era","Han Dynasty"],"e":"Deep inside caves."},{"q":"Chad's rock art records the transition of the:","c":"Sahara","w":["Nile","Tigris","Andes"],"e":"From lush savanna to dry desert."},{"q":"Nefertiti was the Great Royal Wife of:","c":"Akhenaten","w":["Tutankhamun","Narmer","Shah Jahan"],"e":"Her bust is painted stucco-coated limestone."},{"q":"The Discobolus shows an athlete preparing to:","c":"Throw a discus","w":["Run a race","Lift a stone","Wrestle"],"e":"It shows the ideal human form."},{"q":"Which movement came right after the Baroque in the lecture?","c":"Rococo","w":["Mannerism","Neoclassicism","Realism"],"e":"Rococo developed from the Baroque style."},{"q":"Who painted The Creation of Adam?","c":"Michelangelo","w":["Raphael","Leonardo da Vinci","El Greco"],"e":"The Master Sculptor."},{"q":"The power of nature and intense feeling define:","c":"Romanticism","w":["Neoclassicism","Rococo","Renaissance"],"e":"It contrasts with reason and order."},{"q":"Who painted The Gleaners?","c":"Jean-François Millet","w":["Eugène Delacroix","Johannes Vermeer","Fragonard"],"e":"Realism."},{"q":"A Sunday on La Grande Jatte is by:","c":"Georges Seurat","w":["Paul Signac","Vincent van Gogh","Claude Monet"],"e":"Neo-Impressionism."},{"q":"Intense, unmixed paint put directly on canvas is typical of:","c":"Fauvism","w":["Cubism","Symbolism","Dadaism"],"e":"Vivid colors straight from tubes."},{"q":"The Scream was painted by:","c":"Edvard Munch","w":["Odilon Redon","Henri Matisse","Vincent van Gogh"],"e":"1893."},{"q":"Dynamism of a Dog on a Leash belongs to:","c":"Futurism","w":["Cubism","Surrealism","Fauvism"],"e":"Giacomo Balla, 1912."},{"q":"Surrealism was heavily influenced by the psychoanalysis of:","c":"Sigmund Freud","w":["André Breton","Louis Vauxcelles","Filippo Marinetti"],"e":"It merges dreams with reality."},{"q":"The lecture's modern example of Dadaism is:","c":"Internet memes","w":["Face filters","Infinity rooms","Comic books"],"e":"Dadaists pioneered photomontage."},{"q":"Copying past styles like Renaissance or Gothic is:","c":"Historical imitation","w":["Organic line","Visual language","Non-naturalistic depiction"],"e":"Art Nouveau rejected it."},{"q":"Marilyn Diptych is by:","c":"Andy Warhol","w":["Roy Lichtenstein","Claes Oldenburg","Chuck Close"],"e":"Pop Art."},{"q":"Cloud Gate is by:","c":"Anish Kapoor","w":["Olafur Eliasson","Yayoi Kusama","Donald Judd"],"e":"Listed under Installation Art."},{"q":"The Stack is by:","c":"Donald Judd","w":["Frank Stella","Sol LeWitt","Joseph Kosuth"],"e":"Minimalism."},{"q":"Black Harley, Late Afternoon is by:","c":"Tom Blackwell","w":["Richard Estes","Chuck Close","Victor Vasarely"],"e":"Photorealism."},{"q":"Dancheong decorates:","c":"Traditional buildings","w":["Pottery","Handscrolls","Rice figures"],"e":"Korea."},{"q":"Qingming Festival River Detail is by:","c":"Zhang Zeduan","w":["Sesshu Toyo","Jeong Seon","Hokusai"],"e":"Early 12th century."},{"q":"The Moon Jar is from which period?","c":"Joseon","w":["Goryeo","Edo","Song"],"e":"White porcelain, 18th century."},{"q":"Mughal courts supported painting and:","c":"Indo-Islamic architecture","w":["Ukiyo-e prints","Celadon ceramics","Bronze vessels"],"e":"Taj Mahal = Mughal craftsmanship."},{"q":"In the Philippines, Spanish rule introduced:","c":"Catholic art and church architecture","w":["Pottery and metalwork","Art education","Woodblock printing"],"e":"Pottery and metalwork were pre-colonial."},{"q":"Cave paintings often cluster where the:","c":"Resonance is highest","w":["Light is brightest","Walls are lowest","Entrance is nearest"],"e":"Suggesting music was paired with visual art."},{"q":"Leron Leron Sinta is about:","c":"Courtship and papaya climbing","w":["A missing ring","A nipa hut","A farewell"],"e":"A playful Tagalog folk song."},{"q":"Manila Sound helped lay the groundwork for:","c":"OPM","w":["Kulintang","Pinoy Folk Rock","Hip-hop"],"e":"Original Pilipino Music."},{"q":"Take Me Home, Country Roads is by:","c":"John Denver","w":["Kenny Rogers","Dolly Parton","Woody Guthrie"],"e":"Country."},{"q":"MC stands for:","c":"Master of Ceremonies","w":["Music Conductor","Main Composer","Mix Controller"],"e":"MCing is the oral element."}]</script></div>
+<p><a class="jump-link jump-link--back" href="#all-quizzes">↑ Back to the quiz list</a></p>
+
+  </div>
+  <div class="note-nav">
+    <a href="Y1S1-GE5-midterm.html" class="note-nav-prev">← GE5</a>
+    <a href="Y1S1-GE9-midterm.html" class="note-nav-next">GE9 →</a>
+  </div>
+</article>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <p class="footer-copyright">© 2026 DtvKuro, Tarub Corp.</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/dtvkuroo/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="https://github.com/DtvKuro?tab=repositories" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        </a>
+        <a href="https://www.facebook.com/joachimjade.japos" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+</body>
+</html>
