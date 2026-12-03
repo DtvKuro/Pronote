@@ -1,0 +1,1753 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-mode="school">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'dark');</script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%237c3aed'/><text x='16' y='23' font-family='Arial' font-weight='bold' font-size='20' fill='white' text-anchor='middle'>P</text></svg>">
+  <title>Pronote | GE5 Purposive Communication — Finals</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/school.css">
+</head>
+<body data-page-type="note">
+  <div class="progress-bar" id="progressBar"></div>
+  <nav class="nav">
+    <div class="nav-container">
+      <button class="notes-menu-toggle" aria-label="Browse notes" aria-expanded="false"><span></span><span></span><span></span></button>
+      <a href="../index.html" class="nav-logo">Pronote</a>
+      <div class="mode-switch" role="group" aria-label="Switch notes collection"><a href="../../index.html" class="mode-switch-btn" data-mode-target="dev">Dev</a><a href="../../school/index.html" class="mode-switch-btn active" data-mode-target="school">School</a></div>
+      <div class="nav-search" id="navSearch">
+        <input type="text" class="nav-search-input" id="searchInput" placeholder="Search..." aria-label="Search">
+        <button class="nav-search-close" id="searchClose" aria-label="Close search">&times;</button>
+        <div class="search-nav-panel" id="searchNavPanel" style="display:none">
+          <span id="searchMatchInfo"></span>
+          <button class="search-nav-btn" id="searchPrevBtn" aria-label="Previous match">&uarr;</button>
+          <button class="search-nav-btn" id="searchNextBtn" aria-label="Next match">&darr;</button>
+        </div>
+      </div>
+      <button class="nav-search-toggle" id="searchToggle" aria-label="Search" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+      <a href="../../cysql/index.html" class="nav-cysql" title="CySQL Playground" target="_blank">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"/></svg>
+        <span>CySQL</span>
+      </a>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="notes-menu-overlay"></div>
+  <aside class="notes-menu">
+    <div class="notes-menu-header">
+      <h3>All Notes</h3>
+      <button class="notes-menu-close" aria-label="Close menu">&times;</button>
+    </div>
+    <div class="notes-menu-body">
+      <a href="../../cysql/index.html" class="notes-menu-cysql" target="_blank">CySQL Playground</a>
+      <div class="notes-menu-category">
+  <h4 class="notes-menu-category-title">1st Year · 1st Sem</h4>
+  <ul class="notes-menu-list">
+        <li><a href="Y1S1-CC1-finals.html" class="notes-menu-link"><span class="notes-menu-code">CC1</span> Introduction to Computing</a></li>
+        <li><a href="Y1S1-CC2-finals.html" class="notes-menu-link"><span class="notes-menu-code">CC2</span> Fundamentals of Programming</a></li>
+        <li><a href="Y1S1-HCI101-finals.html" class="notes-menu-link"><span class="notes-menu-code">HCI101</span> Introduction to Human-Computer Interaction</a></li>
+        <li><a href="Y1S1-GE4-finals.html" class="notes-menu-link"><span class="notes-menu-code">GE4</span> Mathematics in the Modern World</a></li>
+        <li><a href="Y1S1-GE5-finals.html" class="notes-menu-link active"><span class="notes-menu-code">GE5</span> Purposive Communication</a></li>
+        <li><a href="Y1S1-GE6-finals.html" class="notes-menu-link"><span class="notes-menu-code">GE6</span> Art Appreciation</a></li>
+        <li><a href="Y1S1-GE9-midterm.html" class="notes-menu-link"><span class="notes-menu-code">GE9</span> Readings in Philippine History</a></li>
+        <li><a href="Y1S1-PATHFIT1-midterm.html" class="notes-menu-link"><span class="notes-menu-code">PATHFIT1</span> Physical Activity Towards Health and Fitness 1</a></li>
+  </ul>
+</div>
+
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="skeleton-loader" id="skeletonLoader">
+      <div class="skeleton-bar skeleton-bar--title"></div>
+      <div class="skeleton-bar skeleton-bar--text"></div>
+      <div class="skeleton-bar skeleton-bar--text skeleton-bar--short"></div>
+      <div class="skeleton-bar skeleton-bar--text"></div>
+    </div>
+    <article class="note-page">
+  <div class="note-header">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a>
+      <span class="breadcrumb-sep">&rsaquo;</span>
+      <span>1st Year · 1st Sem</span>
+      <span class="breadcrumb-sep">&rsaquo;</span>
+      <span class="breadcrumb-current">Purposive Communication</span>
+    </nav>
+    <div class="note-actions">
+      <button class="note-action-btn" id="shareBtn" aria-label="Copy link" title="Share">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+      </button>
+      <button class="note-action-btn" id="exportPdfBtn" aria-label="Export PDF" title="Export PDF">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      </button>
+    </div>
+  </div>
+  <p class="note-eyebrow"><span class="note-code">GE5</span><span class="note-units">1st Year · 1st Sem</span></p>
+  <h1 class="note-title">Purposive Communication</h1>
+  <p class="note-meta">Last updated: December 4, 2026</p>
+  <nav class="term-tabs" aria-label="Exam period"><a href="Y1S1-GE5-midterm.html" class="term-tab">Midterm</a><a href="Y1S1-GE5-finals.html" class="term-tab active" aria-current="page">Finals</a></nav>
+  <div class="note-content">
+    <blockquote>
+<p>Covers: Lesson 1 Ethical Communication in the Glocal Context (identity and culture, cultural perspectives, intercultural competence, perception, cultural dimensions, culture shock and immigration, glocalization) · Lesson 2 Communication and Globalization · Lesson 3 Communication in the Professions · Lesson 4 Communication for Academic Purposes (reading academic and visual texts, generating ideas, position papers, quoting, paraphrasing, summarizing) · Lesson 5 Communication for Various Purposes (informative, persuasive, argumentative, public speaking, interviews).</p>
+</blockquote>
+<blockquote>
+<p><strong>How to use this:</strong> Sections 1–5 follow the five finals lessons. Some terms have <strong>two names</strong> depending on the handout (for example, the culture shock stages); both are shown so you recognize either one on the exam. Section 6 lists easy-to-confuse pairs, Section 7 has essay practice with sample answers, and Section 8 is a last-minute memory guide. One mixed <strong>Quick Check</strong> quiz is at the very end.</p>
+</blockquote>
+<hr>
+<h2>1. Ethical Communication in the Glocal Context</h2>
+<h3>Identity and Culture</h3>
+<p><strong>Identity</strong> can be shaped by <strong>religion, class, gender, race, ethnicity, and civilization</strong>. These sources influence how people see themselves and how they communicate.</p>
+<table>
+<thead>
+<tr>
+<th>Source of identity</th>
+<th>Key idea</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Religion</strong></td>
+<td>Shapes <strong>values, daily practices, belonging</strong>, and sometimes <strong>conflict</strong></td>
+</tr>
+<tr>
+<td><strong>Class</strong></td>
+<td><strong>Marx and Engels</strong> connected class to <strong>ownership and labor</strong>. <strong>Weber</strong> emphasized <strong>wealth, status, and power</strong>. Historical examples: <strong>Tagalog social classes</strong>, the <strong>Indian caste system</strong>, <strong>France&#39;s three estates</strong></td>
+</tr>
+<tr>
+<td><strong>Gender</strong></td>
+<td>Distinguish <strong>biological sex</strong>, <strong>gender identity</strong>, and <strong>gender expression</strong>. Gender expression may follow or differ from cultural expectations</td>
+</tr>
+<tr>
+<td><strong>Feminist theory</strong></td>
+<td>Examines how <strong>gender roles and power</strong> affect education, work, health care, family life, and political participation. <strong>Standpoint theories</strong>: women&#39;s experiences can reveal inequalities</td>
+</tr>
+<tr>
+<td><strong>Race and ethnicity</strong></td>
+<td><strong>Race</strong> is commonly associated with <strong>visible features</strong> such as skin color. <strong>Ethnicity</strong> refers to <strong>shared ancestry, heritage, and culture</strong> (language, customs, names, religion)</td>
+</tr>
+<tr>
+<td><strong>Civilization</strong></td>
+<td>Some historical views treated <strong>Western civilization as superior</strong>. Such rankings are <strong>biased</strong>, not neutral descriptions of cultures</td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>Culture</strong>: a group&#39;s <strong>shared experiences, behaviors, values, and assumptions</strong>, passed through generations and changed through contact with other cultures.</li>
+<li><strong>Cultural identity</strong>: a person&#39;s <strong>sense of belonging</strong> to a group with shared symbols, meanings, and behavior norms.</li>
+<li><strong>Intercultural communication</strong>: communication between people from <strong>different cultural backgrounds</strong>.</li>
+</ul>
+<h3>Five Elements of Culture</h3>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Meaning</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>1. Symbols</strong></td>
+<td>Things that <strong>represent something else</strong></td>
+<td>The <strong>Olympic rings</strong></td>
+</tr>
+<tr>
+<td><strong>2. Rituals</strong></td>
+<td><strong>Shared cultural activities</strong></td>
+<td>Weddings, graduations, religious ceremonies</td>
+</tr>
+<tr>
+<td><strong>3. Values</strong></td>
+<td><strong>Beliefs</strong> that guide people&#39;s goals and choices</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>4. Heroes</strong></td>
+<td><strong>Real or imaginary people</strong> who model valued behavior</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>5. Myths</strong></td>
+<td><strong>Stories passed through generations</strong> that express cultural values</td>
+<td></td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Mnemonic:</strong> <strong>S</strong>ome <strong>R</strong>eal <strong>V</strong>alues <strong>H</strong>ave <strong>M</strong>eaning = Symbols, Rituals, Values, Heroes, Myths</p>
+</blockquote>
+<h3>Communication and Cultural Perspectives</h3>
+<p>There are <strong>two perspectives</strong> of communication: the <strong>Confucian</strong> perspective and the <strong>Western</strong> perspective.</p>
+<h4>Confucian Perspective</h4>
+<ul>
+<li>An <strong>ethical-moral system</strong> associated with <strong>Confucius</strong>.</li>
+<li>Emphasizes <strong>morality, merit</strong>, and ethical relationships in the <strong>family, community, and state (government)</strong>.</li>
+<li><strong>Filial piety</strong>: <strong>loyalty and reverence/respect</strong> toward parents and elders (honoring and respecting elders).</li>
+<li>The lesson also describes <strong>he</strong> as <strong>harmony, peace, unity, and kindness</strong>.</li>
+</ul>
+<p><strong>The five relationships (and the virtue of each)</strong></p>
+<table>
+<thead>
+<tr>
+<th>Relationship</th>
+<th>Virtue</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>1. Ruler and subjects</strong></td>
+<td><strong>Righteousness</strong></td>
+</tr>
+<tr>
+<td><strong>2. Husband and wife</strong></td>
+<td><strong>Chaste conduct</strong></td>
+</tr>
+<tr>
+<td><strong>3. Father and son</strong></td>
+<td><strong>Love</strong></td>
+</tr>
+<tr>
+<td><strong>4. Elder brother and younger brother</strong></td>
+<td><strong>Order</strong></td>
+</tr>
+<tr>
+<td><strong>5. Friend and friend</strong></td>
+<td><strong>Faithfulness</strong></td>
+</tr>
+</tbody></table>
+<p><strong>Five effects of Confucianism on communication</strong></p>
+<table>
+<thead>
+<tr>
+<th>Effect</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>1. Particularism</strong></td>
+<td>Communication rules <strong>change with status, intimacy (relationship), and context (situation)</strong>. Example: a person&#39;s <strong>age</strong> guides the respectful form of address</td>
+</tr>
+<tr>
+<td><strong>2. Role of intermediaries</strong></td>
+<td>A <strong>third person</strong> helps establish a relationship or resolve disagreement</td>
+</tr>
+<tr>
+<td><strong>3. Reciprocity</strong></td>
+<td><strong>Complementary obligations</strong> in relationships, involving <strong>gratitude and indebtedness</strong>; people value returning help and keeping balance</td>
+</tr>
+<tr>
+<td><strong>4. In-group / out-group distinction</strong></td>
+<td>People communicate more freely with <strong>members of their group</strong> than with outsiders</td>
+</tr>
+<tr>
+<td><strong>5. Overlap of personal and public relationships</strong></td>
+<td><strong>Work and social</strong> relationships may overlap</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Mnemonic:</strong> <strong>P</strong>lease <strong>I</strong>nvite <strong>R</strong>elatives <strong>I</strong>n <strong>O</strong>ften = Particularism, Intermediaries, Reciprocity, In-group/out-group, Overlap</p>
+</blockquote>
+<h4>Western Perspective</h4>
+<ul>
+<li>Associated with the <strong>study of communication in ancient Greece</strong>.</li>
+<li>Connected to <strong>Aristotle&#39;s</strong> works <em><strong>Rhetoric</strong></em> and <em><strong>Poetics</strong></em>.</li>
+<li><strong>Aristotle&#39;s model:</strong> <strong>speaker, speech act, audience, purpose</strong>.</li>
+<li><strong>Transmission models</strong> identify the <strong>source, encoding, message, channel, noise, receiver, decoding, feedback, and context</strong>.</li>
+</ul>
+<blockquote>
+<p><strong>Example:</strong> In a video presentation, the speaker <strong>encodes</strong> an idea into words and images. The audience <strong>decodes</strong> it. Questions are <strong>feedback</strong>, while poor audio acts as <strong>noise</strong>.</p>
+</blockquote>
+<h3>Media and Intercultural Communication</h3>
+<ul>
+<li>A <strong>channel or medium</strong> carries a message. Letters once traveled through <strong>couriers</strong>; <strong>social media</strong> now lets people share messages and images quickly and form <strong>online communities</strong>.</li>
+<li><strong>Internet language:</strong> English was prominent in <strong>early computing</strong>, and early character systems did not support every writing system equally. This raises questions about <strong>English&#39;s influence</strong>, local-language use, and whether technology <strong>connects or divides</strong> language communities.</li>
+</ul>
+<h3>Intercultural Communication Competence</h3>
+<p><strong>Intercultural communication competence</strong> = the ability to <strong>communicate effectively across cultures</strong> (in intercultural settings).</p>
+<p><strong>Chen and Starosta&#39;s Model (3 components)</strong></p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Also called</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Affective</strong></td>
+<td><strong>Intercultural sensitivity</strong></td>
+<td><strong>Acknowledge and respect</strong> cultural differences</td>
+</tr>
+<tr>
+<td><strong>Cognitive</strong></td>
+<td><strong>Intercultural awareness</strong></td>
+<td>Understand <strong>your own cultural identity</strong> and <strong>how cultures vary</strong></td>
+</tr>
+<tr>
+<td><strong>Behavioral</strong></td>
+<td><strong>Intercultural adroitness</strong></td>
+<td>Use suitable <strong>verbal and nonverbal skills</strong>, <strong>message skills</strong>, appropriate <strong>self-disclosure</strong>, <strong>behavioral flexibility</strong>, and <strong>interaction management</strong></td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Memory trick:</strong> <strong>A</strong>ffective = <strong>feel</strong> (respect) · <strong>C</strong>ognitive = <strong>know</strong> (understand) · <strong>B</strong>ehavioral = <strong>do</strong> (act appropriately).</p>
+</blockquote>
+<p><strong>Four skill areas of intercultural communication</strong></p>
+<table>
+<thead>
+<tr>
+<th>Skill area</th>
+<th>What it includes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>1. Personality strength</strong></td>
+<td><strong>Self-concept, self-disclosure, self-monitoring, social relaxation</strong></td>
+</tr>
+<tr>
+<td><strong>2. Communication skills</strong></td>
+<td><strong>Verbal and nonverbal behaviors, message skills, behavioral flexibility, interaction management (conversation management), social skills</strong></td>
+</tr>
+<tr>
+<td><strong>3. Psychological adjustment</strong></td>
+<td>Adapting to unfamiliar settings; handling the <strong>physical, psychological, and communication stresses</strong> of living in a new culture, including <strong>culture shock</strong></td>
+</tr>
+<tr>
+<td><strong>4. Cultural awareness</strong></td>
+<td>Understanding cultural differences, recognizing different values, and <strong>learning the customs and social systems</strong> of the culture you interact with; respecting other cultures</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Self-concept</strong></td>
+<td>How a person <strong>views themselves</strong></td>
+</tr>
+<tr>
+<td><strong>Self-disclosure</strong></td>
+<td>Willingness to <strong>openly and appropriately reveal</strong> information about oneself</td>
+</tr>
+<tr>
+<td><strong>Self-monitoring</strong></td>
+<td>Using <strong>social comparison</strong> to control and modify self-presentation and behavior</td>
+</tr>
+<tr>
+<td><strong>Social relaxation</strong></td>
+<td>Ability to show <strong>little anxiety</strong> during communication</td>
+</tr>
+<tr>
+<td><strong>Behavioral flexibility</strong></td>
+<td>Ability to <strong>select appropriate behavior</strong> in different contexts</td>
+</tr>
+<tr>
+<td><strong>Interaction management</strong></td>
+<td>Ability to handle the <strong>procedural aspects</strong> of a conversation</td>
+</tr>
+</tbody></table>
+<p><strong>Rhetorical sensitivity</strong> = choosing how to communicate <strong>with the receiver in mind</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Focus</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Noble selves</strong></td>
+<td>Focus mainly on <strong>themselves</strong></td>
+</tr>
+<tr>
+<td><strong>Rhetorical reflectors</strong></td>
+<td>Focus mainly on <strong>others&#39; expectations</strong></td>
+</tr>
+<tr>
+<td><strong>Rhetorical sensitives</strong></td>
+<td><strong>Balance both</strong></td>
+</tr>
+</tbody></table>
+<h3>Ethical Intercultural Communication</h3>
+<ol>
+<li><strong>Respect</strong> people from other cultures and avoid belittling their identity.</li>
+<li>Describe your understanding <strong>honestly and accurately</strong>; do not deliberately mislead.</li>
+<li>Respect others&#39; <strong>right to express distinctive views</strong>.</li>
+<li>Look for <strong>shared beliefs and values</strong> without pretending differences do not exist.</li>
+</ol>
+<h3>Barriers and Harmful Communication</h3>
+<table>
+<thead>
+<tr>
+<th>Barrier</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Anxiety</strong></td>
+<td><strong>Worry</strong> about unfamiliar expectations distracts from the interaction</td>
+</tr>
+<tr>
+<td><strong>Prejudice</strong></td>
+<td><strong>Irrational dislike or suspicion</strong> of a group; judging people by <strong>group traits</strong> instead of individual merit</td>
+</tr>
+<tr>
+<td><strong>Racism</strong></td>
+<td>Beliefs or practices that create <strong>racial privilege</strong> or social advantages</td>
+</tr>
+<tr>
+<td><strong>Assuming similarity</strong></td>
+<td>Assuming people from another culture <strong>share your habits</strong></td>
+</tr>
+<tr>
+<td><strong>Ethnocentrism</strong></td>
+<td>Judging another culture <strong>by your own culture&#39;s standards</strong> and viewing your own as <strong>superior</strong></td>
+</tr>
+<tr>
+<td><strong>Microaggressions</strong></td>
+<td><strong>Everyday slights</strong>, sometimes unintended, that still cause harm</td>
+</tr>
+<tr>
+<td><strong>Hate speech</strong></td>
+<td><strong>Threats or slurs</strong> aimed at groups. Communication can spread prejudice or help challenge it</td>
+</tr>
+</tbody></table>
+<h3>Culture and Perception</h3>
+<p>Culture affects how people perceive. <strong>Perception has three steps:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Meaning</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>1. Selection</strong></td>
+<td><strong>Choosing which stimuli</strong> to notice</td>
+<td>In a noisy airport you still notice <strong>your name</strong>. Language experience affects which sounds you hear, e.g. Japanese <strong>obasan</strong> vs <strong>obaasan</strong></td>
+</tr>
+<tr>
+<td><strong>2. Organization</strong></td>
+<td><strong>Grouping details</strong> into meaningful categories</td>
+<td>Culture and language affect how people group things</td>
+</tr>
+<tr>
+<td><strong>3. Interpretation</strong></td>
+<td><strong>Attaching meaning</strong> to what you sense (similar to <strong>decoding</strong>)</td>
+<td></td>
+</tr>
+</tbody></table>
+<h3>Cultural Value Dimensions</h3>
+<h4>Hofstede&#39;s Cultural Dimensions</h4>
+<ul>
+<li><strong>Geert Hofstede</strong> studied more than <strong>100,000 IBM employees</strong> in <strong>40 countries</strong> and published his research on cultural values in <strong>1980</strong>.</li>
+<li>His findings describe values at the <strong>national level</strong>, <strong>not</strong> rules for every individual.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Individualism – Collectivism</strong></td>
+<td><strong>Loosely structured</strong> vs <strong>tightly integrated</strong> cultures</td>
+</tr>
+<tr>
+<td><strong>Masculinity – Femininity</strong></td>
+<td>Whether the dominant values are <strong>assertive</strong> or <strong>nurturing</strong></td>
+</tr>
+<tr>
+<td><strong>Power Distance</strong></td>
+<td>How <strong>influence (power) is distributed</strong> within a culture</td>
+</tr>
+<tr>
+<td><strong>Uncertainty Avoidance</strong></td>
+<td><strong>Tolerance of ambiguity</strong> and acceptance of <strong>risk</strong></td>
+</tr>
+</tbody></table>
+<h4>Trompenaars and Hampden-Turner&#39;s Seven Dimensions</h4>
+<p>This model identified <strong>seven</strong> cultural dimensions and attempted to <strong>expand Hofstede&#39;s work</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>1. Universalism vs. particularism</strong></td>
+<td><strong>Rules</strong> vs <strong>relationships and circumstances</strong></td>
+</tr>
+<tr>
+<td><strong>2. Individualism vs. communitarianism</strong></td>
+<td>The <strong>individual</strong> vs the <strong>group</strong></td>
+</tr>
+<tr>
+<td><strong>3. Specific vs. diffuse</strong></td>
+<td>Work and personal life kept <strong>separate</strong> vs allowed to <strong>overlap</strong></td>
+</tr>
+<tr>
+<td><strong>4. Neutral vs. emotional</strong></td>
+<td><strong>Controlling</strong> emotion vs <strong>expressing</strong> it openly</td>
+</tr>
+<tr>
+<td><strong>5. Achievement vs. ascription</strong></td>
+<td>Valuing <strong>performance</strong> vs <strong>status, title, or position</strong></td>
+</tr>
+<tr>
+<td><strong>6. Sequential vs. synchronous time</strong></td>
+<td>Following <strong>schedules and task order</strong> vs handling <strong>multiple tasks</strong> with flexible plans</td>
+</tr>
+<tr>
+<td><strong>7. Internal vs. outer direction</strong></td>
+<td>People can <strong>shape</strong> their environment vs people <strong>adapt</strong> to it</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Remember:</strong> These dimensions describe <strong>broad patterns</strong>. Don&#39;t assume every person from a country behaves the same way.</p>
+</blockquote>
+<h3>Culture Shock and Immigration</h3>
+<ul>
+<li><strong>Culture shock</strong>: the <strong>disorientation or anxiety</strong> some people feel when living in a <strong>foreign country</strong>, when familiar ways of behaving no longer work.</li>
+<li>The term was popularized by anthropologist <strong>Kalervo Oberg</strong> in <strong>1960</strong>.</li>
+</ul>
+<p><strong>Five stages of culture shock</strong> (the two handouts use different names for the same stages)</p>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Name 1</th>
+<th>Name 2</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>1</strong></td>
+<td><strong>Honeymoon</strong></td>
+<td><strong>Initial contact</strong></td>
+<td>New experiences feel <strong>exciting</strong></td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td><strong>Hostility / Frustration</strong></td>
+<td><strong>Disintegration</strong></td>
+<td>Familiar cues fail; <strong>frustration</strong>, irritation, isolation, difficulty adjusting</td>
+</tr>
+<tr>
+<td><strong>3</strong></td>
+<td><strong>Reintegration</strong></td>
+<td><strong>Reintegration</strong></td>
+<td>The person <strong>functions more</strong> but may feel <strong>anger or resentment</strong> toward the new culture</td>
+</tr>
+<tr>
+<td><strong>4</strong></td>
+<td><strong>Gradual Adjustment</strong></td>
+<td><strong>Gradual Adjustment</strong></td>
+<td>Sees <strong>good and bad</strong> in both cultures; feels more comfortable</td>
+</tr>
+<tr>
+<td><strong>5</strong></td>
+<td><strong>Adaptation</strong></td>
+<td><strong>Biculturalism</strong></td>
+<td>Becomes <strong>accustomed</strong> to the new culture; can function comfortably in <strong>both</strong> cultures</td>
+</tr>
+</tbody></table>
+<p><strong>Topics concerning immigration</strong> (from the notes)</p>
+<ul>
+<li>Effects on nations</li>
+<li>Physical stresses</li>
+<li>Psychological stresses</li>
+<li>Communication stresses</li>
+<li>Intercultural communication challenges</li>
+<li>Regulators of human life and global conflicts</li>
+</ul>
+<p><strong>Adjusting to a new culture:</strong> learn its <strong>customs, values, and communication practices</strong>; recognize that some behaviors differ from your home culture; be <strong>open-minded, patient, and respectful</strong>.</p>
+<h3>Glocalization</h3>
+<p><strong>Glocalization</strong> = adapting a product or service for <strong>local markets</strong> while distributing it <strong>globally</strong>.</p>
+<blockquote>
+<p><strong>Examples:</strong> <strong>McDonald&#39;s</strong> serves <strong>spaghetti in the Philippines</strong> and <strong>beef-free patties in India</strong>.</p>
+</blockquote>
+<blockquote>
+<p><strong>Activity:</strong> The lesson closes on <strong>respect for diversity</strong> with an art activity (drawing diversity and respect). Rubric: <strong>originality, effort, expression, technique, message, symbolism</strong>.</p>
+</blockquote>
+<hr>
+<h2>2. Communication and Globalization</h2>
+<h3>Key Definitions</h3>
+<ul>
+<li><strong>Globalization</strong>: the process of <strong>interaction and integration</strong> among <strong>people, companies, and governments</strong> of different nations, supported by <strong>trade, investment, and information technology</strong>. It affects <strong>culture, the economy, the environment</strong>, and people&#39;s <strong>well-being</strong>.</li>
+<li><strong>Communication</strong>: the <strong>symbolic act of sharing ideas, emotions, attitudes, and perceptions</strong>. Effective communication needs <strong>skills and empathy</strong>.</li>
+<li>Communication is expressed through <strong>written or spoken words, gestures, signals, signs, and images</strong> (and other modes).</li>
+<li>Globalization <strong>increases intercultural and international communication</strong>, which can be challenging because <strong>cultural differences</strong> may cause misunderstandings.</li>
+</ul>
+<h3>Four Indicators of Globalization</h3>
+<table>
+<thead>
+<tr>
+<th>Indicator</th>
+<th>Measured by</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Trade</strong></td>
+<td><strong>Gross exports</strong> of goods and services as a <strong>percentage of GDP</strong></td>
+</tr>
+<tr>
+<td><strong>Capital</strong></td>
+<td>The flow of <strong>foreign direct investment</strong></td>
+</tr>
+<tr>
+<td><strong>Information</strong></td>
+<td><strong>International telephone calls</strong>, including internet calls</td>
+</tr>
+<tr>
+<td><strong>Migration</strong></td>
+<td><strong>People living outside</strong> the country where they were born</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Mnemonic:</strong> <strong>T</strong>he <strong>C</strong>at <strong>I</strong>s <strong>M</strong>oving = Trade, Capital, Information, Migration</p>
+</blockquote>
+<h3>Three Dimensions of Globalization</h3>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Main idea</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Cultural</strong></td>
+<td><strong>Unification of norms, principles, and values</strong></td>
+</tr>
+<tr>
+<td><strong>Social</strong></td>
+<td>Spread of <strong>socially oriented development</strong> and <strong>unification of living standards</strong></td>
+</tr>
+<tr>
+<td><strong>Economic</strong></td>
+<td><strong>Economic integration and interdependence</strong> through <strong>cross-border movement</strong></td>
+</tr>
+</tbody></table>
+<h3>Effects of Globalization on Communication</h3>
+<table>
+<thead>
+<tr>
+<th>Effect</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>1. Virtual interaction</strong></td>
+<td>Communication <strong>online</strong>, not necessarily face to face</td>
+</tr>
+<tr>
+<td><strong>2. Cultural awareness in speech</strong></td>
+<td>A shared language doesn&#39;t guarantee shared meaning: <strong>vocabulary, colloquial expressions (idioms), voice tone, taboo topics</strong> differ</td>
+</tr>
+<tr>
+<td><strong>3. Cultural awareness in body language</strong></td>
+<td><strong>Speaking distance, conflict styles, eye contact, posture</strong> vary</td>
+</tr>
+<tr>
+<td><strong>4. Time differences</strong></td>
+<td>Teams work across <strong>time zones</strong>: one person&#39;s working hours may be another&#39;s sleeping hours</td>
+</tr>
+</tbody></table>
+<h3>Effects on Global Communication</h3>
+<table>
+<thead>
+<tr>
+<th>Impact</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Availability of information (information access)</strong></td>
+<td>The <strong>Internet, satellite television, and mobile services</strong> made information technology more available and often <strong>less costly</strong></td>
+</tr>
+<tr>
+<td><strong>Business conduct</strong></td>
+<td>Businesses exchange information and hold <strong>video meetings/conferences</strong> without always traveling</td>
+</tr>
+<tr>
+<td><strong>Social awareness</strong></td>
+<td>Networks let people <strong>share views, work together, research</strong> topics, creating a sense of <strong>global society</strong></td>
+</tr>
+<tr>
+<td><strong>Unequal access</strong></td>
+<td>Communication technology has <strong>not reached everyone equally</strong></td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Example:</strong> A Filipino team can work with an overseas partner through <strong>video calls</strong>, but must plan around <strong>time zones</strong> and clarify cultural differences in <strong>tone or meeting style</strong>.</p>
+</blockquote>
+<hr>
+<h2>3. Communication in the Professions</h2>
+<p><strong>Communication in the workplace</strong> lets employees share information, express ideas, and work together; it helps organizations <strong>coordinate tasks</strong> and communicate with <strong>clients and partners</strong>, and prevents misunderstandings.</p>
+<h3>Job Searching</h3>
+<p><strong>Job searching</strong> = the process of finding a <strong>suitable position</strong> in a competitive job market. It&#39;s more than submitting a résumé: look for a role that fits your <strong>skills, experience, and goals</strong>.</p>
+<h3>Eight Steps in the Job Application Process</h3>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What you do</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>1. Analyze yourself</strong></td>
+<td>Identify the job you want; reflect on your <strong>degree and skills</strong></td>
+</tr>
+<tr>
+<td><strong>2. Enhance yourself (your image)</strong></td>
+<td><strong>Gain experience</strong>, improve skills, identify <strong>specialties</strong></td>
+</tr>
+<tr>
+<td><strong>3. Look for the right places for a job</strong></td>
+<td>Search through suitable places and channels</td>
+</tr>
+<tr>
+<td><strong>4. Assemble your dossier and portfolio</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>5. Write your résumé or CV</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>6. Write an application letter and fill out the job application</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>7. Assessment and interview</strong></td>
+<td>Tests and interviews</td>
+</tr>
+<tr>
+<td><strong>8. Job offer</strong></td>
+<td>The <strong>final step</strong></td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Mnemonic:</strong> <strong>A</strong>ll <strong>E</strong>ager <strong>L</strong>earners <strong>A</strong>ssemble <strong>W</strong>ritten <strong>A</strong>pplications <strong>A</strong>nd <strong>J</strong>obs = Analyze, Enhance, Look, Assemble, Write CV, Application letter, Assessment/interview, Job offer</p>
+</blockquote>
+<h3>Preparing Yourself and Finding Jobs</h3>
+<ul>
+<li>Decide <strong>what kind of job</strong> you want; connect your <strong>degree and skills</strong> to the role.</li>
+<li>Identify skills you <strong>have</strong> and skills you can <strong>develop</strong>; research career options and seek advice.</li>
+<li>Build experience through relevant <strong>work, organizations, or training</strong>.</li>
+<li>Search through <strong>networks (networking), online job postings, newspapers, human resources departments, employment agencies</strong>, and platforms like <strong>LinkedIn</strong>.</li>
+</ul>
+<h3>Dossier and Portfolio</h3>
+<p><strong>Dossier</strong>: from the <strong>French</strong> term meaning <strong>&quot;bundle of documents.&quot;</strong> A collection of documents that gives information about <strong>you and your qualifications</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Dossier includes</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Letter of recommendation</strong></td>
+<td>Recommends a person based on their <strong>qualifications or character</strong></td>
+</tr>
+<tr>
+<td><strong>Awards, certificates, acknowledgements</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Academic record / Transcript of Records (TOR)</strong></td>
+<td>Your <strong>academic achievements and grades</strong></td>
+</tr>
+<tr>
+<td><strong>Diplomas, certificates, licenses, government IDs</strong></td>
+<td></td>
+</tr>
+</tbody></table>
+<p><strong>Portfolio / Webfolio</strong>: documents and work <strong>created or produced by you</strong>, such as <strong>essays, paintings, photographs, designs, presentations</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Include in a portfolio</th>
+<th>Do NOT include</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Mission statement</strong> (a statement of your <strong>career goals and work skills</strong>)</td>
+<td><strong>Irrelevant club or organization</strong> (and sports) records</td>
+</tr>
+<tr>
+<td>Copy of your <strong>CV</strong></td>
+<td><strong>Personal social media</strong> links</td>
+</tr>
+<tr>
+<td><strong>Impressive written works</strong> (strong samples)</td>
+<td><strong>Personal pictures</strong> of family, friends, or pets</td>
+</tr>
+<tr>
+<td><strong>Media presentations</strong> (e.g. stored in a USB)</td>
+<td><strong>Irrelevant articles</strong> that don&#39;t directly mention you</td>
+</tr>
+<tr>
+<td><strong>List of references</strong> with contact information</td>
+<td></td>
+</tr>
+</tbody></table>
+<h3>Résumé, CV, and Biodata</h3>
+<table>
+<thead>
+<tr>
+<th>Document</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Résumé</strong></td>
+<td>A <strong>concise</strong> summary <strong>tailored to a specific job</strong>, emphasizing relevant skills and experience</td>
+</tr>
+<tr>
+<td><strong>Curriculum vitae (CV)</strong></td>
+<td>A <strong>more detailed</strong> account of <strong>education, skills, talents, and work history</strong>. Often used by <strong>new graduates</strong>, accompanied by a <strong>cover letter</strong></td>
+</tr>
+<tr>
+<td><strong>Biodata</strong></td>
+<td><strong>Personal and biographical</strong> information. Include only details appropriate to the position and requested by the employer</td>
+</tr>
+</tbody></table>
+<p><strong>Qualities of a good résumé/CV/biodata (8)</strong></p>
+<table>
+<thead>
+<tr>
+<th>Quality</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Honest</strong></td>
+<td>Don&#39;t exaggerate or falsify qualifications</td>
+</tr>
+<tr>
+<td><strong>Attractive</strong></td>
+<td>Readable fonts, margins, consistent spacing; no excessive decoration</td>
+</tr>
+<tr>
+<td><strong>(Carefully) organized</strong></td>
+<td>Arranged logically so employers find key info quickly</td>
+</tr>
+<tr>
+<td><strong>Concise</strong></td>
+<td>Relevant only. A résumé may be <strong>one page</strong>; a CV may be longer</td>
+</tr>
+<tr>
+<td><strong>Accurate</strong></td>
+<td>Check names, dates, spelling, grammar, titles, program names</td>
+</tr>
+<tr>
+<td><strong>Current</strong></td>
+<td>Up to date; account honestly for your history</td>
+</tr>
+<tr>
+<td><strong>Relevant</strong></td>
+<td>Match experience and skills to the job description</td>
+</tr>
+<tr>
+<td><strong>Simple</strong></td>
+<td>Clean, easy-to-read format</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Mnemonic:</strong> <strong>H</strong>appy <strong>A</strong>pplicants <strong>O</strong>ften <strong>C</strong>ome <strong>A</strong>cross <strong>C</strong>alm, <strong>R</strong>elaxed, <strong>S</strong>imple = Honest, Attractive, Organized, Concise, Accurate, Current, Relevant, Simple</p>
+</blockquote>
+<h3>Application (Cover) Letter</h3>
+<p>A <strong>cover letter</strong> introduces you to an employer and aims to <strong>secure an interview</strong>. It should be <strong>personable, professional, and persuasive</strong>.</p>
+<p><strong>Before writing, know:</strong></p>
+<ol>
+<li><strong>Why</strong> you are writing.</li>
+<li><strong>Where</strong> you learned about the job.</li>
+<li>The <strong>exact position</strong> you are applying for.</li>
+<li>Your <strong>strongest relevant qualification</strong>.</li>
+</ol>
+<blockquote>
+<p><strong>Example:</strong> &quot;I am applying for the <strong>customer service assistant</strong> position advertised on your website. My volunteer experience helped me develop customer-service and communication skills.&quot;</p>
+</blockquote>
+<h3>Assessments and Interviews</h3>
+<p><strong>Assessment and testing</strong> = checking an applicant through tests and checks:</p>
+<ul>
+<li><strong>Background checks</strong> · <strong>Credit checks</strong> · <strong>Medical examinations</strong></li>
+<li><strong>Personality tests</strong> · <strong>Cognitive tests</strong> · <strong>Talent assessment tests</strong></li>
+</ul>
+<p>Interviews may be <strong>in person, by phone, one-on-one, or in a group</strong>, and there may be several.</p>
+<p><strong>Job interview tips</strong></p>
+<ol>
+<li>Be <strong>on time</strong>.</li>
+<li><strong>Greet</strong> the interviewer.</li>
+<li>Remember and <strong>pronounce the interviewer&#39;s name</strong> correctly.</li>
+<li><strong>Listen</strong> carefully.</li>
+<li>Use <strong>appropriate grammar</strong>.</li>
+<li><strong>Be yourself</strong> while remaining respectful.</li>
+<li>End <strong>positively and enthusiastically</strong>.</li>
+</ol>
+<blockquote>
+<p>Planning and conducting interviews in general is in <strong>Section 5</strong>.</p>
+</blockquote>
+<blockquote>
+<p><strong>Activity:</strong> Prepare your own <strong>CV and application letter</strong>. CV rubric: overall style, organization, grammar and mechanics, content, education, work or volunteer experience, memberships, leadership, and additional sections (awards, presentations).</p>
+</blockquote>
+<hr>
+<h2>4. Communication for Academic Purposes</h2>
+<h3>Academic Writing</h3>
+<p>Academic writing shows you have <strong>thought carefully</strong> about and <strong>researched</strong> a topic. It joins a <strong>larger conversation</strong> by responding to other writers. <strong>Academic texts</strong> are part of <strong>ongoing scholarly conversations</strong>.</p>
+<p>A strong academic text:</p>
+<ul>
+<li>States its <strong>main point</strong> clearly.</li>
+<li>Gives <strong>reasons</strong> for its thesis, supported by <strong>evidence</strong>.</li>
+<li>Uses a <strong>confident, appropriate tone</strong>.</li>
+<li><strong>Documents sources</strong> (words, ideas, images, video, audio).</li>
+<li>Uses complete sentences, correct spelling and punctuation, <strong>formal language</strong>.</li>
+</ul>
+<p>College writers are expected to develop <strong>rhetorical knowledge</strong>, <strong>critical thinking and reading</strong>, <strong>writing processes</strong>, and <strong>knowledge of conventions</strong> (grammar, genre formats, source documentation).</p>
+<h3>Reading Critically</h3>
+<p><strong>Reading critically</strong> = looking <strong>beyond the words</strong>: understanding the <strong>rhetorical context</strong> and identifying the <strong>argument</strong>, purpose, and intended audience.</p>
+<ul>
+<li>Look for the <strong>introduction and thesis, transitions, and headings</strong> to see how ideas are organized.</li>
+<li>Read critically by examining the text&#39;s <strong>context and argument</strong>.</li>
+</ul>
+<h3>The Rhetorical Situation</h3>
+<p>The <strong>rhetorical situation</strong> = the circumstances that explain <strong>why</strong> a text was written, <strong>who</strong> it is for, and <strong>how</strong> it is presented.</p>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Purpose</strong></td>
+<td>The <strong>reason</strong> the text was written (to entertain, inform, persuade)</td>
+</tr>
+<tr>
+<td><strong>Audience</strong></td>
+<td>The <strong>intended reader</strong></td>
+</tr>
+<tr>
+<td><strong>Genre</strong></td>
+<td>The <strong>type</strong> of text (report, argument, analysis)</td>
+</tr>
+<tr>
+<td><strong>Stance</strong></td>
+<td>The writer&#39;s <strong>attitude or position</strong></td>
+</tr>
+<tr>
+<td><strong>Media / Design</strong></td>
+<td>The <strong>medium and presentation</strong> of the text</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Mnemonic:</strong> <strong>P</strong>eople <strong>A</strong>lways <strong>G</strong>et <strong>S</strong>tuck <strong>M</strong>emorizing = Purpose, Audience, Genre, Stance, Media/Design</p>
+</blockquote>
+<h3>Four Steps in Dealing with Difficult Texts</h3>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>1. Look for something familiar</strong></td>
+<td>Connect to what you already know</td>
+</tr>
+<tr>
+<td><strong>2. Look for landmarks</strong></td>
+<td>On a first reading, find the main signposts (thesis, headings, transitions)</td>
+</tr>
+<tr>
+<td><strong>3. Monitor your understanding</strong></td>
+<td><strong>Explain ideas in your own words</strong> to check yourself</td>
+</tr>
+<tr>
+<td><strong>4. Be persistent</strong></td>
+<td>Keep going even with <strong>unfamiliar words</strong></td>
+</tr>
+</tbody></table>
+<h3>Visual Texts</h3>
+<ul>
+<li><strong>Visual texts</strong>: <strong>photos, drawings, graphs, diagrams, charts</strong>. Treat visuals <strong>as texts</strong> (not decoration) because they <strong>present information or make arguments</strong>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Representation</th>
+<th>Meaning</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Analogical</strong></td>
+<td>Images that <strong>resemble / have characteristics of actual objects</strong></td>
+<td><strong>Maps, family trees, clocks</strong></td>
+</tr>
+<tr>
+<td><strong>Symbolic</strong></td>
+<td><strong>Abstract</strong> representations (words or ideas) with <strong>no direct relationship</strong> to the physical qualities of objects</td>
+<td><strong>Words and ideas</strong>, e.g. &quot;food&quot;</td>
+</tr>
+</tbody></table>
+<p><strong>Reading charts and graphs:</strong> check the <strong>title</strong>, <strong>legend</strong> (explains the meaning of <strong>symbols or colors</strong>), <strong>x-axis</strong> (<strong>horizontal</strong>), <strong>y-axis</strong> (<strong>vertical</strong>), and <strong>source</strong> information.</p>
+<h3>Seven Methods of Generating Ideas</h3>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>How it works</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>1. Freewriting</strong></td>
+<td>Write <strong>quickly and continuously</strong> for <strong>5–10 minutes</strong> without worrying about form, style, or grammar. Highlight useful ideas and write again from one</td>
+</tr>
+<tr>
+<td><strong>2. Looping</strong></td>
+<td>A freewriting technique: freewrite, <strong>read and reflect</strong>, <strong>summarize your main idea in one sentence</strong>, then write again using that sentence as the focus</td>
+</tr>
+<tr>
+<td><strong>3. Clustering</strong></td>
+<td>Put the topic in the <strong>center</strong>, connect related ideas <strong>around it</strong>, then add details</td>
+</tr>
+<tr>
+<td><strong>4. Cubing</strong></td>
+<td>Explore a topic from <strong>different sides</strong>: <strong>describe, compare, associate/classify, analyze, apply, argue</strong> for or against</td>
+</tr>
+<tr>
+<td><strong>5. Questioning</strong></td>
+<td>Ask <strong>who, what, when, where, how, and why</strong></td>
+</tr>
+<tr>
+<td><strong>6. Outlining</strong></td>
+<td>Arrange the <strong>topic/thesis, supporting topics, supporting details, and transitions</strong> in order</td>
+</tr>
+<tr>
+<td><strong>7. Keeping a journal</strong></td>
+<td>Record <strong>ideas, thoughts, feelings, daily events</strong>, drawings, or clippings; helps find topics and encourages reflection</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Mnemonic:</strong> <strong>F</strong>unny <strong>L</strong>lamas <strong>C</strong>an <strong>C</strong>limb <strong>Q</strong>uite <strong>O</strong>ld <strong>J</strong>ungles = Freewriting, Looping, Clustering, Cubing, Questioning, Outlining, Journal</p>
+</blockquote>
+<p><strong>Steps in outlining</strong></p>
+<ol>
+<li>Identify the <strong>topic or thesis statement</strong>.</li>
+<li>Decide the <strong>supporting topics</strong>.</li>
+<li>Assign <strong>supporting details</strong> using numbers or letters.</li>
+<li>Apply <strong>transitions</strong> to connect ideas.</li>
+</ol>
+<h3>Writing a Position Paper or Argumentative Essay</h3>
+<p><strong>Position paper / argumentative essay</strong> = presents a <strong>position on an issue</strong> and supports it with <strong>reasoning and evidence</strong>.</p>
+<p><strong>Five steps</strong></p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What you do</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>1. Choose a topic</strong></td>
+<td>A <strong>specific issue</strong> that interests you</td>
+</tr>
+<tr>
+<td><strong>2. Consider the rhetorical situation</strong></td>
+<td>Purpose, audience, your position, support</td>
+</tr>
+<tr>
+<td><strong>3. Generate ideas and text</strong></td>
+<td>Research <strong>different perspectives</strong></td>
+</tr>
+<tr>
+<td><strong>4. Organize</strong></td>
+<td>Arrange the argument so readers can <strong>follow it</strong></td>
+</tr>
+<tr>
+<td><strong>5. Write out a draft</strong></td>
+<td>Then <strong>revise</strong> for support and transitions</td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>Organizing:</strong> present <strong>all your reasons first</strong> and then discuss <strong>opposing views</strong>, or discuss <strong>each reason with a counterargument</strong>.</li>
+<li>Parts: <strong>introduction, body, conclusion</strong>.</li>
+<li><strong>Introductions</strong> may give background, define key terms, use a <strong>real-life hook</strong>, or place the issue in a wider conversation.</li>
+<li><strong>Conclusions</strong> may summarize, <strong>call for action</strong>, or connect back to the introduction.</li>
+</ul>
+<h3>Claims, Reasons, and Evidence</h3>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Claim</strong></td>
+<td>A position <strong>reasonable people could disagree about</strong>. Simple facts and personal preferences are usually <strong>not</strong> strong claims. Qualify broad claims with <strong>&quot;often,&quot; &quot;sometimes,&quot; &quot;in some cases&quot;</strong></td>
+</tr>
+<tr>
+<td><strong>Reason</strong></td>
+<td><strong>Why</strong> the claim should be accepted; often linked with <strong>&quot;because&quot;</strong></td>
+</tr>
+<tr>
+<td><strong>Evidence</strong></td>
+<td><strong>Support</strong> for a reason: facts, statistics, examples, authorities, anecdotes, scenarios, case studies and observations, textual evidence, visuals</td>
+</tr>
+</tbody></table>
+<h3>Common Fallacies</h3>
+<table>
+<thead>
+<tr>
+<th>Fallacy</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Ad hominem</strong></td>
+<td>Attacks the <strong>person</strong> instead of the argument</td>
+</tr>
+<tr>
+<td><strong>Bandwagon</strong></td>
+<td>Right because <strong>many people do it</strong></td>
+</tr>
+<tr>
+<td><strong>Begging the question</strong></td>
+<td>Uses the <strong>claim itself as its proof</strong></td>
+</tr>
+<tr>
+<td><strong>False dilemma</strong></td>
+<td>Only <strong>two choices</strong> for a complex issue</td>
+</tr>
+<tr>
+<td><strong>False analogy</strong></td>
+<td>Compares things that <strong>differ in important ways</strong></td>
+</tr>
+<tr>
+<td><strong>Faulty causality</strong></td>
+<td>Assumes one event caused another <strong>just because it happened first</strong></td>
+</tr>
+<tr>
+<td><strong>Straw man</strong></td>
+<td><strong>Distorts</strong> the opposing view to attack it easily</td>
+</tr>
+<tr>
+<td><strong>Hasty generalization</strong></td>
+<td>Broad conclusion from <strong>too little evidence</strong></td>
+</tr>
+<tr>
+<td><strong>Slippery slope</strong></td>
+<td>Claims an event will <strong>inevitably</strong> cause an extreme chain of events, without evidence</td>
+</tr>
+</tbody></table>
+<h3>Citation Styles</h3>
+<table>
+<thead>
+<tr>
+<th>Style</th>
+<th>Common in</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>APA</strong></td>
+<td><strong>Social sciences</strong></td>
+</tr>
+<tr>
+<td><strong>MLA</strong></td>
+<td><strong>Humanities</strong> and language studies</td>
+</tr>
+<tr>
+<td><strong>Chicago</strong></td>
+<td>Business, history, religion, fine arts</td>
+</tr>
+</tbody></table>
+<ul>
+<li>The lesson shows APA reference formats for journal articles, online news/magazine articles, books, book chapters, webpages, online reports, theses/dissertations. Follow the style your instructor requires.</li>
+<li>For works with <strong>more than 21 authors</strong>: list the <strong>first 19</strong>, add an <strong>ellipsis</strong>, then the <strong>final author</strong>.</li>
+</ul>
+<h3>Quoting, Paraphrasing, and Summarizing</h3>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Meaning</th>
+<th>Guidelines</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Quoting</strong></td>
+<td>Uses the <strong>exact words</strong> of a source</td>
+<td>Reproduce <strong>accurately</strong>; use <strong>quotation marks</strong>; <strong>ellipses</strong> for omissions; <strong>brackets</strong> for additions or changes</td>
+</tr>
+<tr>
+<td><strong>Paraphrasing</strong></td>
+<td>Same information, <strong>different wording</strong></td>
+<td>Use <strong>your own words and sentence structure</strong>; preserve the main points; usually <strong>about the same length</strong> as the original</td>
+</tr>
+<tr>
+<td><strong>Summarizing</strong></td>
+<td><strong>Main ideas only</strong>, much shorter</td>
+<td>Use your own words; leave out unnecessary details; <strong>much shorter</strong> than the original</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>All three <strong>require acknowledging the source</strong>.</p>
+</blockquote>
+<h3>Acknowledging Sources and Plagiarism</h3>
+<ul>
+<li><strong>Plagiarism</strong>: using another person&#39;s <strong>words or ideas without proper acknowledgment</strong>.</li>
+<li><strong>Acknowledge:</strong> direct quotations, arguable or unfamiliar information, others&#39; opinions, information you did not generate, and <strong>collaboration or help</strong> from others.</li>
+<li><strong>Ways to acknowledge sources:</strong><ol>
+<li><strong>Name the author.</strong></li>
+<li>Use <strong>signal phrases</strong>.</li>
+<li>Include <strong>in-text (parenthetical) citations</strong>.</li>
+<li>Give <strong>full bibliographic information</strong> in the <strong>references</strong> list.</li>
+</ol>
+</li>
+</ul>
+<blockquote>
+<p><strong>Activity:</strong> In a group of <strong>4–5</strong>, create a <strong>brochure</strong> about a lesson topic with your own examples. Rubric: content accuracy and depth, creativity and design, organization, grammar, presentation, format.</p>
+</blockquote>
+<hr>
+<h2>5. Communication for Various Purposes</h2>
+<h3>Before Presenting, Ask Yourself</h3>
+<ol>
+<li><strong>Why</strong> am I presenting: to inform, explain, persuade, or argue?</li>
+<li><strong>Who</strong> is my audience?</li>
+<li><strong>What</strong> do I want the audience to know, believe, or do afterward?</li>
+</ol>
+<h3>Three Purposes of Communication</h3>
+<table>
+<thead>
+<tr>
+<th>Purpose</th>
+<th>Goal</th>
+<th>Tips</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Informative</strong></td>
+<td>Presents <strong>facts</strong> to teach, explain, clarify, or describe a process</td>
+<td>Be factual and clear; avoid unnecessary repetition</td>
+<td>Explaining <strong>how to register for classes</strong></td>
+</tr>
+<tr>
+<td><strong>Persuasive</strong></td>
+<td><strong>Convince</strong> people to support an idea or <strong>take action</strong></td>
+<td>Use fair reasoning; cite sources</td>
+<td><strong>Commercials, ads, billboards</strong>; encouraging students to join a <strong>campus clean-up</strong></td>
+</tr>
+<tr>
+<td><strong>Argumentative</strong></td>
+<td><strong>Defends a position</strong> using logical reasons</td>
+<td>Address <strong>opposing views</strong>; end with a strong conclusion</td>
+<td><strong>Debates, miting de avance</strong>; arguing the school should extend library hours</td>
+</tr>
+</tbody></table>
+<h3>Public Speaking</h3>
+<p><strong>Public speaking</strong> shares ideas with an audience and can influence them. Compared with conversation, it is <strong>more structured</strong>, uses <strong>more formal language</strong>, and needs a <strong>different delivery style</strong>.</p>
+<p><strong>Four speech-delivery methods</strong></p>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>1. Read (manuscript)</strong></td>
+<td>Speak <strong>word for word</strong> from a manuscript</td>
+</tr>
+<tr>
+<td><strong>2. Memorized</strong></td>
+<td>Recite a written speech <strong>from memory</strong></td>
+</tr>
+<tr>
+<td><strong>3. Impromptu</strong></td>
+<td>A short speech <strong>without preparation</strong></td>
+</tr>
+<tr>
+<td><strong>4. Extemporaneous</strong></td>
+<td>A <strong>planned and rehearsed</strong> speech using <strong>minimal notes</strong></td>
+</tr>
+</tbody></table>
+<ul>
+<li>A speech should <strong>focus on and develop its topic</strong>, with an <strong>introduction, body, and conclusion</strong>.</li>
+<li><strong>Good delivery:</strong> appropriate <strong>volume, pitch, rate, pauses, vocal variety, pronunciation, articulation, movement, gestures, eye contact</strong>.</li>
+</ul>
+<h3>Managing Nervousness</h3>
+<ul>
+<li>Gain <strong>experience</strong>, <strong>prepare</strong> carefully, <strong>think positively</strong>, <strong>visualize success</strong>, remember that nervousness <strong>may not be visible</strong>, and <strong>don&#39;t expect perfection</strong>.</li>
+<li>Before speaking: be physically and mentally prepared, <strong>gently tense and relax muscles</strong> while waiting, take a couple of <strong>slow breaths</strong>, prepare the <strong>introduction</strong> well, and focus on <strong>communicating</strong> with the audience.</li>
+</ul>
+<h3>Interviews</h3>
+<p><strong>Interview</strong> = a <strong>purposeful (serious) interaction between two parties</strong>, usually involving <strong>questions and answers</strong>.</p>
+<p><strong>Planning an interview (6 steps)</strong></p>
+<ol>
+<li><strong>Define the goal.</strong></li>
+<li><strong>Identify and learn about (analyze) the respondent.</strong></li>
+<li><strong>Prepare a list of topics.</strong></li>
+<li><strong>Choose the best interview structure.</strong></li>
+<li><strong>Prepare possible questions.</strong></li>
+<li><strong>Arrange the setting.</strong></li>
+</ol>
+<p><strong>Conducting an interview (3 steps)</strong></p>
+<ol>
+<li><strong>Open</strong> with a greeting and explain the purpose.</li>
+<li><strong>Ask questions</strong> and guide the discussion.</li>
+<li><strong>Close</strong> clearly and <strong>thank</strong> the respondent.</li>
+</ol>
+<p><strong>Guidelines for interviewers and interviewees</strong></p>
+<ul>
+<li><strong>Formally inform (give notice)</strong> to the other party about the interview.</li>
+<li>Be <strong>punctual</strong>.</li>
+<li><strong>Dress appropriately</strong>.</li>
+<li><strong>Greet professionally</strong>; start with a <strong>strong handshake</strong>.</li>
+<li>Use <strong>kind words</strong>.</li>
+<li><strong>Avoid unnecessary (irrelevant) stories</strong>.</li>
+<li>Maintain natural <strong>eye contact</strong>.</li>
+<li><strong>Say thank you</strong>.</li>
+</ul>
+<blockquote>
+<p><strong>Example:</strong> For a class interview, explain the project to the respondent beforehand, prepare relevant questions, listen carefully, and thank them at the end.</p>
+</blockquote>
+<hr>
+<h2>6. Easy to Confuse</h2>
+<table>
+<thead>
+<tr>
+<th>Pair</th>
+<th>How to tell them apart</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Race vs Ethnicity</td>
+<td><strong>Visible features</strong> vs <strong>shared ancestry, heritage, culture</strong></td>
+</tr>
+<tr>
+<td>Sex vs Gender identity vs Gender expression</td>
+<td>Biological vs <strong>internal sense</strong> of gender vs how gender is <strong>shown outwardly</strong></td>
+</tr>
+<tr>
+<td>Sensitivity vs Awareness vs Adroitness</td>
+<td><strong>Respect</strong> differences (affective) vs <strong>understand</strong> cultures and yourself (cognitive) vs <strong>communicate skillfully</strong> (behavioral)</td>
+</tr>
+<tr>
+<td>Self-concept vs Self-disclosure vs Self-monitoring</td>
+<td>How you <strong>view</strong> yourself vs <strong>revealing</strong> about yourself vs <strong>adjusting</strong> behavior by social comparison</td>
+</tr>
+<tr>
+<td>Noble self vs Rhetorical reflector vs Rhetorical sensitive</td>
+<td>Focus on <strong>self</strong> vs on <strong>others</strong> vs <strong>balance</strong></td>
+</tr>
+<tr>
+<td>Prejudice vs Ethnocentrism</td>
+<td>Dislike of a <strong>group</strong> vs judging others by <strong>your own culture&#39;s</strong> standards</td>
+</tr>
+<tr>
+<td>Selection vs Organization vs Interpretation</td>
+<td><strong>Notice</strong> stimuli vs <strong>group</strong> information vs <strong>attach meaning</strong></td>
+</tr>
+<tr>
+<td>Particularism (Confucian) vs Universalism (Trompenaars)</td>
+<td>Rules <strong>depend on</strong> status and relationship vs the <strong>same rules</strong> for everyone</td>
+</tr>
+<tr>
+<td>Hofstede vs Trompenaars</td>
+<td><strong>4</strong> dimensions, IBM study, 1980 vs <strong>7</strong> dimensions, expanded Hofstede</td>
+</tr>
+<tr>
+<td>Globalization vs Glocalization</td>
+<td><strong>Integration</strong> across nations vs <strong>adapting</strong> a global product <strong>locally</strong></td>
+</tr>
+<tr>
+<td>Indicators vs Dimensions of globalization</td>
+<td><strong>Trade, capital, information, migration</strong> vs <strong>cultural, social, economic</strong></td>
+</tr>
+<tr>
+<td>Dossier vs Portfolio</td>
+<td><strong>Qualification documents</strong> (recommendations, TOR, IDs) vs <strong>work samples you created</strong></td>
+</tr>
+<tr>
+<td>Résumé vs CV vs Biodata</td>
+<td><strong>Concise, job-focused</strong> vs <strong>detailed</strong> history vs <strong>personal/biographical</strong> info</td>
+</tr>
+<tr>
+<td>Analogical vs Symbolic representation</td>
+<td><strong>Resembles</strong> real things (maps, clocks) vs <strong>abstract</strong> (words, ideas)</td>
+</tr>
+<tr>
+<td>Legend vs Axes</td>
+<td>Explains <strong>symbols/colors</strong> vs <strong>x = horizontal</strong>, <strong>y = vertical</strong></td>
+</tr>
+<tr>
+<td>Freewriting vs Looping</td>
+<td>Write continuously vs freewrite → <strong>one-sentence summary</strong> → write again</td>
+</tr>
+<tr>
+<td>Clustering vs Cubing</td>
+<td>Ideas <strong>around a center</strong> vs a topic from <strong>six sides</strong></td>
+</tr>
+<tr>
+<td>Claim vs Reason vs Evidence</td>
+<td><strong>Position</strong> vs <strong>why</strong> to accept it vs <strong>support</strong> for the reason</td>
+</tr>
+<tr>
+<td>Quote vs Paraphrase vs Summary</td>
+<td><strong>Exact words</strong> vs <strong>same length, new wording</strong> vs <strong>main ideas, much shorter</strong></td>
+</tr>
+<tr>
+<td>Informative vs Persuasive vs Argumentative</td>
+<td><strong>Teach/explain</strong> vs <strong>convince, call to action</strong> vs <strong>defend a position</strong> with reasons</td>
+</tr>
+<tr>
+<td>Impromptu vs Extemporaneous</td>
+<td><strong>No preparation</strong> vs <strong>planned, rehearsed, minimal notes</strong></td>
+</tr>
+<tr>
+<td>Planning vs Conducting an interview</td>
+<td>Goal, respondent, topics, structure, questions, setting vs <strong>open, ask, close</strong></td>
+</tr>
+</tbody></table>
+<h3>Same Idea, Different Names</h3>
+<blockquote>
+<p>The two finals handouts sometimes name the same thing differently. Either name can appear on the exam.</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>Topic</th>
+<th>One handout</th>
+<th>Other handout</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Culture shock stage 1</td>
+<td><strong>Honeymoon</strong></td>
+<td><strong>Initial contact</strong></td>
+</tr>
+<tr>
+<td>Culture shock stage 2</td>
+<td><strong>Hostility / Frustration</strong></td>
+<td><strong>Disintegration</strong></td>
+</tr>
+<tr>
+<td>Culture shock stage 5</td>
+<td><strong>Adaptation</strong></td>
+<td><strong>Biculturalism</strong></td>
+</tr>
+<tr>
+<td>Chen and Starosta components</td>
+<td><strong>Affective / Cognitive / Behavioral</strong></td>
+<td><strong>Sensitivity / Awareness / Adroitness</strong></td>
+</tr>
+<tr>
+<td>Job application step 2</td>
+<td><strong>Enhance your image</strong> (gain experience)</td>
+<td><strong>Enhance your skills and experience</strong></td>
+</tr>
+<tr>
+<td>Portfolio goal statement</td>
+<td><strong>Mission statement</strong></td>
+<td><strong>Career-goal statement</strong></td>
+</tr>
+<tr>
+<td>Rhetorical situation</td>
+<td><strong>5 elements</strong> (Media/Design as one)</td>
+<td>Lists <strong>medium</strong> and <strong>design</strong> separately</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>7. Essay Practice</h2>
+<blockquote>
+<p>Sample answers to understand the main ideas. Explain in your own words and add a short example when you can.</p>
+</blockquote>
+<details>
+<summary>1. What is globalization, and how does it affect communication?</summary>
+
+<p>Globalization is the interaction and integration among people, companies, and governments of different nations. It lets people connect across countries through the internet, mobile services, and other technologies, increases intercultural communication, and makes information exchange easier. Cultural differences and unequal access to technology can still create challenges.</p>
+</details>
+
+<details>
+<summary>2. Why is cultural awareness important in communication?</summary>
+
+<p>People from different cultures speak and express themselves differently. Vocabulary, voice tone, eye contact, posture, and personal space can mean different things. Understanding these differences prevents misunderstandings, promotes respect, and makes communication more effective.</p>
+</details>
+
+<details>
+<summary>3. How has technology changed global communication?</summary>
+
+<p>The internet, satellite television, and mobile services made global communication faster and more accessible. Businesses talk to overseas partners through video conferences; individuals share opinions and work on projects online. Not everyone has equal access to these technologies.</p>
+</details>
+
+<details>
+<summary>4. Why is communication important in the workplace?</summary>
+
+<p>It lets employees share information, express ideas, and work together; helps organizations coordinate tasks and talk to clients and partners; and prevents misunderstandings and supports teamwork.</p>
+</details>
+
+<details>
+<summary>5. What are the important steps in the job application process?</summary>
+
+<p>Analyze yourself and identify the job you want → enhance your image by gaining experience and skills → look for job opportunities → prepare your dossier and portfolio → write your CV or résumé → write an application letter and fill out the application → undergo assessment and interview → receive a job offer.</p>
+</details>
+
+<details>
+<summary>6. Why are a résumé and portfolio important when applying for a job?</summary>
+
+<p>They present your qualifications, skills, and experience to employers. A résumé summarizes education and work experience; a portfolio shows examples of work you created. Both help employers judge whether you suit the position.</p>
+</details>
+
+<details>
+<summary>7. What should a person remember when preparing for a job interview?</summary>
+
+<p>Understand the interview&#39;s goal, research the other party, and think about possible questions. Be punctual, dress appropriately, use kind words, maintain eye contact, avoid unnecessary stories, and thank the interviewer.</p>
+</details>
+
+<details>
+<summary>8. What is intercultural communication, and why is it important?</summary>
+
+<p>Communication between people from different cultural backgrounds. Because people hold different values, beliefs, and communication practices, understanding these differences prevents misunderstandings, encourages respect, and builds better relationships in a diverse society.</p>
+</details>
+
+<details>
+<summary>9. Explain Chen and Starosta's Model of intercultural communication competence.</summary>
+
+<p>Three components: <strong>affective</strong> (intercultural sensitivity: acknowledging and respecting differences), <strong>cognitive</strong> (intercultural awareness: understanding your own cultural identity and how cultures vary), and <strong>behavioral</strong> (intercultural adroitness: using appropriate skills and behavior). Together they help people communicate across cultures.</p>
+</details>
+
+<details>
+<summary>10. What are the four skill areas of intercultural communication?</summary>
+
+<p><strong>Personality strength</strong> (self-concept, self-disclosure, self-monitoring, social relaxation), <strong>communication skills</strong> (verbal and nonverbal behavior, message skills, interaction management), <strong>psychological adjustment</strong> (handling the stresses of a new culture), and <strong>cultural awareness</strong> (understanding and respecting cultural differences).</p>
+</details>
+
+<details>
+<summary>11. Explain the Confucian Perspective of communication.</summary>
+
+<p>An ethical-moral system associated with Confucius. It emphasizes relationships in the family, community, and state, along with morality and merit, and values filial piety (honoring and respecting elders). Relationships, responsibilities, and respect are central to communication.</p>
+</details>
+
+<details>
+<summary>12. What is the difference between the Confucian and Western Perspectives?</summary>
+
+<p>The Confucian perspective comes from Confucius and stresses morality, merit, family, community, and relationships. The Western perspective comes from ancient Greece and the study of communication in Aristotle&#39;s <em>Rhetoric</em> and <em>Poetics</em>. Both explain communication but from different traditions.</p>
+</details>
+
+<details>
+<summary>13. What are Hofstede's cultural dimensions, and why are they important?</summary>
+
+<p>They describe value differences among national cultures: individualism–collectivism, masculinity–femininity, power distance, and uncertainty avoidance. They explain how cultures differ in relationships, values, authority, and responses to uncertainty, but apply to national cultures, not automatically to every individual.</p>
+</details>
+
+<details>
+<summary>14. What is culture shock, and what are its five stages?</summary>
+
+<p>Disorientation and anxiety when living in a foreign country with unfamiliar practices. Stages: honeymoon (initial contact), hostility/frustration (disintegration), reintegration, gradual adjustment, adaptation (biculturalism). Eventually the person becomes comfortable and functions in the new environment.</p>
+</details>
+
+<details>
+<summary>15. How can a person adjust to a new culture?</summary>
+
+<p>Learn its customs, values, and communication practices; recognize that some behaviors differ from your home culture; be open-minded, patient, and respectful. Over time, understanding both cultures makes a person more comfortable.</p>
+</details>
+
+<details>
+<summary>16. What is the importance of reading academic texts critically?</summary>
+
+<p>Readers must go beyond the words to examine the writer&#39;s message and argument, the rhetorical context, purpose, and intended audience. Critical reading helps evaluate information, connect ideas, and understand a topic better.</p>
+</details>
+
+<details>
+<summary>17. What is a rhetorical situation, and what are its elements?</summary>
+
+<p>The circumstances surrounding a text: why it was written, who it is for, and how it is presented. Its elements are purpose, audience, genre, stance, and media/design.</p>
+</details>
+
+<details>
+<summary>18. What is the difference between analogical and symbolic representation?</summary>
+
+<p>Analogical representation uses images with characteristics of actual objects (maps, family trees, clocks). Symbolic representation uses abstract words or ideas with no direct relationship to physical qualities of objects.</p>
+</details>
+
+<details>
+<summary>19. Why are visual texts important?</summary>
+
+<p>Photos, drawings, graphs, diagrams, and charts communicate information that may be hard to explain in words alone. They should be read as texts, not decorations, because they carry meaning that readers must interpret.</p>
+</details>
+
+<details>
+<summary>20. What are the seven methods of generating ideas, and why are they useful?</summary>
+
+<p>Freewriting, looping, clustering, cubing, questioning, outlining, and keeping a journal. They help writers discover ideas, organize thoughts, and understand a topic. For example, freewriting lets you write without worrying about grammar, while outlining organizes the main topic and supporting details.</p>
+</details>
+
+<details>
+<summary>21. What is the importance of keeping a journal?</summary>
+
+<p>It records ideas, thoughts, feelings, and daily experiences, generates possible writing topics, and encourages personal reflection.</p>
+</details>
+
+<details>
+<summary>22. What is a position paper or argumentative essay, and how is it written?</summary>
+
+<p>Writing that presents a position on an issue and supports it with arguments and evidence. Process: choose a topic, consider the rhetorical situation, generate ideas, organize the argument, write a draft. A good argument presents ideas in a clear order and guides readers from point to point.</p>
+</details>
+
+<details>
+<summary>23. Differentiate quoting, paraphrasing, and summarizing.</summary>
+
+<p>Quoting uses a source&#39;s exact words, reproduced accurately. Paraphrasing restates information in your own words and sentence structure while keeping the meaning. Summarizing gives only the main ideas in a much shorter form. All three require acknowledging the source.</p>
+</details>
+
+<details>
+<summary>24. Why is acknowledging sources important in academic writing?</summary>
+
+<p>It gives credit to the people whose words and ideas you used and lets readers find and check the original source. Acknowledge by naming the author, using signal phrases, including in-text citations, and giving full bibliographic information in the references.</p>
+</details>
+
+<details>
+<summary>25. What is plagiarism, and how can students avoid it?</summary>
+
+<p>Using another person&#39;s words or ideas without proper acknowledgment. Avoid it by crediting the original author, using quotation marks for exact words, paraphrasing in your own sentence structure, and including proper citations and complete references. Giving credit shows honesty and respect for others&#39; work.</p>
+</details>
+
+<hr>
+<h2>8. Last-Minute Memory Guide</h2>
+<table>
+<thead>
+<tr>
+<th>Count</th>
+<th>List</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>5</strong> elements of culture</td>
+<td>Symbols, Rituals, Values, Heroes, Myths</td>
+</tr>
+<tr>
+<td><strong>5</strong> Confucian relationships</td>
+<td>Ruler–Subjects, Husband–Wife, Father–Son, Elder–Younger Brother, Friend–Friend</td>
+</tr>
+<tr>
+<td><strong>5</strong> effects of Confucianism</td>
+<td>Particularism, Intermediaries, Reciprocity, In-group/Out-group, Overlap of Personal and Public Relationships</td>
+</tr>
+<tr>
+<td><strong>3</strong> components of Chen and Starosta</td>
+<td>Affective, Cognitive, Behavioral</td>
+</tr>
+<tr>
+<td><strong>4</strong> skill areas of intercultural communication</td>
+<td>Personality Strength, Communication Skills, Psychological Adjustment, Cultural Awareness</td>
+</tr>
+<tr>
+<td><strong>3</strong> steps of perception</td>
+<td>Selection, Organization, Interpretation</td>
+</tr>
+<tr>
+<td><strong>4</strong> Hofstede dimensions</td>
+<td>Individualism–Collectivism, Masculinity–Femininity, Power Distance, Uncertainty Avoidance</td>
+</tr>
+<tr>
+<td><strong>7</strong> Trompenaars dimensions</td>
+<td>Universalism/Particularism, Individualism/Communitarianism, Specific/Diffuse, Neutral/Emotional, Achievement/Ascription, Sequential/Synchronous, Internal/Outer direction</td>
+</tr>
+<tr>
+<td><strong>5</strong> stages of culture shock</td>
+<td>Honeymoon, Hostility/Frustration, Reintegration, Gradual Adjustment, Adaptation</td>
+</tr>
+<tr>
+<td><strong>4</strong> indicators of globalization</td>
+<td>Trade, Capital, Information, Migration</td>
+</tr>
+<tr>
+<td><strong>3</strong> dimensions of globalization</td>
+<td>Cultural, Social, Economic</td>
+</tr>
+<tr>
+<td><strong>8</strong> job application steps</td>
+<td>Analyze, Enhance, Look, Assemble, Write CV, Apply, Assessment/Interview, Job Offer</td>
+</tr>
+<tr>
+<td><strong>8</strong> qualities of a CV</td>
+<td>Honest, Attractive, Organized, Concise, Accurate, Current, Relevant, Simple</td>
+</tr>
+<tr>
+<td><strong>5</strong> elements of rhetorical situation</td>
+<td>Purpose, Audience, Genre, Stance, Media/Design</td>
+</tr>
+<tr>
+<td><strong>4</strong> steps for difficult text</td>
+<td>Familiar, Landmarks, Monitor, Persistent</td>
+</tr>
+<tr>
+<td><strong>7</strong> methods of generating ideas</td>
+<td>Freewriting, Looping, Clustering, Cubing, Questioning, Outlining, Journal</td>
+</tr>
+<tr>
+<td><strong>5</strong> steps in writing a position paper</td>
+<td>Choose Topic, Rhetorical Situation, Generate Ideas, Organize, Draft</td>
+</tr>
+<tr>
+<td><strong>3</strong> ways of using source information</td>
+<td>Quoting, Paraphrasing, Summarizing</td>
+</tr>
+<tr>
+<td><strong>3</strong> purposes of communication</td>
+<td>Informative, Persuasive, Argumentative</td>
+</tr>
+<tr>
+<td><strong>4</strong> speech-delivery methods</td>
+<td>Read, Memorized, Impromptu, Extemporaneous</td>
+</tr>
+<tr>
+<td><strong>6</strong> steps in planning an interview</td>
+<td>Goal, Respondent, Topics, Structure, Questions, Setting</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Study tip:</strong> For essay questions, give the <strong>definition</strong>, explain <strong>why it matters</strong>, and add a <strong>short example</strong>.</p>
+</blockquote>
+<hr>
+<h2>Quick Check</h2>
+<div class="quiz" data-quiz><script type="application/json" class="quiz-data">[{"q":"Marx and Engels connected class mainly to:","c":"Ownership and labor","w":["Wealth, status, and power","Religion and belonging","Ancestry and heritage"],"e":"Weber is the one who emphasized wealth, status, and power."},{"q":"Which is an example of historical class systems given in the lesson?","c":"France's three estates","w":["The Olympic rings","Miting de avance","The IBM study"],"e":"The lesson also lists Tagalog social classes and the Indian caste system."},{"q":"Shared ancestry, heritage, and culture (language, customs, names, religion) describes:","c":"Ethnicity","w":["Race","Civilization","Class"],"e":"Race is commonly linked to visible features such as skin color."},{"q":"How a person outwardly shows their gender is called:","c":"Gender expression","w":["Gender identity","Biological sex","Standpoint"],"e":"Gender identity is the internal sense; biological sex is physical."},{"q":"Which theory says women's experiences can reveal inequalities?","c":"Standpoint theory","w":["Particularism","Transmission model","Glocalization"],"e":"Standpoint theories fall under feminist theory."},{"q":"A person's sense of belonging to a group with shared symbols, meanings, and behavior norms is:","c":"Cultural identity","w":["Culture shock","Ethnocentrism","Self-concept"],"e":"Culture itself is the group's shared experiences, behaviors, values, and assumptions."},{"q":"The Olympic rings are an example of which element of culture?","c":"Symbols","w":["Rituals","Heroes","Myths"],"e":"Symbols represent something else."},{"q":"Weddings, graduations, and religious ceremonies are examples of:","c":"Rituals","w":["Values","Symbols","Myths"],"e":"Rituals are shared cultural activities."},{"q":"Real or imaginary people who model valued behavior are:","c":"Heroes","w":["Myths","Values","Symbols"],"e":"Myths are the stories passed through generations."},{"q":"The ethical-moral system associated with Confucius is the:","c":"Confucian perspective","w":["Western perspective","Transmission model","Rhetorical tradition"],"e":"It emphasizes morality, merit, and relationships in family, community, and state."},{"q":"Loyalty and reverence, including honoring and respecting elders, is called:","c":"Filial piety","w":["Reciprocity","Particularism","Righteousness"],"e":"Filial piety is a core Confucian value."},{"q":"In the Confucian five relationships, the virtue of ruler and subjects is:","c":"Righteousness","w":["Love","Order","Faithfulness"],"e":"Husband–wife: chaste conduct; father–son: love; elder–younger brother: order; friend–friend: faithfulness."},{"q":"The virtue paired with father and son is:","c":"Love","w":["Order","Righteousness","Chaste conduct"],"e":"Order belongs to elder and younger brother."},{"q":"The virtue paired with friend and friend is:","c":"Faithfulness","w":["Love","Order","Righteousness"],"e":"Friend–friend is the fifth relationship."},{"q":"Communication rules that change with status, intimacy, and context describe:","c":"Particularism","w":["Reciprocity","Universalism","Social relaxation"],"e":"Example: a person's age guides the respectful form of address."},{"q":"Complementary obligations involving gratitude and indebtedness describe:","c":"Reciprocity","w":["Particularism","Filial piety","Role of intermediaries"],"e":"People value returning help and keeping relationships balanced."},{"q":"A third person who helps establish a relationship or resolve a disagreement shows:","c":"Role of intermediaries","w":["In-group/out-group distinction","Reciprocity","Overlap of personal and public relationships"],"e":"This is one of the five effects of Confucianism."},{"q":"In the lesson, \"he\" in Confucian thought means:","c":"Harmony, peace, unity, and kindness","w":["Loyalty to parents","Rules that change with status","A third-party helper"],"e":"Filial piety is loyalty to parents and elders."},{"q":"The Western perspective is associated with the study of communication in:","c":"Ancient Greece","w":["Ancient China","Renaissance Italy","Modern America"],"e":"It is linked to Aristotle."},{"q":"Aristotle's works connected to the study of communication are:","c":"Rhetoric and Poetics","w":["The Republic and Laws","Analects and Mencius","Ethics and Politics"],"e":"Aristotle's model: speaker, speech act, audience, purpose."},{"q":"In a video presentation, poor audio acts as:","c":"Noise","w":["Feedback","Encoding","Context"],"e":"Questions from the audience are feedback."},{"q":"Which is part of transmission models but NOT of Aristotle's model?","c":"Noise","w":["Speaker","Audience","Purpose"],"e":"Aristotle's model: speaker, speech act, audience, purpose. Noise is in transmission models."},{"q":"Early character systems not supporting every writing system raises questions about:","c":"English's influence on Internet language","w":["Filial piety","Glocalization of products","Speech delivery methods"],"e":"Technology may connect or divide language communities."},{"q":"The ability to communicate effectively across cultures is:","c":"Intercultural communication competence","w":["Rhetorical sensitivity","Cultural identity","Glocalization"],"e":"Chen and Starosta's model explains its components."},{"q":"Chen and Starosta's affective component is also called:","c":"Intercultural sensitivity","w":["Intercultural awareness","Intercultural adroitness","Psychological adjustment"],"e":"Affective = acknowledging and respecting cultural differences."},{"q":"Understanding your own cultural identity and how cultures vary is the:","c":"Cognitive component (intercultural awareness)","w":["Affective component (intercultural sensitivity)","Behavioral component (intercultural adroitness)","Personality strength"],"e":"Cognitive = knowing."},{"q":"Message skills, appropriate self-disclosure, and behavioral flexibility belong to:","c":"Intercultural adroitness","w":["Intercultural sensitivity","Intercultural awareness","Cultural awareness"],"e":"Adroitness is the behavioral component."},{"q":"Self-concept, self-disclosure, self-monitoring, and social relaxation fall under:","c":"Personality strength","w":["Communication skills","Psychological adjustment","Cultural awareness"],"e":"These are the personal traits of personality strength."},{"q":"How a person views themselves is:","c":"Self-concept","w":["Self-monitoring","Self-disclosure","Social relaxation"],"e":"Self-concept is part of personality strength."},{"q":"Using social comparison to control and modify self-presentation is:","c":"Self-monitoring","w":["Self-concept","Self-disclosure","Interaction management"],"e":"Self-monitoring adjusts behavior based on others."},{"q":"The ability to show little anxiety during communication is:","c":"Social relaxation","w":["Behavioral flexibility","Self-concept","Psychological adjustment"],"e":"It is part of personality strength."},{"q":"The ability to handle the procedural aspects of a conversation is:","c":"Interaction management","w":["Behavioral flexibility","Self-monitoring","Message skills"],"e":"It is a communication skill."},{"q":"The ability to select appropriate behavior in different contexts is:","c":"Behavioral flexibility","w":["Interaction management","Social relaxation","Self-disclosure"],"e":"Flexibility is part of communication skills and adroitness."},{"q":"Dealing with the physical, psychological, and communication stresses of a new culture is:","c":"Psychological adjustment","w":["Cultural awareness","Personality strength","Communication skills"],"e":"It includes managing culture shock."},{"q":"A communicator who focuses mainly on others' expectations is a:","c":"Rhetorical reflector","w":["Noble self","Rhetorical sensitive","Intermediary"],"e":"Noble selves focus on themselves; rhetorical sensitives balance both."},{"q":"A communicator who balances their own views and the receiver's is a:","c":"Rhetorical sensitive","w":["Rhetorical reflector","Noble self","Self-monitor"],"e":"Rhetorical sensitivity means communicating with the receiver in mind."},{"q":"Which is a guideline for ethical intercultural communication?","c":"Look for shared values without pretending differences don't exist","w":["Avoid all topics where cultures differ","Adopt the other culture's views as your own","Judge others by your own culture's standards"],"e":"Also: respect others, be honest and accurate, respect distinctive views."},{"q":"Judging another culture by your own culture's standards and seeing yours as superior is:","c":"Ethnocentrism","w":["Prejudice","Assuming similarity","Microaggression"],"e":"Prejudice is irrational dislike or suspicion of a group."},{"q":"Everyday slights, sometimes unintended, that still cause harm are:","c":"Microaggressions","w":["Hate speech","Racism","Anxiety"],"e":"Hate speech is threats or slurs aimed at groups."},{"q":"Irrational dislike or suspicion of a group, judging people by group traits, is:","c":"Prejudice","w":["Ethnocentrism","Racism","Assuming similarity"],"e":"It ignores individual merit."},{"q":"Noticing your name in a noisy airport shows which step of perception?","c":"Selection","w":["Organization","Interpretation","Decoding"],"e":"Selection is choosing which stimuli to notice."},{"q":"Attaching meaning to what you sense, similar to decoding, is:","c":"Interpretation","w":["Selection","Organization","Encoding"],"e":"The three steps: selection, organization, interpretation."},{"q":"Geert Hofstede's research studied:","c":"More than 100,000 IBM employees in 40 countries","w":["40 university students in 100 countries","Filipino workers abroad","Online communities"],"e":"He published his findings in 1980."},{"q":"Hofstede published his research on cultural values in:","c":"1980","w":["1960","1917","2000"],"e":"1960 is when Oberg popularized \"culture shock.\""},{"q":"The Hofstede dimension about how influence is distributed within a culture is:","c":"Power distance","w":["Uncertainty avoidance","Masculinity–femininity","Individualism–collectivism"],"e":"Power distance concerns distribution of power."},{"q":"Tolerance of ambiguity and acceptance of risk is the dimension of:","c":"Uncertainty avoidance","w":["Power distance","Neutral vs. emotional","Specific vs. diffuse"],"e":"Uncertainty avoidance is one of Hofstede's four."},{"q":"Loosely structured versus tightly integrated cultures describes:","c":"Individualism–collectivism","w":["Masculinity–femininity","Specific vs. diffuse","Sequential vs. synchronous"],"e":"Masculinity–femininity is about assertive vs nurturing values."},{"q":"How many dimensions are in Trompenaars and Hampden-Turner's model?","c":"Seven","w":["Four","Five","Three"],"e":"It attempted to expand Hofstede's four."},{"q":"Valuing performance versus status, title, or position is:","c":"Achievement vs. ascription","w":["Universalism vs. particularism","Specific vs. diffuse","Internal vs. outer direction"],"e":"Achievement = what you do; ascription = who you are."},{"q":"Keeping work and personal life separate versus letting them overlap is:","c":"Specific vs. diffuse","w":["Sequential vs. synchronous time","Neutral vs. emotional","Individualism vs. communitarianism"],"e":"Specific separates; diffuse overlaps."},{"q":"Following rules versus relationships and circumstances is:","c":"Universalism vs. particularism","w":["Achievement vs. ascription","Internal vs. outer direction","Specific vs. diffuse"],"e":"Universalism = same rules for everyone."},{"q":"Believing people can shape their environment versus adapting to it is:","c":"Internal vs. outer direction","w":["Sequential vs. synchronous time","Universalism vs. particularism","Neutral vs. emotional"],"e":"The seventh Trompenaars dimension."},{"q":"Who popularized the term \"culture shock\" in 1960?","c":"Kalervo Oberg","w":["Geert Hofstede","Chen and Starosta","Fons Trompenaars"],"e":"Oberg was an anthropologist."},{"q":"The first stage of culture shock, when everything feels exciting, is:","c":"Honeymoon (initial contact)","w":["Reintegration","Gradual adjustment","Adaptation"],"e":"The other handout calls it initial contact."},{"q":"The stage where familiar cues fail and frustration sets in is:","c":"Hostility/frustration (disintegration)","w":["Honeymoon","Gradual adjustment","Biculturalism"],"e":"It is stage 2."},{"q":"The stage where a person functions more but may feel anger or resentment toward the new culture is:","c":"Reintegration","w":["Disintegration","Gradual adjustment","Honeymoon"],"e":"Reintegration is stage 3 in both handouts."},{"q":"Recognizing good and bad elements in both cultures and feeling more comfortable is:","c":"Gradual adjustment","w":["Reintegration","Hostility","Initial contact"],"e":"It is stage 4."},{"q":"Being able to function comfortably in both cultures is the final stage, also called:","c":"Biculturalism (adaptation)","w":["Reintegration","Disintegration","Glocalization"],"e":"Stage 5."},{"q":"McDonald's serving spaghetti in the Philippines is an example of:","c":"Glocalization","w":["Ethnocentrism","Migration","Particularism"],"e":"Adapting a global product for local markets."},{"q":"Which is listed as a topic concerning immigration?","c":"Communication stresses","w":["Filial piety","Rule of thirds","Mission statement"],"e":"Others: effects on nations, physical and psychological stresses, intercultural challenges."},{"q":"The symbolic act of sharing ideas, emotions, attitudes, and perceptions is:","c":"Communication","w":["Globalization","Glocalization","Interpretation"],"e":"Effective communication requires skills and empathy."},{"q":"Which is NOT one of the four indicators of globalization?","c":"Culture","w":["Trade","Capital","Migration"],"e":"The four: trade, capital, information, migration."},{"q":"Gross exports of goods and services as a percentage of GDP measures:","c":"Trade","w":["Capital","Information","Migration"],"e":"Capital is foreign direct investment."},{"q":"The flow of foreign direct investment is the indicator called:","c":"Capital","w":["Trade","Information","Migration"],"e":"Trade is exports as a share of GDP."},{"q":"International telephone calls, including internet calls, measure:","c":"Information","w":["Migration","Trade","Capital"],"e":"Information is one of the four indicators."},{"q":"People living outside the country where they were born measure:","c":"Migration","w":["Information","Capital","Trade"],"e":"Migration is the fourth indicator."},{"q":"The dimension of globalization involving the unification of norms, principles, and values is:","c":"Cultural","w":["Social","Economic","Political"],"e":"Social = living standards; economic = cross-border movement."},{"q":"Spread of socially oriented development and unification of living standards is the:","c":"Social dimension","w":["Cultural dimension","Economic dimension","Information indicator"],"e":"There are three dimensions: cultural, social, economic."},{"q":"Communication online that does not need face-to-face meeting is:","c":"Virtual interaction","w":["Time difference","Cultural awareness in speech","Social awareness"],"e":"It is the first effect of globalization on communication."},{"q":"Vocabulary, colloquial expressions, voice tone, and taboo topics fall under:","c":"Cultural awareness in speech","w":["Cultural awareness in body language","Time differences","Virtual interaction"],"e":"Body language covers distance, conflict styles, eye contact, posture."},{"q":"Speaking distance, conflict styles, eye contact, and posture fall under:","c":"Cultural awareness in body language","w":["Cultural awareness in speech","Virtual interaction","Business conduct"],"e":"A shared language doesn't guarantee shared meanings."},{"q":"One person's working hours being another's sleeping hours is a problem of:","c":"Time differences","w":["Unequal access","Virtual interaction","Social awareness"],"e":"International teams work across time zones."},{"q":"Which is a problem, not a benefit, of global communication?","c":"Unequal access to communication technology","w":["Availability of information","Business conduct through video meetings","Social awareness"],"e":"Technology hasn't reached everyone equally."},{"q":"The process of finding a suitable position in a competitive job market is:","c":"Job searching","w":["Assessment and testing","Networking","Enhancing yourself"],"e":"It's more than submitting a résumé."},{"q":"The final step in the job application process is:","c":"Job offer","w":["Assessment and interview","Writing a CV","Assembling a dossier"],"e":"There are eight steps in total."},{"q":"The job application step where you identify the job you want and reflect on your degree and skills is:","c":"Analyze yourself","w":["Enhance yourself","Look for the right places","Assemble your dossier"],"e":"It is step 1."},{"q":"Gaining experience, improving skills, and identifying specialties is the step:","c":"Enhance yourself (your image)","w":["Analyze yourself","Assessment and interview","Look for the right places for a job"],"e":"It is step 2."},{"q":"\"Dossier\" comes from a French term meaning:","c":"Bundle of documents","w":["Work samples","Letter of introduction","Personal history"],"e":"A dossier provides information about your qualifications."},{"q":"Which belongs in a dossier rather than a portfolio?","c":"Transcript of Records (TOR)","w":["Essays you wrote","Photographs you took","Media presentations you made"],"e":"Portfolios hold work you created."},{"q":"A statement describing your career goals and work skills, placed in a portfolio, is a:","c":"Mission statement","w":["Cover letter","Biodata","Letter of recommendation"],"e":"The other handout calls it a career-goal statement."},{"q":"Which should NOT be included in a portfolio?","c":"Personal pictures of family, friends, or pets","w":["List of references with contact information","Copy of your CV","Impressive written works"],"e":"Also leave out personal social media links and irrelevant articles."},{"q":"A concise summary tailored to a specific job is a:","c":"Résumé","w":["Curriculum vitae","Biodata","Dossier"],"e":"A CV is the more detailed account."},{"q":"Personal and biographical information given to an employer is:","c":"Biodata","w":["Résumé","Portfolio","Mission statement"],"e":"Include only details appropriate to the position."},{"q":"Checking names, dates, spelling, and titles on a CV reflects which quality?","c":"Accurate","w":["Attractive","Current","Simple"],"e":"The eight qualities: honest, attractive, organized, concise, accurate, current, relevant, simple."},{"q":"Matching your experience and skills to the job description reflects which CV quality?","c":"Relevant","w":["Honest","Concise","Organized"],"e":"Relevance tailors the document to the job."},{"q":"The main aim of a cover letter is to:","c":"Secure an interview","w":["Replace the résumé","List all your grades","Negotiate salary"],"e":"It should be personable, professional, and persuasive."},{"q":"Which should you know before writing an application letter?","c":"Where you learned about the job","w":["The interviewer's salary","The company's tax records","Other applicants' names"],"e":"Also: why you're writing, the exact position, your strongest qualification."},{"q":"Personality tests, cognitive tests, and talent assessments are part of:","c":"Assessment and testing","w":["Planning an interview","Assembling a dossier","Analyzing yourself"],"e":"Background checks, credit checks, and medical exams are also included."},{"q":"Which is a job interview tip from the lesson?","c":"Remember and pronounce the interviewer's name correctly","w":["Tell long personal stories to build rapport","Avoid eye contact to show humility","Arrive late to seem busy"],"e":"Also: be on time, listen, use appropriate grammar, end positively."},{"q":"Texts that are part of ongoing scholarly conversations are:","c":"Academic texts","w":["Visual texts","Journals","Biodata"],"e":"Academic writing responds to other writers."},{"q":"Reading that looks beyond words, understands rhetorical context, and identifies arguments is:","c":"Reading critically","w":["Freewriting","Skimming for landmarks","Summarizing"],"e":"Critical reading examines context and argument."},{"q":"The writer's attitude or position in a rhetorical situation is the:","c":"Stance","w":["Genre","Purpose","Audience"],"e":"Genre is the type of text."},{"q":"A report, argument, or analysis is an example of a text's:","c":"Genre","w":["Stance","Media/design","Purpose"],"e":"The five elements: purpose, audience, genre, stance, media/design."},{"q":"The reason a text was written, such as to entertain, inform, or persuade, is its:","c":"Purpose","w":["Audience","Stance","Genre"],"e":"Audience is the intended reader."},{"q":"Explaining ideas in your own words while reading a hard text is the step:","c":"Monitor your understanding","w":["Look for landmarks","Look for something familiar","Be persistent"],"e":"The four steps: familiar, landmarks, monitor, persistent."},{"q":"Maps, family trees, and clocks are examples of:","c":"Analogical representation","w":["Symbolic representation","Legends","Academic texts"],"e":"They have characteristics of actual objects."},{"q":"Words or ideas with no direct relationship to the physical qualities of objects are:","c":"Symbolic representation","w":["Analogical representation","Iconic plane","Clustering"],"e":"Example: the word \"food.\""},{"q":"The chart component that explains the meaning of symbols or colors is the:","c":"Legend","w":["Title","X-axis","Source"],"e":"Also check the title, axes, and source."},{"q":"The vertical axis of a graph is the:","c":"Y-axis","w":["X-axis","Legend","Title"],"e":"The x-axis is horizontal."},{"q":"Writing continuously for 5–10 minutes without worrying about grammar is:","c":"Freewriting","w":["Looping","Cubing","Outlining"],"e":"Then highlight useful ideas and write again."},{"q":"Freewriting, summarizing the main idea in one sentence, then writing again from that sentence is:","c":"Looping","w":["Clustering","Questioning","Journaling"],"e":"Looping is a freewriting technique."},{"q":"Putting the topic in the center and connecting related ideas around it is:","c":"Clustering","w":["Cubing","Outlining","Looping"],"e":"Then add details to each connected idea."},{"q":"Describing, comparing, associating, analyzing, applying, and arguing for or against a topic is:","c":"Cubing","w":["Clustering","Questioning","Looping"],"e":"Cubing explores a topic from different sides."},{"q":"Asking who, what, when, where, how, and why is:","c":"Questioning","w":["Cubing","Outlining","Freewriting"],"e":"There are six questions."},{"q":"Recording thoughts, feelings, daily events, drawings, or clippings is:","c":"Keeping a journal","w":["Freewriting","Clustering","Outlining"],"e":"Journals also help find writing topics."},{"q":"The first step in outlining is to:","c":"Identify the topic or thesis statement","w":["Apply transitions","Assign supporting details","Decide supporting topics"],"e":"Then supporting topics, supporting details, transitions."},{"q":"A type of essay that presents a position and supports it with reasoning and evidence is a:","c":"Position paper / argumentative essay","w":["Informative report","Summary","Cover letter"],"e":"Five steps: choose topic, rhetorical situation, generate ideas, organize, draft."},{"q":"A position that reasonable people could disagree about is a:","c":"Claim","w":["Reason","Evidence","Fact"],"e":"Simple facts and personal preferences are usually not strong claims."},{"q":"The part of an argument often linked to the claim with \"because\" is the:","c":"Reason","w":["Claim","Evidence","Counterargument"],"e":"Evidence supports the reason."},{"q":"\"Everyone is buying this phone, so it must be the best\" is:","c":"Bandwagon","w":["Ad hominem","Straw man","False dilemma"],"e":"Bandwagon claims something is right because many do it."},{"q":"Attacking the person instead of the argument is:","c":"Ad hominem","w":["Straw man","Begging the question","Faulty causality"],"e":"Straw man distorts the opposing view instead."},{"q":"\"Either we ban phones in class or students will never learn\" is a:","c":"False dilemma","w":["Slippery slope","False analogy","Hasty generalization"],"e":"It presents only two choices for a complex issue."},{"q":"Assuming one event caused another just because it happened first is:","c":"Faulty causality","w":["Hasty generalization","Bandwagon","Begging the question"],"e":"Correlation in time is not proof of cause."},{"q":"Drawing a broad conclusion from too little evidence is:","c":"Hasty generalization","w":["Slippery slope","False analogy","Straw man"],"e":"Qualify claims with words like \"often\" or \"sometimes.\""},{"q":"Distorting the opposing view to make it easier to attack is:","c":"Straw man","w":["Ad hominem","False dilemma","Bandwagon"],"e":"Address the real opposing view instead."},{"q":"The citation style common in the social sciences is:","c":"APA","w":["MLA","Chicago","IEEE"],"e":"MLA is for humanities; Chicago for business, history, religion, fine arts."},{"q":"The citation style common in humanities and language studies is:","c":"MLA","w":["APA","Chicago","Harvard"],"e":"APA is for social sciences."},{"q":"For a work with more than 21 authors, the lesson says to list:","c":"The first 19, an ellipsis, then the final author","w":["Only the first author and \"et al.\"","All authors","The first 5 and the last 5"],"e":"This is the APA rule shown in the lesson."},{"q":"Using the exact words of a source is:","c":"Quoting","w":["Paraphrasing","Summarizing","Clustering"],"e":"Use quotation marks, ellipses for omissions, brackets for changes."},{"q":"Restating a source in your own words and sentence structure, about the same length, is:","c":"Paraphrasing","w":["Summarizing","Quoting","Looping"],"e":"A summary is much shorter."},{"q":"In a quotation, brackets are used to show:","c":"Additions or changes","w":["Omissions","The author's name","The page number"],"e":"Ellipses show omissions."},{"q":"Using another person's words or ideas without proper acknowledgment is:","c":"Plagiarism","w":["Paraphrasing","Self-disclosure","Signal phrasing"],"e":"Avoid it by citing sources properly."},{"q":"Which is a way to acknowledge sources?","c":"Use signal phrases","w":["Change a few words and skip the citation","List sources only in your head","Cite only direct quotes"],"e":"Also name the author, add in-text citations, and give full references."},{"q":"A speech that tries to convince students to join a campus clean-up is:","c":"Persuasive","w":["Informative","Argumentative","Impromptu"],"e":"Persuasive speech asks people to support an idea or take action."},{"q":"Explaining how to register for classes is an example of:","c":"Informative communication","w":["Persuasive communication","Argumentative communication","Rhetorical sensitivity"],"e":"Informative communication teaches, explains, or describes a process."},{"q":"Debates and miting de avance are examples of:","c":"Argumentative communication","w":["Informative communication","Persuasive advertising","Interviews"],"e":"Argumentative communication defends a position with logical reasons."},{"q":"A short speech given without preparation is:","c":"Impromptu","w":["Extemporaneous","Memorized","Read"],"e":"Extemporaneous is planned and rehearsed with minimal notes."},{"q":"A planned and rehearsed speech delivered with minimal notes is:","c":"Extemporaneous","w":["Impromptu","Manuscript (read)","Memorized"],"e":"The most common method for prepared speeches."},{"q":"Which is a tip for managing speaking nervousness?","c":"Remember that nervousness may not be visible","w":["Expect a perfect performance","Skip preparing the introduction","Hold your breath before starting"],"e":"Also: prepare, think positively, visualize success, take slow breaths."},{"q":"A purposeful interaction between two parties, usually with questions and answers, is an:","c":"Interview","w":["Speech","Dossier","Debate"],"e":"Interviews are planned and then conducted."},{"q":"The first step in planning an interview is to:","c":"Define the goal","w":["Arrange the setting","Prepare possible questions","Choose the structure"],"e":"Then: respondent, topics, structure, questions, setting."},{"q":"The last step in planning an interview is to:","c":"Arrange the setting","w":["Define the goal","Identify the respondent","Prepare topics"],"e":"Conducting then follows: open, ask, close."},{"q":"Which is a guideline for interviewers and interviewees?","c":"Avoid unnecessary stories","w":["Skip the greeting to save time","Dress casually to seem relaxed","Avoid saying thank you"],"e":"Also: give notice, be punctual, use kind words, keep eye contact."}]</script></div>
+
+  </div>
+  <div class="note-nav">
+    <a href="Y1S1-GE4-finals.html" class="note-nav-prev">← GE4</a>
+    <a href="Y1S1-GE6-finals.html" class="note-nav-next">GE6 →</a>
+  </div>
+</article>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <p class="footer-copyright">© 2026 DtvKuro, Tarub Corp.</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/dtvkuroo/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="https://github.com/DtvKuro?tab=repositories" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        </a>
+        <a href="https://www.facebook.com/joachimjade.japos" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+</body>
+</html>
