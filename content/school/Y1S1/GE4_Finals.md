@@ -354,9 +354,9 @@ N = 40, i = 3.
 
 - **Mean** = 1,624 / 40 = ✅ **40.6**
 - **Mode:** modal class 39–41 (f = 8), LB = 38.5, d1 = 8 − 4 = **4** (36–38), d2 = 8 − 6 = **2** (42–44). Mo = 38.5 + (4/6)(3) = 38.5 + 2 = ✅ **40.5**
-- **Median:** N/2 = **20**. <cf from the bottom: 3, 5, 11, 15, **23** → median class **39–41**. Md = 38.5 + [(20 − 15)/8](3) = 38.5 + 1.875 = ✅ **40.375 ≈ 40.38**
+- **Median:** N/2 = **20**. <cf from the bottom: 3, 5, 11, 15, **23** → median class **39–41**. Md = 38.5 + [(20 − 15)/8] · 3 = 38.5 + 1.875 = ✅ **40.375 ≈ 40.38**
 
-> ⚠️ If you count cf from the **top** (3, 5, 6, 11, 17, 25…) you land on 42–44 and get a wrong median.
+> ⚠️ If you count cf from the **top** (3, 5, 6, 11, 17, 25…) you use **17** instead of 15 as the <cf before, and get a wrong median: 38.5 + [(20 − 17)/8] · 3 = **39.63**.
 
 ### 8.5 Practice Example (solved)
 | Class | f | x | fx | Boundaries | <cf |
@@ -369,7 +369,7 @@ N = 40, i = 3.
 | **Total** | **N = 20** | | **Σfx = 425** | | |
 
 - i = 5 · **Mean** = 425/20 = **21.25**
-- **Median:** N/2 = 10 → class 20–24. Md = 19.5 + [(10 − 7)/8](5) = **21.375 ≈ 21.38**
+- **Median:** N/2 = 10 → class 20–24. Md = 19.5 + [(10 − 7)/8] · 5 = **21.375 ≈ 21.38**
 - **Mode:** d1 = 8 − 5 = 3, d2 = 8 − 4 = 4. Mo = 19.5 + (3/7)(5) = **≈ 21.64**
 
 ---
