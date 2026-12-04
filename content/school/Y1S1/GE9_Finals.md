@@ -60,7 +60,7 @@ Read this table first and last. Every row is a likely exam item.
 - **When / where:** **July 7, 1892**, in **Tondo, Manila**. This was the **same day Rizal was exiled to Dapitan** (news of the exile pushed them to act).
 - **Co-founders:** **Deodato Arellano** (the **1st president**), Ladislao Diwa, Teodoro Plata, Valentín Díaz, José Dizon.
 - **Newspaper:** ***Kalayaan*** (1896).
-- **Why it matters:** the Katipunan **started the 1896 Revolution**, the first revolution in Asia against a Western colonizer. **(added)**
+- **Why it matters:** the Katipunan **started the 1896 Revolution**, often called the first nationalist revolution in Asia. **(added)**
 
 > 🔑 **Memory hook:** Katipunan = a **secret club** of ordinary Filipinos. **Boss = Bonifacio. Dream = freedom from Spain, by fighting.**
 > ⚠️ The **founder / Supremo** is **Bonifacio**, but the **first president** of the Supreme Council was **Deodato Arellano**. Read the question carefully.
@@ -164,7 +164,7 @@ Read this table first and last. Every row is a likely exam item.
 - He **kept his promise:** landed at **Palo, Leyte**, on **Oct 20, 1944** ("I have returned").
 
 > 🔑 **Memory hook:** **MacArthur = "I shall return" → Leyte, 1944.**
-> 📝 Note: he left Corregidor on **March 11, 1942** and said the famous line on arriving in Australia (March 20, 1942). The teacher's "March 1942" covers both. **(added)**
+> 📝 Note: he left Corregidor on **March 11, 1942**, reached Australia on March 17, and said the famous line there at Terowie (March 20, 1942). The teacher's "March 1942" covers these. **(added)**
 
 ### 2.7 Timeline: American Period
 | Year | Event |
@@ -373,7 +373,7 @@ Read this table first and last. Every row is a likely exam item.
 > 📝 Note: newer Chinese maps (2013, 2023) show a **10th dash** east of Taiwan. Exams still say **"9-dash line."** **(added)**
 
 ### 5.5 🎯 Tomás Cloma
-**What it is:** the **Filipino who first claimed the Spratly islands** for the Philippines.
+**What it is:** the **Filipino who claimed part of the Spratly islands** as **"Freedomland"** (later handed to the Philippine government).
 - A Filipino **lawyer and fishing businessman** (founder of the Philippine Maritime Institute **(added)**).
 - **1956:** explored islands in the South China Sea and claimed them as **"Freedomland"** (*Kalayaan*).
 - **1974:** handed his claim to the **Philippine government**.
