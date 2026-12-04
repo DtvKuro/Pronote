@@ -38,6 +38,7 @@
       "output": "school",
       "homeTemplate": "home-school.html",
       "sourceDirs": ["content/school"],
+      "imageDirs": ["ge4-finals"],
       "subjects": [
         { "code": "CC1", "title": "Introduction to Computing", "year": 1, "sem": 1, "order": 1, "terms": { "midterm": "Y1S1/CC1_Midterm.md", "finals": "Y1S1/CC1_Finals.md" } },
         { "code": "CC2", "title": "Fundamentals of Programming", "year": 1, "sem": 1, "order": 2, "terms": { "midterm": "Y1S1/CC2_Midterm.md" } },

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="275" viewBox="0 0 420 275" role="img"><title>Directed graph used for the adjacency matrix</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="arrb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect x="0" y="0" width="420" height="275" rx="10" fill="#fbfbfa"/>
+<path d="M80.0,60.0 Q159.5,50.0 239.0,60.0" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M250.0,60.0 Q170.5,70.0 91.0,60.0" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<line x1="80.0" y1="60.0" x2="80.0" y2="184.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<line x1="250.0" y1="60.0" x2="360.5" y2="124.5" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<line x1="250.0" y1="60.0" x2="250.0" y2="184.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M250.0,60.0 Q175.5,131.9 88.6,188.2" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M80.0,195.0 Q154.5,123.1 241.4,66.8" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<line x1="80.0" y1="195.0" x2="239.0" y2="195.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<line x1="370.0" y1="130.0" x2="259.7" y2="189.8" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<circle cx="80.0" cy="60.0" r="9" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text x="62.0" y="65.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="250.0" cy="60.0" r="9" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text x="250.0" y="49.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="370.0" cy="130.0" r="9" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text x="390.0" y="135.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="250.0" cy="195.0" r="9" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text x="250.0" y="234.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text>
+<circle cx="80.0" cy="195.0" r="9" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text x="62.0" y="200.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">E</text>
+<text x="210.0" y="266.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal">two arrows = two-way road; one arrow = one-way</text>
+</svg>

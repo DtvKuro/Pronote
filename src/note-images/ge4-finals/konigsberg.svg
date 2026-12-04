@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="330" viewBox="0 0 560 330" role="img"><title>Konigsberg bridges as a graph</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="arrb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect x="0" y="0" width="560" height="330" rx="10" fill="#fbfbfa"/>
+<path d="M90.0,165.0 Q142.0,88.5 230.0,60.0" stroke="#1f2937" stroke-width="2.5" fill="none" />
+<rect x="133.8" y="79.9" width="20.0" height="20.0" rx="4" fill="#fbfbfa" fill-opacity="1" stroke="none" stroke-width="0"/>
+<text x="143.8" y="95.9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">e1</text>
+<path d="M90.0,165.0 Q175.0,132.5 230.0,60.0" stroke="#1f2937" stroke-width="2.5" fill="none" />
+<rect x="164.7" y="121.1" width="20.0" height="20.0" rx="4" fill="#fbfbfa" fill-opacity="1" stroke="none" stroke-width="0"/>
+<text x="174.7" y="137.1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">e2</text>
+<path d="M90.0,165.0 Q142.0,241.5 230.0,270.0" stroke="#1f2937" stroke-width="2.5" fill="none" />
+<rect x="133.8" y="228.1" width="20.0" height="20.0" rx="4" fill="#fbfbfa" fill-opacity="1" stroke="none" stroke-width="0"/>
+<text x="143.8" y="244.1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">e3</text>
+<path d="M90.0,165.0 Q175.0,197.5 230.0,270.0" stroke="#1f2937" stroke-width="2.5" fill="none" />
+<rect x="164.7" y="186.9" width="20.0" height="20.0" rx="4" fill="#fbfbfa" fill-opacity="1" stroke="none" stroke-width="0"/>
+<text x="174.7" y="202.9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">e4</text>
+<line x1="90.0" y1="165.0" x2="440.0" y2="165.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" />
+<rect x="255.0" y="166.0" width="20.0" height="20.0" rx="4" fill="#fbfbfa" fill-opacity="1" stroke="none" stroke-width="0"/>
+<text x="265.0" y="182.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">e5</text>
+<line x1="230.0" y1="60.0" x2="440.0" y2="165.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" />
+<rect x="319.6" y="112.2" width="20.0" height="20.0" rx="4" fill="#fbfbfa" fill-opacity="1" stroke="none" stroke-width="0"/>
+<text x="329.6" y="128.2" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">e6</text>
+<line x1="230.0" y1="270.0" x2="440.0" y2="165.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" />
+<rect x="318.7" y="194.0" width="20.0" height="20.0" rx="4" fill="#fbfbfa" fill-opacity="1" stroke="none" stroke-width="0"/>
+<text x="328.7" y="210.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">e7</text>
+<circle cx="230.0" cy="60.0" r="9" fill="#fde68a" stroke="#1f2937" stroke-width="2.5"/>
+<text x="230.0" y="51.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">X (deg 3)</text>
+<circle cx="90.0" cy="165.0" r="9" fill="#fde68a" stroke="#1f2937" stroke-width="2.5"/>
+<text x="64.0" y="170.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">W</text>
+<text x="60.0" y="200.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">deg 5</text>
+<circle cx="440.0" cy="165.0" r="9" fill="#fde68a" stroke="#1f2937" stroke-width="2.5"/>
+<text x="462.0" y="170.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Y</text>
+<text x="470.0" y="200.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">deg 3</text>
+<circle cx="230.0" cy="270.0" r="9" fill="#fde68a" stroke="#1f2937" stroke-width="2.5"/>
+<text x="230.0" y="309.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Z (deg 3)</text>
+<text x="280.0" y="322.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">4 odd vertices → no route crosses every bridge once</text>
+</svg>

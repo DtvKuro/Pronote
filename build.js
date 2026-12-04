@@ -341,8 +341,34 @@ function defaultTerm(s) {
   return have.length ? have[have.length - 1].key : null;
 }
 
+// Copy each per-collection image folder to <outRoot>/images/<dir>.
+// Look inside the repo first (src/note-images) so the site never depends on
+// a folder outside it, then fall back to the note source folders.
+function copyNoteImages(id, imageDirs, sourceDirs, outRoot) {
+  for (const dir of imageDirs) {
+    const candidates = [
+      path.join(PROJECT_ROOT, 'src', 'note-images', dir),
+      ...sourceDirs.map((s) => path.join(s, dir)),
+    ];
+    const from = candidates.find((p) => fs.existsSync(p));
+
+    if (!from) {
+      console.error(`  ERROR [${id}]: image folder "${dir}" not found. Looked in:`);
+      for (const c of candidates) console.error(`      ${c}`);
+      console.error(`      -> images in these notes WILL be broken.`);
+      buildHadErrors = true;
+      continue;
+    }
+
+    copyDir(from, path.join(outRoot, 'images', dir));
+    const n = fs.readdirSync(from).length;
+    console.log(`  [${id}] copied images/${dir} (${n} files)`);
+  }
+}
+
 function buildSubjectCollection(collection) {
   const { id, label, output, homeTemplate, sourceDirs } = collection;
+  const imageDirs = collection.imageDirs || [];
   const outRoot = path.join(DIST, output);
   const outNotes = path.join(outRoot, 'notes');
   mkdirp(outNotes);
@@ -376,7 +402,11 @@ function buildSubjectCollection(collection) {
       const mdPath = resolveSource(sourceDirs, file);
       // The page header already names the subject and period, so drop the file's own H1.
       const raw = fs.readFileSync(mdPath, 'utf8').replace(/^﻿?# .*\r?\n/, '');
-      const noteHtml = marked(raw);
+      let noteHtml = marked(raw);
+      // Images are referenced by folder, e.g. ge4-finals/graph.svg
+      for (const dir of imageDirs) {
+        noteHtml = noteHtml.split(`src="${dir}/`).join(`src="../images/${dir}/`);
+      }
       const slug = subjectPage(s, term.key);
 
       const tabs = EXAM_TERMS.map((t) => {
@@ -494,6 +524,7 @@ function buildSubjectCollection(collection) {
   }), 'utf8');
   fs.writeFileSync(path.join(outRoot, 'search-index.json'), JSON.stringify(searchIndex));
 
+  copyNoteImages(id, imageDirs, sourceDirs, outRoot);
   console.log(`  [${id}] built ${pages} pages for ${subjects.length} subjects -> docs/${output}/`);
   return pages;
 }
@@ -715,27 +746,7 @@ for (const collection of collections) {
 
   // per-collection note images
   if (imageDirs.length) {
-    // Look inside the repo first (src/note-images) so the site never depends on
-    // a folder outside it, then fall back to the note source folders.
-    for (const dir of imageDirs) {
-      const candidates = [
-        path.join(PROJECT_ROOT, 'src', 'note-images', dir),
-        ...sourceDirs.map((s) => path.join(s, dir)),
-      ];
-      const from = candidates.find((p) => fs.existsSync(p));
-
-      if (!from) {
-        console.error(`  ERROR [${id}]: image folder "${dir}" not found. Looked in:`);
-        for (const c of candidates) console.error(`      ${c}`);
-        console.error(`      -> images in these notes WILL be broken.`);
-        buildHadErrors = true;
-        continue;
-      }
-
-      copyDir(from, path.join(outRoot, 'images', dir));
-      const n = fs.readdirSync(from).length;
-      console.log(`  [${id}] copied images/${dir} (${n} files)`);
-    }
+    copyNoteImages(id, imageDirs, sourceDirs, outRoot);
   } else {
     // Dev notes share one flat Images/ folder alongside the markdown.
     for (const src of sourceDirs) {

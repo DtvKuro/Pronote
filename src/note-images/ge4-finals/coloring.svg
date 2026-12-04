@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="250" viewBox="0 0 680 250" role="img"><title>Graph coloring and chromatic number</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="arrb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect x="0" y="0" width="680" height="250" rx="10" fill="#fbfbfa"/>
+<line x1="60.0" y1="60.0" x2="180.0" y2="60.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" />
+<line x1="180.0" y1="60.0" x2="180.0" y2="170.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" />
+<line x1="180.0" y1="170.0" x2="60.0" y2="170.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" />
+<line x1="60.0" y1="170.0" x2="60.0" y2="60.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" />
+<line x1="60.0" y1="170.0" x2="180.0" y2="60.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" />
+<circle cx="60.0" cy="60.0" r="15" fill="#3b82f6" stroke="#1f2937" stroke-width="2"/>
+<text x="60.0" y="65.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="180.0" cy="60.0" r="15" fill="#22c55e" stroke="#1f2937" stroke-width="2"/>
+<text x="180.0" y="65.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">G</text>
+<circle cx="180.0" cy="170.0" r="15" fill="#3b82f6" stroke="#1f2937" stroke-width="2"/>
+<text x="180.0" y="175.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="60.0" cy="170.0" r="15" fill="#ef4444" stroke="#1f2937" stroke-width="2"/>
+<text x="60.0" y="175.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">R</text>
+<text x="120.0" y="215.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">slide example: χ = 3</text>
+<line x1="270.0" y1="60.0" x2="380.0" y2="60.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" />
+<line x1="380.0" y1="60.0" x2="380.0" y2="170.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" />
+<line x1="380.0" y1="170.0" x2="270.0" y2="170.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" />
+<line x1="270.0" y1="170.0" x2="270.0" y2="60.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" />
+<circle cx="270.0" cy="60.0" r="15" fill="#ef4444" stroke="#1f2937" stroke-width="2"/>
+<text x="270.0" y="65.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">R</text>
+<circle cx="380.0" cy="60.0" r="15" fill="#3b82f6" stroke="#1f2937" stroke-width="2"/>
+<text x="380.0" y="65.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="380.0" cy="170.0" r="15" fill="#ef4444" stroke="#1f2937" stroke-width="2"/>
+<text x="380.0" y="175.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">R</text>
+<circle cx="270.0" cy="170.0" r="15" fill="#3b82f6" stroke="#1f2937" stroke-width="2"/>
+<text x="270.0" y="175.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">B</text>
+<text x="325.0" y="215.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">even cycle C4: χ = 2</text>
+<line x1="545.0" y1="53.0" x2="606.8" y2="97.9" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" />
+<line x1="606.8" y1="97.9" x2="583.2" y2="170.6" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" />
+<line x1="583.2" y1="170.6" x2="506.8" y2="170.6" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" />
+<line x1="506.8" y1="170.6" x2="483.2" y2="97.9" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" />
+<line x1="483.2" y1="97.9" x2="545.0" y2="53.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" />
+<circle cx="545.0" cy="53.0" r="15" fill="#ef4444" stroke="#1f2937" stroke-width="2"/>
+<text x="545.0" y="58.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">R</text>
+<circle cx="606.8" cy="97.9" r="15" fill="#3b82f6" stroke="#1f2937" stroke-width="2"/>
+<text x="606.8" y="102.9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="583.2" cy="170.6" r="15" fill="#ef4444" stroke="#1f2937" stroke-width="2"/>
+<text x="583.2" y="175.6" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">R</text>
+<circle cx="506.8" cy="170.6" r="15" fill="#3b82f6" stroke="#1f2937" stroke-width="2"/>
+<text x="506.8" y="175.6" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="483.2" cy="97.9" r="15" fill="#22c55e" stroke="#1f2937" stroke-width="2"/>
+<text x="483.2" y="102.9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">G</text>
+<text x="545.0" y="215.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">odd cycle C5: χ = 3</text>
+<text x="340.0" y="242.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal">Rule: two vertices joined by an edge never share a color.</text>
+</svg>

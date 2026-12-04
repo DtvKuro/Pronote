@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="260" viewBox="0 0 420 260" role="img"><title>Graph used for walk, trail, path, circuit, cycle</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="arrb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect x="0" y="0" width="420" height="260" rx="10" fill="#fbfbfa"/>
+<line x1="60.0" y1="110.0" x2="200.0" y2="40.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" />
+<line x1="200.0" y1="40.0" x2="360.0" y2="110.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" />
+<line x1="60.0" y1="110.0" x2="360.0" y2="110.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" />
+<line x1="60.0" y1="110.0" x2="110.0" y2="210.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" />
+<line x1="110.0" y1="210.0" x2="300.0" y2="215.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" />
+<line x1="300.0" y1="215.0" x2="360.0" y2="110.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" />
+<line x1="200.0" y1="40.0" x2="110.0" y2="210.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" />
+<line x1="200.0" y1="40.0" x2="300.0" y2="215.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" />
+<circle cx="60.0" cy="110.0" r="9" fill="#fde68a" stroke="#1f2937" stroke-width="2.5"/>
+<text x="42.0" y="115.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="200.0" cy="40.0" r="9" fill="#fde68a" stroke="#1f2937" stroke-width="2.5"/>
+<text x="200.0" y="29.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="360.0" cy="110.0" r="9" fill="#fde68a" stroke="#1f2937" stroke-width="2.5"/>
+<text x="378.0" y="115.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="300.0" cy="215.0" r="9" fill="#fde68a" stroke="#1f2937" stroke-width="2.5"/>
+<text x="314.0" y="250.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text>
+<circle cx="110.0" cy="210.0" r="9" fill="#fde68a" stroke="#1f2937" stroke-width="2.5"/>
+<text x="96.0" y="245.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">E</text>
+</svg>

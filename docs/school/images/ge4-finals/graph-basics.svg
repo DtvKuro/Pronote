@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="230" viewBox="0 0 660 230" role="img"><title>Loop, multiple edges, simple graph</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="arrb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect x="0" y="0" width="660" height="230" rx="10" fill="#fbfbfa"/>
+<circle cx="110.0" cy="150.0" r="9" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text x="110.0" y="183.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<path d="M104,143 C55,55 165,55 116,143" stroke="#dc2626" stroke-width="2.8" fill="none" />
+<text x="110.0" y="205.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">Loop at A</text>
+<text x="110.0" y="224.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal">both ends = same vertex</text>
+<path d="M260.0,120.0 Q330.0,85.0 400.0,120.0" stroke="#dc2626" stroke-width="2.5" fill="none" />
+<path d="M260.0,120.0 Q330.0,155.0 400.0,120.0" stroke="#dc2626" stroke-width="2.5" fill="none" />
+<circle cx="260.0" cy="120.0" r="9" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text x="242.0" y="125.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="400.0" cy="120.0" r="9" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text x="418.0" y="125.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<text x="330.0" y="205.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">Multiple edges A–B</text>
+<text x="330.0" y="224.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal">same pair of endpoints</text>
+<line x1="500.0" y1="70.0" x2="610.0" y2="70.0" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" />
+<line x1="610.0" y1="70.0" x2="610.0" y2="165.0" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" />
+<line x1="610.0" y1="165.0" x2="500.0" y2="165.0" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" />
+<line x1="500.0" y1="165.0" x2="500.0" y2="70.0" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" />
+<line x1="500.0" y1="70.0" x2="610.0" y2="165.0" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" />
+<circle cx="500.0" cy="70.0" r="9" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text x="500.0" y="59.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="610.0" cy="70.0" r="9" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text x="610.0" y="59.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="610.0" cy="165.0" r="9" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text x="610.0" y="200.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="500.0" cy="165.0" r="9" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text x="500.0" y="200.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text>
+<text x="555.0" y="215.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#16a34a" text-anchor="middle" font-weight="bold">Simple graph</text>
+</svg>
