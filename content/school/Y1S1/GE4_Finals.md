@@ -36,6 +36,15 @@
 | **Qualitative** (categorical) | "**What kind?**" Not really numbers (codes like 1 = male, 2 = female are just labels). May or may not have an order (high/middle/low income has order; religion has none) | Sex, religion, civil status, region, highest educational attainment |
 | **Quantitative** (numerical) | "**How much? How many?**" Has real **units of measure** | Height, weight, number of cars, household size, income |
 
+Qualitative variables split again:
+
+| | Meaning | Examples |
+|---|---|---|
+| **Nominal** | Categories with **no natural order** (just labels) | Sex, religion, blood type, jersey number |
+| **Ordinal** | Categories **with a rank/order**, but the gaps between ranks aren't equal | Satisfaction rating (poor → excellent), year level (freshman → senior), hotel stars |
+
+> 🔑 Ask: **"Can I rank these?"** → ordinal. **"Are they just labels?"** → nominal.
+
 Quantitative variables split again:
 
 | | Meaning | Examples |
