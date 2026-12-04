@@ -1,0 +1,1940 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-mode="school">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'dark');</script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%237c3aed'/><text x='16' y='23' font-family='Arial' font-weight='bold' font-size='20' fill='white' text-anchor='middle'>P</text></svg>">
+  <title>Pronote | CC2 Fundamentals of Programming — Finals</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/school.css">
+</head>
+<body data-page-type="note">
+  <div class="progress-bar" id="progressBar"></div>
+  <nav class="nav">
+    <div class="nav-container">
+      <button class="notes-menu-toggle" aria-label="Browse notes" aria-expanded="false"><span></span><span></span><span></span></button>
+      <a href="../index.html" class="nav-logo">Pronote</a>
+      <div class="mode-switch" role="group" aria-label="Switch notes collection"><a href="../../index.html" class="mode-switch-btn" data-mode-target="dev">Dev</a><a href="../../school/index.html" class="mode-switch-btn active" data-mode-target="school">School</a></div>
+      <div class="nav-search" id="navSearch">
+        <input type="text" class="nav-search-input" id="searchInput" placeholder="Search..." aria-label="Search">
+        <button class="nav-search-close" id="searchClose" aria-label="Close search">&times;</button>
+        <div class="search-nav-panel" id="searchNavPanel" style="display:none">
+          <span id="searchMatchInfo"></span>
+          <button class="search-nav-btn" id="searchPrevBtn" aria-label="Previous match">&uarr;</button>
+          <button class="search-nav-btn" id="searchNextBtn" aria-label="Next match">&darr;</button>
+        </div>
+      </div>
+      <button class="nav-search-toggle" id="searchToggle" aria-label="Search" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+      <a href="../../cysql/index.html" class="nav-cysql" title="CySQL Playground" target="_blank">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"/></svg>
+        <span>CySQL</span>
+      </a>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="notes-menu-overlay"></div>
+  <aside class="notes-menu">
+    <div class="notes-menu-header">
+      <h3>All Notes</h3>
+      <button class="notes-menu-close" aria-label="Close menu">&times;</button>
+    </div>
+    <div class="notes-menu-body">
+      <a href="../../cysql/index.html" class="notes-menu-cysql" target="_blank">CySQL Playground</a>
+      <div class="notes-menu-category">
+  <h4 class="notes-menu-category-title">1st Year · 1st Sem</h4>
+  <ul class="notes-menu-list">
+        <li><a href="Y1S1-CC1-finals.html" class="notes-menu-link"><span class="notes-menu-code">CC1</span> Introduction to Computing</a></li>
+        <li><a href="Y1S1-CC2-finals.html" class="notes-menu-link active"><span class="notes-menu-code">CC2</span> Fundamentals of Programming</a></li>
+        <li><a href="Y1S1-HCI101-finals.html" class="notes-menu-link"><span class="notes-menu-code">HCI101</span> Introduction to Human-Computer Interaction</a></li>
+        <li><a href="Y1S1-GE4-finals.html" class="notes-menu-link"><span class="notes-menu-code">GE4</span> Mathematics in the Modern World</a></li>
+        <li><a href="Y1S1-GE5-finals.html" class="notes-menu-link"><span class="notes-menu-code">GE5</span> Purposive Communication</a></li>
+        <li><a href="Y1S1-GE6-finals.html" class="notes-menu-link"><span class="notes-menu-code">GE6</span> Art Appreciation</a></li>
+        <li><a href="Y1S1-GE9-midterm.html" class="notes-menu-link"><span class="notes-menu-code">GE9</span> Readings in Philippine History</a></li>
+        <li><a href="Y1S1-PATHFIT1-midterm.html" class="notes-menu-link"><span class="notes-menu-code">PATHFIT1</span> Physical Activity Towards Health and Fitness 1</a></li>
+  </ul>
+</div>
+
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="skeleton-loader" id="skeletonLoader">
+      <div class="skeleton-bar skeleton-bar--title"></div>
+      <div class="skeleton-bar skeleton-bar--text"></div>
+      <div class="skeleton-bar skeleton-bar--text skeleton-bar--short"></div>
+      <div class="skeleton-bar skeleton-bar--text"></div>
+    </div>
+    <article class="note-page">
+  <div class="note-header">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a>
+      <span class="breadcrumb-sep">&rsaquo;</span>
+      <span>1st Year · 1st Sem</span>
+      <span class="breadcrumb-sep">&rsaquo;</span>
+      <span class="breadcrumb-current">Fundamentals of Programming</span>
+    </nav>
+    <div class="note-actions">
+      <button class="note-action-btn" id="shareBtn" aria-label="Copy link" title="Share">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+      </button>
+      <button class="note-action-btn" id="exportPdfBtn" aria-label="Export PDF" title="Export PDF">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      </button>
+    </div>
+  </div>
+  <p class="note-eyebrow"><span class="note-code">CC2</span><span class="note-units">1st Year · 1st Sem</span></p>
+  <h1 class="note-title">Fundamentals of Programming</h1>
+  <p class="note-meta">Last updated: December 3, 2026</p>
+  <nav class="term-tabs" aria-label="Exam period"><a href="Y1S1-CC2-midterm.html" class="term-tab">Midterm</a><a href="Y1S1-CC2-finals.html" class="term-tab active" aria-current="page">Finals</a></nav>
+  <div class="note-content">
+    <blockquote>
+<p>Covers: Midterm recap (history of Java, sequence, selection, iteration, problem-solving tools, parsing, ASCII) · Characters (char, ASCII casting, operators on char, Character class methods, char comparison) · String methods (length, charAt, substring, equals / equalsIgnoreCase, contains, toUpperCase / toLowerCase, trim, replace, looping through a String) · Performance Task 11 (String problems) · 1D arrays (declare, create, initialize, index, .length, loops) · 2D arrays (rows and columns, [row][col], nested loops, row and column sums) · Performance Task: 1D and 2D arrays · The final exam menu program and model written answers</p>
+</blockquote>
+<blockquote>
+<p><strong>How to use this:</strong> The final covers <strong>everything from the history of Java to 2D arrays</strong>. Section 1 is a short recap of the midterm (the full notes are in the Midterm reviewer). Sections 2–7 are the new finals lessons. Every code block shows its <strong>expected output</strong>, and every output in this reviewer was checked by running the code. Items marked <strong>📌</strong> are worked problems from your performance tasks or are very likely on the exam. Section 8 is the actual final exam: the menu program skeleton and a <strong>model answer for every &quot;Display your answer&quot; item</strong>. One mixed <strong>Quick Check</strong> quiz is at the very end. Anything marked <strong>(added)</strong> is not in the slides but you need it to write working code.</p>
+</blockquote>
+<hr>
+<h2>1. Midterm Recap (the final covers these too)</h2>
+<p>The final exam program has one menu choice per topic, so you still need the midterm topics. This is the short version.</p>
+<table>
+<thead>
+<tr>
+<th>Topic</th>
+<th>What to remember</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Java history</strong></td>
+<td><strong>James Gosling</strong>, early 1990s, <strong>Green Project</strong>. Names: <strong>Greentalk (.gt) → Oak → Java</strong> (Oak was trademarked by Oak Technologies; Java = espresso bean). Java 1.0 in <strong>1995</strong>. <strong>Sun Microsystems</strong> made it; <strong>Oracle</strong> bought Sun in <strong>2010</strong></td>
+</tr>
+<tr>
+<td><strong>How Java runs</strong></td>
+<td><code>.java</code> → <strong>javac</strong> → <code>.class</code> (<strong>bytecode</strong>) → <strong>JVM</strong> → output. &quot;Write once, run anywhere&quot;</td>
+</tr>
+<tr>
+<td><strong>Sequence</strong></td>
+<td>Statements run <strong>one after another, top to bottom</strong>. No skipping, no repeating</td>
+</tr>
+<tr>
+<td><strong>Selection</strong></td>
+<td>Choose a path with a condition: <strong>if, if-else, if-else-if ladder, nested if, switch</strong></td>
+</tr>
+<tr>
+<td><strong>Iteration</strong></td>
+<td>Repeat while a condition is true: <strong>for, while, do-while</strong> (and nested loops)</td>
+</tr>
+<tr>
+<td><strong>Problem-solving tools</strong></td>
+<td><strong>Algorithm</strong> (steps in plain English), <strong>Pseudocode</strong> (&quot;false code&quot;), <strong>Flowchart</strong> (shapes + arrows)</td>
+</tr>
+<tr>
+<td><strong>Flowchart symbols</strong></td>
+<td>Oval = start/end · Rectangle = process · Parallelogram = input/output · Diamond = decision · Circle = connector · Arrows = flow</td>
+</tr>
+<tr>
+<td><strong>Scanner</strong></td>
+<td><code>import java.util.Scanner;</code> · <code>nextInt()</code>, <code>nextDouble()</code>, <code>nextLine()</code> (whole line), <code>next()</code> (one word)</td>
+</tr>
+<tr>
+<td><strong>Parsing</strong></td>
+<td>String → number: <code>Integer.parseInt</code>, <code>Double.parseDouble</code>, <code>Float.parseFloat</code>, <code>Boolean.parseBoolean</code></td>
+</tr>
+<tr>
+<td><strong>ASCII</strong></td>
+<td><code>(int) &#39;A&#39;</code> = <strong>65</strong>, <code>(int) &#39;a&#39;</code> = <strong>97</strong>, <code>(int) &#39;0&#39;</code> = <strong>48</strong>, space = <strong>32</strong>. <code>(char) 65</code> = <code>&#39;A&#39;</code></td>
+</tr>
+<tr>
+<td><strong>Integer division</strong></td>
+<td><code>7 / 2</code> = <strong>3</strong> (decimal is cut off). <code>(double) 7 / 2</code> = <strong>3.5</strong></td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>🔑 The <strong>nextLine() after nextInt()</strong> problem from the midterm matters a lot in the final exam program. See Section 8.</p>
+</blockquote>
+<hr>
+<h2>2. Characters in Java (Week 10–11)</h2>
+<h3>The <code>char</code> Data Type</h3>
+<p><strong>Character manipulation</strong> is the process of <strong>accessing, converting, checking, and comparing</strong> single characters in a Java program.</p>
+<p>A <code>char</code> stores <strong>one</strong> character: a letter, a digit, or a symbol.</p>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">char</span> <span class="hljs-variable">letter</span> <span class="hljs-operator">=</span> <span class="hljs-string">&#x27;A&#x27;</span>;
+<span class="hljs-type">char</span> <span class="hljs-variable">number</span> <span class="hljs-operator">=</span> <span class="hljs-string">&#x27;5&#x27;</span>;
+<span class="hljs-type">char</span> <span class="hljs-variable">symbol</span> <span class="hljs-operator">=</span> <span class="hljs-string">&#x27;@&#x27;</span>;</code></pre></div>
+<blockquote>
+<p>🔑 A <strong>char</strong> uses <strong>single quotes</strong> <code>&#39;A&#39;</code>. A <strong>String</strong> uses <strong>double quotes</strong> <code>&quot;A&quot;</code>. This is how you tell them apart.</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><code>char</code></th>
+<th><code>String</code></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Quotes</td>
+<td>Single <code>&#39;A&#39;</code></td>
+<td>Double <code>&quot;A&quot;</code></td>
+</tr>
+<tr>
+<td>Holds</td>
+<td>Exactly <strong>one</strong> character</td>
+<td>A <strong>sequence</strong> of characters (0 or more)</td>
+</tr>
+<tr>
+<td>Kind</td>
+<td><strong>Primitive</strong> type</td>
+<td><strong>Object</strong> (a class)</td>
+</tr>
+<tr>
+<td>Example</td>
+<td><code>char grade = &#39;B&#39;;</code></td>
+<td><code>String name = &quot;John Paul&quot;;</code></td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>⚠️ <code>&#39;5&#39;</code> (a char) is <strong>not</strong> the number 5. Its ASCII value is <strong>53</strong>. <code>&#39;0&#39;</code> is <strong>48</strong>.</p>
+</blockquote>
+<h3>Operators on <code>char</code> 📌</h3>
+<p><strong>Yes, you can use Java operators on char variables.</strong> Java treats a char as its <strong>number (Unicode/ASCII value)</strong> when you do math or comparisons with it.</p>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">char</span> <span class="hljs-variable">a</span> <span class="hljs-operator">=</span> <span class="hljs-string">&#x27;A&#x27;</span>;
+<span class="hljs-type">char</span> <span class="hljs-variable">b</span> <span class="hljs-operator">=</span> <span class="hljs-string">&#x27;C&#x27;</span>;
+
+System.out.println(<span class="hljs-string">&quot;Arithmetic Operator: &quot;</span> + (a + b));
+System.out.println(<span class="hljs-string">&quot;Comparison Operator: &quot;</span> + (a &gt; b));
+System.out.println(<span class="hljs-string">&quot;Unary Operator: &quot;</span> + (-a));
+System.out.println(<span class="hljs-string">&quot;Logical Operator: &quot;</span> + (!(a &gt; b)));</code></pre></div>
+<p>Output:</p>
+<div class="code-block-wrapper"><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs">Arithmetic <span class="hljs-params">Operator:</span> <span class="hljs-number">132</span>
+Comparison <span class="hljs-params">Operator:</span> <span class="hljs-literal">false</span>
+Unary <span class="hljs-params">Operator:</span> <span class="hljs-operator">-</span><span class="hljs-number">65</span>
+Logical <span class="hljs-params">Operator:</span> <span class="hljs-literal">true</span></code></pre></div>
+<ul>
+<li><code>a + b</code> = 65 + 67 = <strong>132</strong> (a number, not &quot;AC&quot;).</li>
+<li><code>a &gt; b</code> = 65 &gt; 67 = <strong>false</strong>.</li>
+<li><code>-a</code> = <strong>-65</strong>.</li>
+<li><code>!(a &gt; b)</code> = !false = <strong>true</strong>.</li>
+</ul>
+<p><strong>char + char vs String + String</strong></p>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">char</span> <span class="hljs-variable">a</span> <span class="hljs-operator">=</span> <span class="hljs-string">&#x27;A&#x27;</span>;       <span class="hljs-type">char</span> <span class="hljs-variable">b</span> <span class="hljs-operator">=</span> <span class="hljs-string">&#x27;C&#x27;</span>;
+System.out.println(a + b);      <span class="hljs-comment">// 132  (adds the ASCII numbers)</span>
+
+<span class="hljs-type">String</span> <span class="hljs-variable">x</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;A&quot;</span>;     <span class="hljs-type">String</span> <span class="hljs-variable">y</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;C&quot;</span>;
+System.out.println(x + y);      <span class="hljs-comment">// AC   (joins the text)</span></code></pre></div>
+<blockquote>
+<p>⚠️ <code>&#39;A&#39; + &#39;B&#39;</code> prints <strong>131</strong>, but <code>&quot;&quot; + &#39;A&#39; + &#39;B&#39;</code> prints <strong>AB</strong>. Once a String appears on the left, <code>+</code> means <strong>join</strong>.</p>
+</blockquote>
+<h3>Converting Between char and ASCII</h3>
+<p><strong>ASCII</strong> = <strong>American Standard Code for Information Interchange</strong>. It gives every character a number so computers can store text.</p>
+<ul>
+<li>Original ASCII: <strong>128</strong> characters (<strong>0–127</strong>).</li>
+<li><strong>Extended ASCII</strong> adds <strong>128–255</strong> (special symbols, accented letters).</li>
+<li>Java stores chars as <strong>Unicode</strong>. <strong>Unicode</strong> is a standard that represents characters from <strong>many languages and symbol systems</strong> using number codes. It matches ASCII for the standard characters.</li>
+</ul>
+<p><strong>char → ASCII number:</strong> cast to <code>int</code></p>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">char</span> <span class="hljs-variable">c</span> <span class="hljs-operator">=</span> <span class="hljs-string">&#x27;A&#x27;</span>;
+<span class="hljs-type">int</span> <span class="hljs-variable">ascii</span> <span class="hljs-operator">=</span> (<span class="hljs-type">int</span>) c;                    <span class="hljs-comment">// cast char to int</span>
+System.out.println(<span class="hljs-string">&quot;ASCII value of &quot;</span> + c + <span class="hljs-string">&quot; is &quot;</span> + ascii);
+<span class="hljs-comment">// ASCII value of A is 65</span></code></pre></div>
+<p><strong>ASCII number → char:</strong> cast to <code>char</code></p>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">int</span> <span class="hljs-variable">ascii</span> <span class="hljs-operator">=</span> <span class="hljs-number">65</span>;
+<span class="hljs-type">char</span> <span class="hljs-variable">c</span> <span class="hljs-operator">=</span> (<span class="hljs-type">char</span>) ascii;
+System.out.println(<span class="hljs-string">&quot;Character for ASCII &quot;</span> + ascii + <span class="hljs-string">&quot; is &quot;</span> + c);
+<span class="hljs-comment">// Character for ASCII 65 is A</span></code></pre></div>
+<p><strong>Values worth memorizing</strong></p>
+<table>
+<thead>
+<tr>
+<th>Character</th>
+<th>ASCII</th>
+<th>Character</th>
+<th>ASCII</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>&#39;A&#39;</code></td>
+<td><strong>65</strong></td>
+<td><code>&#39;a&#39;</code></td>
+<td><strong>97</strong></td>
+</tr>
+<tr>
+<td><code>&#39;Z&#39;</code></td>
+<td><strong>90</strong></td>
+<td><code>&#39;z&#39;</code></td>
+<td><strong>122</strong></td>
+</tr>
+<tr>
+<td><code>&#39;0&#39;</code></td>
+<td><strong>48</strong></td>
+<td><code>&#39;9&#39;</code></td>
+<td><strong>57</strong></td>
+</tr>
+<tr>
+<td>space <code>&#39; &#39;</code></td>
+<td><strong>32</strong></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>🔑 Lowercase = uppercase <strong>+ 32</strong>. <code>(char) (&#39;A&#39; + 32)</code> = <code>&#39;a&#39;</code>. The next letter is <strong>+ 1</strong>: <code>(char) (&#39;A&#39; + 1)</code> = <code>&#39;B&#39;</code>.</p>
+</blockquote>
+<h3>Character Class: Converting Case</h3>
+<p><code>Character</code> is a <strong>built-in Java class</strong> for working with <strong>single characters</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Purpose</th>
+<th>Example</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Character.toUpperCase()</code></td>
+<td>Converts to uppercase</td>
+<td><code>&#39;a&#39;</code></td>
+<td><code>&#39;A&#39;</code></td>
+</tr>
+<tr>
+<td><code>Character.toLowerCase()</code></td>
+<td>Converts to lowercase</td>
+<td><code>&#39;B&#39;</code></td>
+<td><code>&#39;b&#39;</code></td>
+</tr>
+</tbody></table>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">char</span> <span class="hljs-variable">letter</span> <span class="hljs-operator">=</span> <span class="hljs-string">&#x27;j&#x27;</span>;
+System.out.println(Character.toUpperCase(letter));
+System.out.println(Character.toLowerCase(<span class="hljs-string">&#x27;P&#x27;</span>));</code></pre></div>
+<p>Output:</p>
+<div class="code-block-wrapper"><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs">J
+<span class="hljs-selector-tag">p</span></code></pre></div>
+<blockquote>
+<p>⚠️ A char that is not a letter stays the same: <code>Character.toUpperCase(&#39;5&#39;)</code> is still <code>&#39;5&#39;</code>.</p>
+</blockquote>
+<h3>Character Class: Checking Characters</h3>
+<p>These methods <strong>return a boolean</strong> (<code>true</code> or <code>false</code>).</p>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Checks whether the character is…</th>
+<th>Example</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Character.isLetter()</code></td>
+<td>a <strong>letter</strong></td>
+<td><code>&#39;A&#39;</code></td>
+<td><code>true</code></td>
+</tr>
+<tr>
+<td><code>Character.isDigit()</code></td>
+<td>a <strong>digit</strong> (0–9)</td>
+<td><code>&#39;7&#39;</code></td>
+<td><code>true</code></td>
+</tr>
+<tr>
+<td><code>Character.isWhitespace()</code></td>
+<td><strong>whitespace</strong> (space, tab, new line)</td>
+<td><code>&#39; &#39;</code></td>
+<td><code>true</code></td>
+</tr>
+</tbody></table>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">char</span> <span class="hljs-variable">a</span> <span class="hljs-operator">=</span> <span class="hljs-string">&#x27;K&#x27;</span>;
+<span class="hljs-type">char</span> <span class="hljs-variable">b</span> <span class="hljs-operator">=</span> <span class="hljs-string">&#x27;8&#x27;</span>;
+<span class="hljs-type">char</span> <span class="hljs-variable">c</span> <span class="hljs-operator">=</span> <span class="hljs-string">&#x27; &#x27;</span>;
+
+System.out.println(Character.isLetter(a));
+System.out.println(Character.isDigit(b));
+System.out.println(Character.isWhitespace(c));</code></pre></div>
+<p>Output:</p>
+<div class="code-block-wrapper"><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs"><span class="hljs-literal">true</span>
+<span class="hljs-literal">true</span>
+<span class="hljs-literal">true</span></code></pre></div>
+<blockquote>
+<p>⚠️ <code>Character.isLetter(&#39;5&#39;)</code> is <strong>false</strong> and <code>Character.isDigit(&#39;A&#39;)</code> is <strong>false</strong>. A symbol like <code>&#39;@&#39;</code> is neither a letter nor a digit.</p>
+</blockquote>
+<h3>Character Comparison</h3>
+<p><strong>Character comparison</strong> checks whether two characters are <strong>equal</strong>, or <strong>which one comes first</strong>, by comparing their <strong>Unicode values</strong>. For chars, <code>==</code> works fine because char is a primitive.</p>
+<table>
+<thead>
+<tr>
+<th>Operator</th>
+<th>Meaning</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>==</code></td>
+<td>Equal to</td>
+<td><code>&#39;A&#39; == &#39;A&#39;</code> → true</td>
+</tr>
+<tr>
+<td><code>!=</code></td>
+<td>Not equal to</td>
+<td><code>&#39;A&#39; != &#39;B&#39;</code> → true</td>
+</tr>
+<tr>
+<td><code>&gt;</code></td>
+<td>Greater than</td>
+<td><code>&#39;B&#39; &gt; &#39;A&#39;</code> → true</td>
+</tr>
+<tr>
+<td><code>&lt;</code></td>
+<td>Less than</td>
+<td><code>&#39;A&#39; &lt; &#39;B&#39;</code> → true</td>
+</tr>
+</tbody></table>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">char</span> <span class="hljs-variable">first</span> <span class="hljs-operator">=</span> <span class="hljs-string">&#x27;A&#x27;</span>;
+<span class="hljs-type">char</span> <span class="hljs-variable">second</span> <span class="hljs-operator">=</span> <span class="hljs-string">&#x27;B&#x27;</span>;
+
+System.out.println(first == second);
+System.out.println(first != second);
+System.out.println(first &lt; second);</code></pre></div>
+<p>Output:</p>
+<div class="code-block-wrapper"><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs"><span class="hljs-literal">false</span>
+<span class="hljs-literal">true</span>
+<span class="hljs-literal">true</span></code></pre></div>
+<blockquote>
+<p>⚠️ Lowercase letters have <strong>bigger</strong> numbers than uppercase ones. <code>&#39;a&#39; &gt; &#39;Z&#39;</code> is <strong>true</strong> (97 &gt; 90).</p>
+</blockquote>
+<h3>Parsing (Week 10–11 lesson, review)</h3>
+<p><strong>Parsing</strong> = converting a <strong>String</strong> into another data type (int, double, float, boolean). User input often comes in as text, so you parse it to do math.</p>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Converts a String into</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Integer.parseInt(s)</code></td>
+<td><code>int</code></td>
+</tr>
+<tr>
+<td><code>Double.parseDouble(s)</code></td>
+<td><code>double</code> (decimal number)</td>
+</tr>
+<tr>
+<td><code>Float.parseFloat(s)</code></td>
+<td><code>float</code> (single-precision decimal)</td>
+</tr>
+<tr>
+<td><code>Boolean.parseBoolean(s)</code></td>
+<td><code>boolean</code> (true / false)</td>
+</tr>
+</tbody></table>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">String</span> <span class="hljs-variable">str</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;50&quot;</span>;
+<span class="hljs-type">String</span> <span class="hljs-variable">str1</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;50&quot;</span>;
+<span class="hljs-type">int</span> <span class="hljs-variable">num</span> <span class="hljs-operator">=</span> Integer.parseInt(str);
+<span class="hljs-type">int</span> <span class="hljs-variable">num1</span> <span class="hljs-operator">=</span> Integer.parseInt(str1);
+<span class="hljs-type">int</span> <span class="hljs-variable">result</span> <span class="hljs-operator">=</span> num + num1;
+System.out.println(result);                 <span class="hljs-comment">// 100   (&quot;50&quot; + &quot;50&quot; without parsing = 5050)</span>
+
+<span class="hljs-type">String</span> <span class="hljs-variable">price</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;150.75&quot;</span>;
+<span class="hljs-type">double</span> <span class="hljs-variable">convertedPrice</span> <span class="hljs-operator">=</span> Double.parseDouble(price);
+System.out.println(convertedPrice + <span class="hljs-number">50</span>);    <span class="hljs-comment">// 200.75</span>
+
+<span class="hljs-type">String</span> <span class="hljs-variable">temperature</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;36.5&quot;</span>;
+<span class="hljs-type">float</span> <span class="hljs-variable">convertedTemperature</span> <span class="hljs-operator">=</span> Float.parseFloat(temperature);
+System.out.println(convertedTemperature + <span class="hljs-number">1.5f</span>);   <span class="hljs-comment">// 38.0</span>
+
+<span class="hljs-type">boolean</span> <span class="hljs-variable">flag</span> <span class="hljs-operator">=</span> Boolean.parseBoolean(<span class="hljs-string">&quot;true&quot;</span>);
+System.out.println(flag);                   <span class="hljs-comment">// true</span></code></pre></div>
+<blockquote>
+<p>⚠️ <strong>(added)</strong> <code>Integer.parseInt(&quot;12.5&quot;)</code> or <code>Integer.parseInt(&quot;abc&quot;)</code> crashes with a <strong>NumberFormatException</strong>. <code>Boolean.parseBoolean</code> returns <strong>true</strong> only for &quot;true&quot; (any case); anything else, like &quot;yes&quot;, gives <strong>false</strong>.</p>
+</blockquote>
+<blockquote>
+<p>🔑 <strong>Parsing vs casting:</strong> use <strong>parse</strong> to turn a <strong>String</strong> into a number. Use a <strong>cast</strong> like <code>(int)</code> to turn a <strong>char</strong> into its ASCII number, or a double into an int.</p>
+</blockquote>
+<hr>
+<h2>3. String Methods (Week 10–11)</h2>
+<p>A <strong>String</strong> is a <strong>sequence of characters</strong> used to store text: names, words, sentences, usernames, passwords. Java gives built-in String methods to <strong>access, search, compare, and modify</strong> text.</p>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">String</span> <span class="hljs-variable">name</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;John Paul&quot;</span>;
+<span class="hljs-type">String</span> <span class="hljs-variable">course</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;BSIT&quot;</span>;
+<span class="hljs-type">String</span> <span class="hljs-variable">password</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;Java123&quot;</span>;</code></pre></div>
+<h3>Quick Reference</h3>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Returns</th>
+<th>Example</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>length()</code></td>
+<td>Number of characters (<strong>spaces and symbols count</strong>)</td>
+<td><code>&quot;John Michael&quot;.length()</code></td>
+<td><code>12</code></td>
+</tr>
+<tr>
+<td><code>charAt(i)</code></td>
+<td>The char at index <code>i</code> (<strong>starts at 0</strong>)</td>
+<td><code>&quot;HELLO&quot;.charAt(3)</code></td>
+<td><code>&#39;L&#39;</code></td>
+</tr>
+<tr>
+<td><code>substring(start, end)</code></td>
+<td>Text from <code>start</code> <strong>up to but not including</strong> <code>end</code></td>
+<td><code>&quot;PROGRAMMING&quot;.substring(0, 4)</code></td>
+<td><code>&quot;PROG&quot;</code></td>
+</tr>
+<tr>
+<td><code>substring(start)</code></td>
+<td>Text from <code>start</code> <strong>to the end</strong></td>
+<td><code>&quot;PROGRAMMING&quot;.substring(4)</code></td>
+<td><code>&quot;RAMMING&quot;</code></td>
+</tr>
+<tr>
+<td><code>equals(s)</code></td>
+<td>true if same text, <strong>case-sensitive</strong></td>
+<td><code>&quot;Java&quot;.equals(&quot;java&quot;)</code></td>
+<td><code>false</code></td>
+</tr>
+<tr>
+<td><code>equalsIgnoreCase(s)</code></td>
+<td>true if same text, <strong>ignores case</strong></td>
+<td><code>&quot;Java&quot;.equalsIgnoreCase(&quot;java&quot;)</code></td>
+<td><code>true</code></td>
+</tr>
+<tr>
+<td><code>contains(s)</code></td>
+<td>true if the text is found inside</td>
+<td><code>&quot;PROGRAMMING&quot;.contains(&quot;GRAM&quot;)</code></td>
+<td><code>true</code></td>
+</tr>
+<tr>
+<td><code>toUpperCase()</code></td>
+<td>A <strong>new</strong> String in capitals</td>
+<td><code>&quot;Java Programming&quot;.toUpperCase()</code></td>
+<td><code>&quot;JAVA PROGRAMMING&quot;</code></td>
+</tr>
+<tr>
+<td><code>toLowerCase()</code></td>
+<td>A <strong>new</strong> String in small letters</td>
+<td><code>&quot;Java Programming&quot;.toLowerCase()</code></td>
+<td><code>&quot;java programming&quot;</code></td>
+</tr>
+<tr>
+<td><code>trim()</code></td>
+<td>Removes spaces at the <strong>start and end only</strong></td>
+<td><code>&quot;   John Paul   &quot;.trim()</code></td>
+<td><code>&quot;John Paul&quot;</code></td>
+</tr>
+<tr>
+<td><code>replace(old, new)</code></td>
+<td>Replaces <strong>every</strong> match</td>
+<td><code>&quot;banana&quot;.replace(&#39;a&#39;, &#39;o&#39;)</code></td>
+<td><code>&quot;bonono&quot;</code></td>
+</tr>
+</tbody></table>
+<h3>A. <code>length()</code>: Number of Characters</h3>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">String</span> <span class="hljs-variable">name</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;John Michael&quot;</span>;
+System.out.println(name.length());     <span class="hljs-comment">// 12</span></code></pre></div>
+<p>There are <strong>12</strong> characters, <strong>including the space</strong> between John and Michael.</p>
+<h3>B. <code>charAt()</code>: One Character by Index</h3>
+<p>The <strong>first</strong> character is at index <strong>0</strong>, not 1.</p>
+<table>
+<thead>
+<tr>
+<th>J</th>
+<th>A</th>
+<th>V</th>
+<th>A</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>index 0</td>
+<td>index 1</td>
+<td>index 2</td>
+<td>index 3</td>
+</tr>
+</tbody></table>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">String</span> <span class="hljs-variable">word</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;HELLO&quot;</span>;
+System.out.println(word.charAt(<span class="hljs-number">0</span>));    <span class="hljs-comment">// H</span>
+System.out.println(word.charAt(<span class="hljs-number">3</span>));    <span class="hljs-comment">// L</span></code></pre></div>
+<blockquote>
+<p>🔑 First character: <code>s.charAt(0)</code>. <strong>Last</strong> character: <code>s.charAt(s.length() - 1)</code>. For &quot;HELLO&quot;, length is 5, so the last index is <strong>4</strong>.</p>
+</blockquote>
+<blockquote>
+<p>⚠️ <strong>(added)</strong> <code>&quot;HELLO&quot;.charAt(5)</code> crashes with <strong>StringIndexOutOfBoundsException</strong>. Valid indexes are 0 to length − 1.</p>
+</blockquote>
+<h3>C. <code>substring()</code>: Part of a String</h3>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">String</span> <span class="hljs-variable">word</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;PROGRAMMING&quot;</span>;
+System.out.println(word.substring(<span class="hljs-number">0</span>, <span class="hljs-number">4</span>));   <span class="hljs-comment">// PROG</span>
+System.out.println(word.substring(<span class="hljs-number">4</span>));      <span class="hljs-comment">// RAMMING</span></code></pre></div>
+<ul>
+<li><code>substring(0, 4)</code> takes indexes <strong>0, 1, 2, 3</strong>. Index 4 is <strong>not included</strong>.</li>
+<li><code>substring(4)</code> takes index 4 <strong>to the end</strong>.</li>
+</ul>
+<blockquote>
+<p>🔑 Number of characters taken = <strong>end − start</strong>. <code>substring(0, 4)</code> gives 4 characters.</p>
+</blockquote>
+<h3>D. <code>equals()</code> and <code>equalsIgnoreCase()</code>: Comparing Strings</h3>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">String</span> <span class="hljs-variable">a</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;Java&quot;</span>;
+<span class="hljs-type">String</span> <span class="hljs-variable">b</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;java&quot;</span>;
+System.out.println(a.equals(b));             <span class="hljs-comment">// false (case matters)</span>
+System.out.println(a.equalsIgnoreCase(b));   <span class="hljs-comment">// true  (case ignored)</span></code></pre></div>
+<blockquote>
+<p>⚠️ <strong>Do not use <code>==</code> to compare String text.</strong> For Strings, <code>==</code> checks if both variables point to the <strong>same object in memory</strong>, not whether the text is the same. Always use <code>equals()</code> or <code>equalsIgnoreCase()</code>.</p>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">String</span> <span class="hljs-variable">x1</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;java&quot;</span>;
+<span class="hljs-type">String</span> <span class="hljs-variable">x2</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">String</span>(<span class="hljs-string">&quot;java&quot;</span>);
+System.out.println(x1 == x2);        <span class="hljs-comment">// false (different objects)</span>
+System.out.println(x1.equals(x2));   <span class="hljs-comment">// true  (same text)</span></code></pre></div>
+<p>Text typed by the user through Scanner is a new object, so <code>input == &quot;yes&quot;</code> is usually <strong>false</strong> even when the user typed yes.</p>
+</blockquote>
+<h3>E. <code>contains()</code>: Is This Text Inside?</h3>
+<p>Returns <strong>true</strong> if the text is found, <strong>false</strong> if not. It is <strong>case-sensitive</strong>.</p>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">String</span> <span class="hljs-variable">word</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;PROGRAMMING&quot;</span>;
+<span class="hljs-keyword">if</span> (word.contains(<span class="hljs-string">&quot;GRAM&quot;</span>)) {
+    System.out.println(<span class="hljs-string">&quot;The word contains GRAM.&quot;</span>);
+} <span class="hljs-keyword">else</span> {
+    System.out.println(<span class="hljs-string">&quot;The word does not contain GRAM.&quot;</span>);
+}
+<span class="hljs-comment">// The word contains GRAM.</span></code></pre></div>
+<p><code>word.contains(&quot;gram&quot;)</code> would be <strong>false</strong> because of the lowercase letters.</p>
+<h3>F. <code>toUpperCase()</code> and <code>toLowerCase()</code>: Change Case</h3>
+<p>They <strong>return a new String</strong>.</p>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">String</span> <span class="hljs-variable">word</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;Java Programming&quot;</span>;
+System.out.println(word.toUpperCase());   <span class="hljs-comment">// JAVA PROGRAMMING</span>
+System.out.println(word.toLowerCase());   <span class="hljs-comment">// java programming</span></code></pre></div>
+<blockquote>
+<p>⚠️ <strong>(added)</strong> Strings <strong>cannot be changed</strong> (they are immutable). <code>s.toUpperCase();</code> alone does nothing to <code>s</code>. You must store the result: <code>s = s.toUpperCase();</code></p>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">String</span> <span class="hljs-variable">s</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;code&quot;</span>;
+s.toUpperCase();
+System.out.println(s);    <span class="hljs-comment">// code  (unchanged)</span></code></pre></div>
+</blockquote>
+<h3>G. <code>trim()</code>: Remove Spaces at Both Ends</h3>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">String</span> <span class="hljs-variable">name</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;   John Paul   &quot;</span>;
+System.out.println(name.trim());    <span class="hljs-comment">// John Paul</span></code></pre></div>
+<p>It removes leading and trailing spaces, but <strong>not</strong> the space <strong>between</strong> words.</p>
+<h3>H. <code>replace()</code>: Swap Characters or Text</h3>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">String</span> <span class="hljs-variable">word</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;banana&quot;</span>;
+System.out.println(word.replace(<span class="hljs-string">&#x27;a&#x27;</span>, <span class="hljs-string">&#x27;o&#x27;</span>));             <span class="hljs-comment">// bonono</span>
+System.out.println(word.replace(<span class="hljs-string">&quot;banana&quot;</span>, <span class="hljs-string">&quot;apple&quot;</span>));    <span class="hljs-comment">// apple</span></code></pre></div>
+<p>It replaces <strong>every</strong> occurrence, not just the first.</p>
+<h3>Two More Useful Methods (added)</h3>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>What it does</th>
+<th>Example</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>indexOf(x)</code></td>
+<td>Index of the <strong>first</strong> match, or <strong>-1</strong> if not found</td>
+<td><code>&quot;BANANA&quot;.indexOf(&#39;N&#39;)</code></td>
+<td><code>2</code></td>
+</tr>
+<tr>
+<td><code>concat(s)</code></td>
+<td>Joins two Strings (same as <code>+</code>)</td>
+<td><code>&quot;Hello&quot;.concat(&quot; World&quot;)</code></td>
+<td><code>&quot;Hello World&quot;</code></td>
+</tr>
+</tbody></table>
+<h3>Accessing Every Character with a Loop 📌</h3>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">String</span> <span class="hljs-variable">character</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;LEBRON JAMES&quot;</span>;
+
+System.out.println(<span class="hljs-string">&quot;Size of character: &quot;</span> + character.length());
+
+<span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">i</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; i &lt; character.length(); i++) {
+    System.out.print(character.charAt(i) + <span class="hljs-string">&quot;    &quot;</span>);
+}</code></pre></div>
+<p>Output:</p>
+<div class="code-block-wrapper"><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs"><span class="hljs-variable">Size</span> <span class="hljs-variable">of</span> <span class="hljs-variable">character</span><span class="hljs-operator">:</span> <span class="hljs-number">12</span>
+<span class="hljs-variable">L</span>    <span class="hljs-built_in">E</span>    <span class="hljs-variable">B</span>    <span class="hljs-variable">R</span>    <span class="hljs-built_in">O</span>    <span class="hljs-built_in">N</span>         <span class="hljs-variable">J</span>    <span class="hljs-variable">A</span>    <span class="hljs-variable">M</span>    <span class="hljs-built_in">E</span>    <span class="hljs-variable">S</span></code></pre></div>
+<p>How it works:</p>
+<ol>
+<li><code>int i = 0</code> starts at the <strong>first</strong> index.</li>
+<li><code>i &lt; character.length()</code> stops <strong>before</strong> index 12 (the last index is 11).</li>
+<li><code>character.charAt(i)</code> gets one letter each time. The first one printed is <strong>L</strong>.</li>
+<li><code>i++</code> moves to the next index.</li>
+</ol>
+<blockquote>
+<p>🔑 Loop pattern for any String: <code>for (int i = 0; i &lt; s.length(); i++)</code>. Use <strong><code>&lt;</code></strong>, not <code>&lt;=</code>. Using <code>&lt;=</code> goes one step too far and crashes.</p>
+</blockquote>
+<hr>
+<h2>4. Performance Task 11: String Problems 📌</h2>
+<p>These come straight from the Week 12–13 slides. They practice everything in Sections 2 and 3. Each snippet goes inside <code>main</code> with <code>Scanner sc = new Scanner(System.in);</code> already created.</p>
+<h3>1. Count the Characters in a Sentence</h3>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java">System.out.print(<span class="hljs-string">&quot;Enter a sentence: &quot;</span>);
+<span class="hljs-type">String</span> <span class="hljs-variable">sentence</span> <span class="hljs-operator">=</span> sc.nextLine();
+System.out.println(<span class="hljs-string">&quot;Total number of characters: &quot;</span> + sentence.length());</code></pre></div>
+<p>Input <code>I love Java</code> → <code>Total number of characters: 11</code> (the 2 spaces count).</p>
+<blockquote>
+<p>⚠️ Use <code>nextLine()</code>, not <code>next()</code>. <code>next()</code> only reads the <strong>first word</strong>.</p>
+</blockquote>
+<h3>2. Username (at least 5 characters) and Password (at least 8)</h3>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java">System.out.print(<span class="hljs-string">&quot;Enter username: &quot;</span>);
+<span class="hljs-type">String</span> <span class="hljs-variable">username</span> <span class="hljs-operator">=</span> sc.nextLine();
+System.out.print(<span class="hljs-string">&quot;Enter password: &quot;</span>);
+<span class="hljs-type">String</span> <span class="hljs-variable">password</span> <span class="hljs-operator">=</span> sc.nextLine();
+
+<span class="hljs-keyword">if</span> (username.length() &gt;= <span class="hljs-number">5</span> &amp;&amp; password.length() &gt;= <span class="hljs-number">8</span>) {
+    System.out.println(<span class="hljs-string">&quot;Valid username and password.&quot;</span>);
+} <span class="hljs-keyword">else</span> {
+    System.out.println(<span class="hljs-string">&quot;Invalid. Username needs 5+ characters and password needs 8+.&quot;</span>);
+}</code></pre></div>
+<p>&quot;At least 5&quot; means <strong><code>&gt;= 5</code></strong>, not <code>&gt; 5</code>.</p>
+<h3>3. Count Vowels and Consonants (ignore spaces, digits, symbols)</h3>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java">System.out.print(<span class="hljs-string">&quot;Enter a word or sentence: &quot;</span>);
+<span class="hljs-type">String</span> <span class="hljs-variable">text</span> <span class="hljs-operator">=</span> sc.nextLine().toLowerCase();
+<span class="hljs-type">int</span> <span class="hljs-variable">vowels</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>, consonants = <span class="hljs-number">0</span>;
+
+<span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">i</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; i &lt; text.length(); i++) {
+    <span class="hljs-type">char</span> <span class="hljs-variable">ch</span> <span class="hljs-operator">=</span> text.charAt(i);
+    <span class="hljs-keyword">if</span> (Character.isLetter(ch)) {              <span class="hljs-comment">// skip spaces, digits, symbols</span>
+        <span class="hljs-keyword">if</span> (ch == <span class="hljs-string">&#x27;a&#x27;</span> || ch == <span class="hljs-string">&#x27;e&#x27;</span> || ch == <span class="hljs-string">&#x27;i&#x27;</span> || ch == <span class="hljs-string">&#x27;o&#x27;</span> || ch == <span class="hljs-string">&#x27;u&#x27;</span>) {
+            vowels++;
+        } <span class="hljs-keyword">else</span> {
+            consonants++;
+        }
+    }
+}
+System.out.println(<span class="hljs-string">&quot;Vowels: &quot;</span> + vowels);
+System.out.println(<span class="hljs-string">&quot;Consonants: &quot;</span> + consonants);</code></pre></div>
+<p>Input <code>Hello World 2!</code> → <code>Vowels: 3</code>, <code>Consonants: 7</code>.</p>
+<h3>4. Display a Word in Reverse</h3>
+<p>Loop from the <strong>last</strong> index down to <strong>0</strong>.</p>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java">System.out.print(<span class="hljs-string">&quot;Enter a word: &quot;</span>);
+<span class="hljs-type">String</span> <span class="hljs-variable">word</span> <span class="hljs-operator">=</span> sc.nextLine();
+<span class="hljs-type">String</span> <span class="hljs-variable">reversed</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;&quot;</span>;
+
+<span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">i</span> <span class="hljs-operator">=</span> word.length() - <span class="hljs-number">1</span>; i &gt;= <span class="hljs-number">0</span>; i--) {
+    reversed = reversed + word.charAt(i);
+}
+System.out.println(<span class="hljs-string">&quot;Reversed: &quot;</span> + reversed);</code></pre></div>
+<p>Input <code>CODE</code> → <code>Reversed: EDOC</code>.</p>
+<h3>5. Palindrome, Ignoring Case</h3>
+<p>A <strong>palindrome</strong> reads the same forward and backward (level, radar, madam).</p>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java">System.out.print(<span class="hljs-string">&quot;Enter a word: &quot;</span>);
+<span class="hljs-type">String</span> <span class="hljs-variable">word</span> <span class="hljs-operator">=</span> sc.nextLine();
+<span class="hljs-type">String</span> <span class="hljs-variable">reversed</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;&quot;</span>;
+
+<span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">i</span> <span class="hljs-operator">=</span> word.length() - <span class="hljs-number">1</span>; i &gt;= <span class="hljs-number">0</span>; i--) {
+    reversed = reversed + word.charAt(i);
+}
+
+<span class="hljs-keyword">if</span> (word.equalsIgnoreCase(reversed)) {
+    System.out.println(word + <span class="hljs-string">&quot; is a palindrome.&quot;</span>);
+} <span class="hljs-keyword">else</span> {
+    System.out.println(word + <span class="hljs-string">&quot; is not a palindrome.&quot;</span>);
+}</code></pre></div>
+<p><code>Level</code> → reversed <code>leveL</code> → <code>equalsIgnoreCase</code> → <strong>is a palindrome</strong>.</p>
+<h3>6–10. One Word, Many Methods</h3>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java">System.out.print(<span class="hljs-string">&quot;Enter a word: &quot;</span>);
+<span class="hljs-type">String</span> <span class="hljs-variable">word</span> <span class="hljs-operator">=</span> sc.nextLine();
+
+System.out.println(<span class="hljs-string">&quot;Number of characters: &quot;</span> + word.length());
+System.out.println(<span class="hljs-string">&quot;First character: &quot;</span> + word.charAt(<span class="hljs-number">0</span>));
+System.out.println(<span class="hljs-string">&quot;Last character: &quot;</span> + word.charAt(word.length() - <span class="hljs-number">1</span>));
+System.out.println(<span class="hljs-string">&quot;Uppercase: &quot;</span> + word.toUpperCase());
+System.out.println(<span class="hljs-string">&quot;Contains letter a: &quot;</span> + word.toLowerCase().contains(<span class="hljs-string">&quot;a&quot;</span>));
+
+<span class="hljs-type">String</span> <span class="hljs-variable">reversed</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;&quot;</span>;
+<span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">i</span> <span class="hljs-operator">=</span> word.length() - <span class="hljs-number">1</span>; i &gt;= <span class="hljs-number">0</span>; i--) {
+    reversed = reversed + word.charAt(i);
+}
+System.out.println(<span class="hljs-string">&quot;Reversed: &quot;</span> + reversed);
+System.out.println(<span class="hljs-string">&quot;Palindrome: &quot;</span> + word.equalsIgnoreCase(reversed));</code></pre></div>
+<p>Input <code>Banana</code>:</p>
+<div class="code-block-wrapper"><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs">Number of <span class="hljs-params">characters:</span> <span class="hljs-number">6</span>
+First <span class="hljs-params">character:</span> B
+Last <span class="hljs-params">character:</span> a
+<span class="hljs-params">Uppercase:</span> BANANA
+Contains letter <span class="hljs-params">a:</span> <span class="hljs-literal">true</span>
+<span class="hljs-params">Reversed:</span> ananaB
+<span class="hljs-params">Palindrome:</span> <span class="hljs-literal">false</span></code></pre></div>
+<blockquote>
+<p>🔑 &quot;Contains a, <strong>ignoring case</strong>&quot; = lower the word first, then check: <code>word.toLowerCase().contains(&quot;a&quot;)</code>.</p>
+</blockquote>
+<hr>
+<h2>5. One-Dimensional (1D) Arrays (Week 12–13)</h2>
+<h3>What Is an Array?</h3>
+<p>An <strong>array</strong> is a special kind of <strong>object</strong> used to <strong>store a collection of data</strong>.</p>
+<ul>
+<li><strong>All the data in an array must be the same type</strong> (all int, all double, all String…).</li>
+<li>An array has only a <strong>small number of predefined features</strong>. The one you will use is <strong><code>.length</code></strong>.</li>
+<li>Each value is an <strong>element</strong>. Each element has a numbered position called an <strong>index</strong>.</li>
+<li><strong>The index always starts at 0.</strong></li>
+</ul>
+<div class="code-block-wrapper"><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs"><span class="hljs-attribute">numbers</span>    = {<span class="hljs-number">111</span>, <span class="hljs-number">123</span>, <span class="hljs-number">145</span>, <span class="hljs-number">167</span>, <span class="hljs-number">168</span>, <span class="hljs-number">190</span>}
+<span class="hljs-attribute">names</span>      = {<span class="hljs-string">&quot;pedro&quot;</span>, <span class="hljs-string">&quot;juan&quot;</span>, <span class="hljs-string">&quot;miguel&quot;</span>, <span class="hljs-string">&quot;jose&quot;</span>}
+<span class="hljs-attribute">characters</span> = {&#x27;A&#x27;, &#x27;B&#x27;, &#x27;C&#x27;, &#x27;<span class="hljs-number">1</span>&#x27;, &#x27;%&#x27;, &#x27;<span class="hljs-number">0</span>&#x27;}
+<span class="hljs-attribute">sizeFeet</span>   = {<span class="hljs-number">5</span>.<span class="hljs-number">2</span>, <span class="hljs-number">6</span>.<span class="hljs-number">0</span>, <span class="hljs-number">5</span>.<span class="hljs-number">0</span>, <span class="hljs-number">4</span>.<span class="hljs-number">5</span>, <span class="hljs-number">5</span>.<span class="hljs-number">4</span>, <span class="hljs-number">6</span>.<span class="hljs-number">2</span>}</code></pre></div>
+<p><strong>Picture of an array</strong></p>
+<table>
+<thead>
+<tr>
+<th>index</th>
+<th>0</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>value</td>
+<td>126</td>
+<td>32</td>
+<td>230</td>
+<td>21</td>
+<td>200</td>
+</tr>
+</tbody></table>
+<p>Here index <strong>4</strong> holds the value <strong>200</strong>. There are 5 elements, so the indexes go from <strong>0 to 4</strong>.</p>
+<blockquote>
+<p>🔑 Array with <strong>n</strong> elements → indexes <strong>0 to n − 1</strong>. Last index = <code>length − 1</code>.</p>
+</blockquote>
+<h3>Declaring and Creating an Array</h3>
+<p><strong>Syntax:</strong></p>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java">Base_Type[] Array_Name = <span class="hljs-keyword">new</span> <span class="hljs-title class_">Base_Type</span>[Length];</code></pre></div>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">char</span>[] symbol     = <span class="hljs-keyword">new</span> <span class="hljs-title class_">char</span>[<span class="hljs-number">80</span>];
+<span class="hljs-type">int</span>[] num         = <span class="hljs-keyword">new</span> <span class="hljs-title class_">int</span>[<span class="hljs-number">20</span>];
+<span class="hljs-type">double</span>[] reading  = <span class="hljs-keyword">new</span> <span class="hljs-title class_">double</span>[<span class="hljs-number">100</span>];
+<span class="hljs-type">char</span>[] letters    = <span class="hljs-keyword">new</span> <span class="hljs-title class_">char</span>[<span class="hljs-number">10</span>];
+String[] names    = <span class="hljs-keyword">new</span> <span class="hljs-title class_">String</span>[<span class="hljs-number">5</span>];</code></pre></div>
+<ul>
+<li><code>[]</code> after the type means <strong>&quot;array of&quot;</strong>.</li>
+<li><code>new</code> <strong>creates</strong> the array.</li>
+<li>The number in <code>[ ]</code> is the <strong>length</strong> (how many elements). It <strong>cannot change</strong> later.</li>
+</ul>
+<h3>Way 1: Declare First, Then Assign</h3>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">int</span>[] numbers;               <span class="hljs-comment">// declares an array variable</span>
+numbers = <span class="hljs-keyword">new</span> <span class="hljs-title class_">int</span>[<span class="hljs-number">5</span>];        <span class="hljs-comment">// allocates space for 5 integers</span>
+
+numbers[<span class="hljs-number">0</span>] = <span class="hljs-number">10</span>;
+numbers[<span class="hljs-number">1</span>] = <span class="hljs-number">20</span>;
+numbers[<span class="hljs-number">2</span>] = <span class="hljs-number">30</span>;
+numbers[<span class="hljs-number">3</span>] = <span class="hljs-number">40</span>;
+numbers[<span class="hljs-number">4</span>] = <span class="hljs-number">50</span>;</code></pre></div>
+<p>You created an array that can hold <strong>5 integers</strong>. Before you assign anything, <strong>all elements are 0 by default</strong>, because they are integers. Index 0 to index 4 means <strong>5 elements</strong>.</p>
+<p><strong>Default values (added)</strong></p>
+<table>
+<thead>
+<tr>
+<th>Array type</th>
+<th>Default value of each element</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>int[]</code></td>
+<td><code>0</code></td>
+</tr>
+<tr>
+<td><code>double[]</code></td>
+<td><code>0.0</code></td>
+</tr>
+<tr>
+<td><code>boolean[]</code></td>
+<td><code>false</code></td>
+</tr>
+<tr>
+<td><code>char[]</code></td>
+<td>the empty character <code>&#39;\u0000&#39;</code> (code 0)</td>
+</tr>
+<tr>
+<td><code>String[]</code></td>
+<td><code>null</code> (no object yet)</td>
+</tr>
+</tbody></table>
+<h3>Way 2: Declare and Initialize at the Same Time</h3>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">int</span>[] numbers = {<span class="hljs-number">10</span>, <span class="hljs-number">20</span>, <span class="hljs-number">30</span>, <span class="hljs-number">40</span>, <span class="hljs-number">50</span>};</code></pre></div>
+<p>Shorter and easier. Java <strong>counts the values</strong> and makes the size <strong>5</strong> for you.</p>
+<table>
+<thead>
+<tr>
+<th>index</th>
+<th>0</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>value</td>
+<td>10</td>
+<td>20</td>
+<td>30</td>
+<td>40</td>
+<td>50</td>
+</tr>
+</tbody></table>
+<p>The <strong>last index is 4</strong>, and the array has a <strong>length (size) of 5</strong>.</p>
+<blockquote>
+<p>⚠️ The <code>{ }</code> list (called an <strong>initializer list</strong>) only works <strong>on the same line as the declaration</strong>. <code>int[] a; a = {1, 2};</code> is a compile error.</p>
+</blockquote>
+<h3>Accessing Elements</h3>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java">System.out.println(numbers[<span class="hljs-number">0</span>]);   <span class="hljs-comment">// prints 10</span>
+System.out.println(numbers[<span class="hljs-number">4</span>]);   <span class="hljs-comment">// prints 50</span></code></pre></div>
+<h3>The <code>.length</code> Keyword</h3>
+<p><code>.length</code> tells you <strong>how many elements</strong> an array has.</p>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java">System.out.println(numbers.length);   <span class="hljs-comment">// 5</span></code></pre></div>
+<p>This is helpful when you don&#39;t know the size, and in loops.</p>
+<blockquote>
+<p>⚠️ <strong>Arrays:</strong> <code>numbers.length</code> (<strong>no parentheses</strong>). <strong>Strings:</strong> <code>name.length()</code> (<strong>with parentheses</strong>). Mixing them up is a compile error.</p>
+</blockquote>
+<blockquote>
+<p>⚠️ <strong>(added)</strong> Using an index that doesn&#39;t exist, like <code>numbers[5]</code> or <code>numbers[-1]</code>, compiles but <strong>crashes when it runs</strong> with <strong>ArrayIndexOutOfBoundsException</strong>.</p>
+</blockquote>
+<h3>Operators on Array Elements 📌</h3>
+<p><strong>Yes, you can use Java operators on array elements.</strong> An element like <code>numbers[1]</code> acts like a normal variable.</p>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">int</span>[] numbers = {<span class="hljs-number">10</span>, <span class="hljs-number">20</span>, <span class="hljs-number">30</span>, <span class="hljs-number">40</span>, <span class="hljs-number">50</span>};
+
+System.out.println(<span class="hljs-string">&quot;Arithmetic operator: &quot;</span> + (numbers[<span class="hljs-number">1</span>] + numbers[<span class="hljs-number">2</span>]));
+System.out.println(<span class="hljs-string">&quot;Comparision operator: &quot;</span> + (numbers[<span class="hljs-number">3</span>] &gt; numbers[<span class="hljs-number">2</span>]));
+System.out.println(<span class="hljs-string">&quot;Logical operator: &quot;</span> + !(numbers[<span class="hljs-number">3</span>] &gt; numbers[<span class="hljs-number">2</span>]));
+System.out.println(<span class="hljs-string">&quot;Assignment operator: &quot;</span> + (numbers[<span class="hljs-number">3</span>] += <span class="hljs-number">10</span>));
+System.out.println(<span class="hljs-string">&quot;Unary operator: &quot;</span> + (++numbers[<span class="hljs-number">4</span>]));</code></pre></div>
+<p>Output:</p>
+<div class="code-block-wrapper"><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs">Arithmetic <span class="hljs-keyword">operator</span>: <span class="hljs-number">50</span>
+Comparision <span class="hljs-keyword">operator</span>: <span class="hljs-literal">true</span>
+Logical <span class="hljs-keyword">operator</span>: <span class="hljs-literal">false</span>
+Assignment <span class="hljs-keyword">operator</span>: <span class="hljs-number">50</span>
+Unary <span class="hljs-keyword">operator</span>: <span class="hljs-number">51</span></code></pre></div>
+<ul>
+<li><code>numbers[1] + numbers[2]</code> = 20 + 30 = <strong>50</strong></li>
+<li><code>numbers[3] &gt; numbers[2]</code> = 40 &gt; 30 = <strong>true</strong></li>
+<li><code>!(40 &gt; 30)</code> = !true = <strong>false</strong></li>
+<li><code>numbers[3] += 10</code> → numbers[3] becomes <strong>50</strong> (and stays 50)</li>
+<li><code>++numbers[4]</code> → numbers[4] becomes <strong>51</strong></li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>Slide correction:</strong> one slide shows <code>sum = numbers[1] + numbers[3] = 20 + 30 = 50</code>. That is wrong. <code>numbers[3]</code> is <strong>40</strong>, so the sum is <strong>20 + 40 = 60</strong>. Always look up the index carefully: index 3 is the <strong>4th</strong> value.</p>
+</blockquote>
+<h3>Arrays and Loops</h3>
+<p>Arrays are usually used with <strong>for loops</strong>, so you can go through every element without writing one line per element.</p>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">i</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; i &lt; numbers.length; i++) {
+    System.out.println(numbers[i]);
+}</code></pre></div>
+<p><strong>Example: grades</strong></p>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">int</span>[] grades = {<span class="hljs-number">90</span>, <span class="hljs-number">85</span>, <span class="hljs-number">88</span>, <span class="hljs-number">92</span>, <span class="hljs-number">80</span>};
+
+System.out.println(<span class="hljs-string">&quot;Number of students: &quot;</span> + grades.length);
+System.out.println(<span class="hljs-string">&quot;First student&#x27;s grade: &quot;</span> + grades[<span class="hljs-number">0</span>]);
+
+System.out.println(<span class="hljs-string">&quot;All grades:&quot;</span>);
+<span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">i</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; i &lt; grades.length; i++) {
+    System.out.println(<span class="hljs-string">&quot;Student &quot;</span> + (i + <span class="hljs-number">1</span>) + <span class="hljs-string">&quot;: &quot;</span> + grades[i]);
+}</code></pre></div>
+<p>Output:</p>
+<div class="code-block-wrapper"><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs"><span class="hljs-attribute">Number</span> of students: <span class="hljs-number">5</span>
+<span class="hljs-attribute">First</span> student&#x27;s grade: <span class="hljs-number">90</span>
+<span class="hljs-attribute">All</span> grades:
+<span class="hljs-attribute">Student</span> <span class="hljs-number">1</span>: <span class="hljs-number">90</span>
+<span class="hljs-attribute">Student</span> <span class="hljs-number">2</span>: <span class="hljs-number">85</span>
+<span class="hljs-attribute">Student</span> <span class="hljs-number">3</span>: <span class="hljs-number">88</span>
+<span class="hljs-attribute">Student</span> <span class="hljs-number">4</span>: <span class="hljs-number">92</span>
+<span class="hljs-attribute">Student</span> <span class="hljs-number">5</span>: <span class="hljs-number">80</span></code></pre></div>
+<blockquote>
+<p>🔑 <code>i</code> is the <strong>index</strong> (starts at 0). <code>(i + 1)</code> is the <strong>human number</strong> (starts at 1). Put <code>(i + 1)</code> in <strong>parentheses</strong>, or Java joins &quot;Student &quot; + i + 1 as text and prints <code>Student 01</code>.</p>
+</blockquote>
+<h3>📌 Worked Example: Enter 5 Numbers, Show Sum and Average</h3>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-keyword">import</span> java.util.Scanner;
+
+<span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">Main</span> {
+    <span class="hljs-keyword">public</span> <span class="hljs-keyword">static</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">main</span><span class="hljs-params">(String[] args)</span> {
+        <span class="hljs-type">Scanner</span> <span class="hljs-variable">input</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Scanner</span>(System.in);
+
+        <span class="hljs-type">int</span>[] numbers = <span class="hljs-keyword">new</span> <span class="hljs-title class_">int</span>[<span class="hljs-number">5</span>];
+        <span class="hljs-type">int</span> <span class="hljs-variable">sum</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>;
+        <span class="hljs-type">double</span> average;
+
+        <span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">i</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; i &lt; numbers.length; i++) {
+            System.out.print(<span class="hljs-string">&quot;Enter number &quot;</span> + (i + <span class="hljs-number">1</span>) + <span class="hljs-string">&quot;: &quot;</span>);
+            numbers[i] = input.nextInt();
+            sum += numbers[i];
+        }
+
+        average = (<span class="hljs-type">double</span>) sum / numbers.length;
+
+        System.out.println(<span class="hljs-string">&quot;\nSum: &quot;</span> + sum);
+        System.out.println(<span class="hljs-string">&quot;Average: &quot;</span> + average);
+    }
+}</code></pre></div>
+<p>Sample run:</p>
+<div class="code-block-wrapper"><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs"><span class="hljs-attribute">Enter</span> number <span class="hljs-number">1</span>: <span class="hljs-number">5</span>
+<span class="hljs-attribute">Enter</span> number <span class="hljs-number">2</span>: <span class="hljs-number">10</span>
+<span class="hljs-attribute">Enter</span> number <span class="hljs-number">3</span>: <span class="hljs-number">15</span>
+<span class="hljs-attribute">Enter</span> number <span class="hljs-number">4</span>: <span class="hljs-number">20</span>
+<span class="hljs-attribute">Enter</span> number <span class="hljs-number">5</span>: <span class="hljs-number">15</span>
+
+<span class="hljs-attribute">Sum</span>: <span class="hljs-number">65</span>
+<span class="hljs-attribute">Average</span>: <span class="hljs-number">13</span>.<span class="hljs-number">0</span></code></pre></div>
+<p>Step by step:</p>
+<ol>
+<li><code>new int[5]</code> makes room for 5 numbers.</li>
+<li><code>int sum = 0;</code> starts the total at zero. <strong>Always initialize a running total.</strong></li>
+<li>The loop reads each number into <code>numbers[i]</code> and adds it to <code>sum</code>.</li>
+<li><code>(double) sum / numbers.length</code> = 65.0 / 5 = <strong>13.0</strong>.</li>
+</ol>
+<blockquote>
+<p>⚠️ Without <code>(double)</code>, <code>sum / numbers.length</code> is <strong>integer division</strong>. With a sum of 66, you would get <strong>13</strong> instead of <strong>13.2</strong>.</p>
+</blockquote>
+<h3>Common 1D Array Patterns (added)</h3>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">int</span>[] arr = {<span class="hljs-number">4</span>, <span class="hljs-number">7</span>, <span class="hljs-number">2</span>, <span class="hljs-number">9</span>};
+
+<span class="hljs-comment">// Find the largest</span>
+<span class="hljs-type">int</span> <span class="hljs-variable">max</span> <span class="hljs-operator">=</span> arr[<span class="hljs-number">0</span>];
+<span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">i</span> <span class="hljs-operator">=</span> <span class="hljs-number">1</span>; i &lt; arr.length; i++) {
+    <span class="hljs-keyword">if</span> (arr[i] &gt; max) {
+        max = arr[i];
+    }
+}
+System.out.println(max);                     <span class="hljs-comment">// 9</span>
+
+<span class="hljs-comment">// Last element</span>
+System.out.println(arr[arr.length - <span class="hljs-number">1</span>]);     <span class="hljs-comment">// 9</span></code></pre></div>
+<hr>
+<h2>6. Two-Dimensional (2D) Arrays (Week 12–13)</h2>
+<h3>What Is a 2D Array?</h3>
+<p>A <strong>2D array</strong> is a collection of data organized in <strong>rows and columns</strong>, like a <strong>table, spreadsheet, or matrix</strong>.</p>
+<ul>
+<li>A <strong>1D array</strong> is a single line of elements (like <strong>a row of lockers</strong>).</li>
+<li>A <strong>2D array</strong> is a <strong>grid</strong> made of several rows and columns.</li>
+<li>Each element is found using <strong>two indexes</strong>:<ul>
+<li>the <strong>row index</strong> (which row), then</li>
+<li>the <strong>column index</strong> (which column inside that row).</li>
+</ul>
+</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>col 0</th>
+<th>col 1</th>
+<th>col 2</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>row 0</strong></td>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+</tr>
+<tr>
+<td><strong>row 1</strong></td>
+<td>4</td>
+<td>5</td>
+<td>6</td>
+</tr>
+<tr>
+<td><strong>row 2</strong></td>
+<td>7</td>
+<td>8</td>
+<td>9</td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>Row</strong> = goes <strong>across</strong> (1, 2, 3).</li>
+<li><strong>Column</strong> = goes <strong>down</strong> (1, 4, 7).</li>
+<li><code>[1][2]</code> = row 1, column 2 = <strong>6</strong>.</li>
+</ul>
+<blockquote>
+<p>🔑 Always <strong>[row][column]</strong>. Think &quot;<strong>R</strong>ow before <strong>C</strong>olumn&quot;, like &quot;<strong>R</strong>oman <strong>C</strong>atholic&quot;.</p>
+</blockquote>
+<h3>Declaration with Size</h3>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java">dataType[][] variableName = <span class="hljs-keyword">new</span> <span class="hljs-title class_">dataType</span>[row][col];</code></pre></div>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">int</span>[][] numbers = <span class="hljs-keyword">new</span> <span class="hljs-title class_">int</span>[<span class="hljs-number">3</span>][<span class="hljs-number">4</span>];      <span class="hljs-comment">// 3 rows, 4 columns = 12 elements</span>
+String[][] names = <span class="hljs-keyword">new</span> <span class="hljs-title class_">String</span>[<span class="hljs-number">1</span>][<span class="hljs-number">5</span>];  <span class="hljs-comment">// 1 row, 5 columns</span></code></pre></div>
+<ul>
+<li><code>dataType[][] variableName</code> = declares a 2D array variable (<strong>two</strong> pairs of brackets).</li>
+<li><code>new dataType[row][col]</code> = creates it with that many rows and columns.</li>
+</ul>
+<p>Then assign one element at a time:</p>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java">numbers[<span class="hljs-number">0</span>][<span class="hljs-number">0</span>] = <span class="hljs-number">1</span>;
+numbers[<span class="hljs-number">0</span>][<span class="hljs-number">1</span>] = <span class="hljs-number">2</span>;</code></pre></div>
+<blockquote>
+<p>⚠️ The slides also show <code>new char[0][10]</code> and <code>new double[0][0]</code>. These compile, but <strong>0 rows means the array has no elements at all</strong>, so you cannot store anything in it. Use sizes of at least 1.</p>
+</blockquote>
+<h3>Declaration and Initialization (nested braces)</h3>
+<p>Each <strong>inner <code>{ }</code> is one row</strong>.</p>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java">String[][] fruits = {
+    {<span class="hljs-string">&quot;Apple&quot;</span>, <span class="hljs-string">&quot;Banana&quot;</span>, <span class="hljs-string">&quot;Cherry&quot;</span>},       <span class="hljs-comment">// row 0</span>
+    {<span class="hljs-string">&quot;Mango&quot;</span>, <span class="hljs-string">&quot;Orange&quot;</span>, <span class="hljs-string">&quot;Grapes&quot;</span>},       <span class="hljs-comment">// row 1</span>
+    {<span class="hljs-string">&quot;Pineapple&quot;</span>, <span class="hljs-string">&quot;Melon&quot;</span>, <span class="hljs-string">&quot;Kiwi&quot;</span>}       <span class="hljs-comment">// row 2</span>
+};</code></pre></div>
+<h3>Accessing and Displaying Elements 📌</h3>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java">System.out.println(fruits[<span class="hljs-number">0</span>][<span class="hljs-number">0</span>]);   <span class="hljs-comment">// Apple</span>
+System.out.println(fruits[<span class="hljs-number">0</span>][<span class="hljs-number">1</span>]);   <span class="hljs-comment">// Banana</span>
+System.out.println(fruits[<span class="hljs-number">1</span>][<span class="hljs-number">1</span>]);   <span class="hljs-comment">// Orange</span>
+System.out.println(fruits[<span class="hljs-number">2</span>][<span class="hljs-number">2</span>]);   <span class="hljs-comment">// Kiwi</span></code></pre></div>
+<p><strong>Operators on 2D elements</strong> (from the slides)</p>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">int</span>[][] numbers = {{<span class="hljs-number">10</span>, <span class="hljs-number">20</span>, <span class="hljs-number">30</span>, <span class="hljs-number">40</span>, <span class="hljs-number">40</span>},
+                   {<span class="hljs-number">20</span>, <span class="hljs-number">30</span>, <span class="hljs-number">40</span>, <span class="hljs-number">50</span>, <span class="hljs-number">60</span>},
+                   {<span class="hljs-number">30</span>, <span class="hljs-number">40</span>, <span class="hljs-number">50</span>, <span class="hljs-number">60</span>, <span class="hljs-number">70</span>},
+                   {<span class="hljs-number">80</span>, <span class="hljs-number">90</span>, <span class="hljs-number">100</span>, <span class="hljs-number">120</span>, <span class="hljs-number">130</span>}};
+
+System.out.println(numbers[<span class="hljs-number">3</span>][<span class="hljs-number">4</span>] + numbers[<span class="hljs-number">0</span>][<span class="hljs-number">0</span>]);
+System.out.println(numbers[<span class="hljs-number">3</span>][<span class="hljs-number">1</span>] - numbers[<span class="hljs-number">2</span>][<span class="hljs-number">3</span>]);
+System.out.println(numbers[<span class="hljs-number">2</span>][<span class="hljs-number">4</span>] &gt; numbers[<span class="hljs-number">0</span>][<span class="hljs-number">1</span>]);
+System.out.println(!(numbers[<span class="hljs-number">1</span>][<span class="hljs-number">2</span>] &gt;= numbers[<span class="hljs-number">1</span>][<span class="hljs-number">1</span>]));
+System.out.println(numbers[<span class="hljs-number">2</span>][<span class="hljs-number">3</span>] += <span class="hljs-number">20</span>);
+System.out.println(++numbers[<span class="hljs-number">3</span>][<span class="hljs-number">4</span>]);</code></pre></div>
+<p>Output:</p>
+<div class="code-block-wrapper"><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs"><span class="hljs-number">140</span>
+<span class="hljs-number">30</span>
+<span class="hljs-literal">true</span>
+<span class="hljs-literal">false</span>
+<span class="hljs-number">80</span>
+<span class="hljs-number">131</span></code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Line</th>
+<th>Work it out</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>numbers[3][4] + numbers[0][0]</code></td>
+<td>130 + 10 = <strong>140</strong></td>
+</tr>
+<tr>
+<td><code>numbers[3][1] - numbers[2][3]</code></td>
+<td>90 − 60 = <strong>30</strong></td>
+</tr>
+<tr>
+<td><code>numbers[2][4] &gt; numbers[0][1]</code></td>
+<td>70 &gt; 20 = <strong>true</strong></td>
+</tr>
+<tr>
+<td><code>!(numbers[1][2] &gt;= numbers[1][1])</code></td>
+<td>!(40 &gt;= 30) = !true = <strong>false</strong></td>
+</tr>
+<tr>
+<td><code>numbers[2][3] += 20</code></td>
+<td>60 + 20 = <strong>80</strong></td>
+</tr>
+<tr>
+<td><code>++numbers[3][4]</code></td>
+<td>130 + 1 = <strong>131</strong></td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>🔑 To find <code>[r][c]</code>: count down <strong>r</strong> rows starting from 0, then across <strong>c</strong> columns starting from 0.</p>
+</blockquote>
+<h3>Lengths in a 2D Array</h3>
+<table>
+<thead>
+<tr>
+<th>Expression</th>
+<th>Means</th>
+<th>For <code>new int[3][4]</code></th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>arr.length</code></td>
+<td>number of <strong>rows</strong></td>
+<td><strong>3</strong></td>
+</tr>
+<tr>
+<td><code>arr[0].length</code></td>
+<td>number of <strong>columns in row 0</strong></td>
+<td><strong>4</strong></td>
+</tr>
+<tr>
+<td><code>arr[i].length</code></td>
+<td>number of columns in <strong>row i</strong></td>
+<td>4</td>
+</tr>
+</tbody></table>
+<h3>Displaying All Elements with Nested Loops</h3>
+<p>The <strong>outer loop</strong> goes through the <strong>rows</strong>. The <strong>inner loop</strong> goes through the <strong>columns</strong> of that row.</p>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">i</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; i &lt; fruits.length; i++) {             <span class="hljs-comment">// rows</span>
+    <span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">j</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; j &lt; fruits[i].length; j++) {      <span class="hljs-comment">// columns</span>
+        System.out.print(fruits[i][j] + <span class="hljs-string">&quot; &quot;</span>);
+    }
+    System.out.println();                             <span class="hljs-comment">// new line after each row</span>
+}</code></pre></div>
+<p>Output:</p>
+<div class="code-block-wrapper"><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs">Apple <span class="hljs-keyword">Banana </span>Cherry
+Mango <span class="hljs-keyword">Orange </span>Grapes
+Pineapple Melon Kiwi</code></pre></div>
+<blockquote>
+<p>⚠️ The <code>System.out.println();</code> goes <strong>after the inner loop</strong>, <strong>inside the outer loop</strong>. If you forget it, all 9 fruits print on <strong>one line</strong>.</p>
+</blockquote>
+<h3>📌 Example Program: Students and Subjects</h3>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">string2DArrayExample</span> {
+    <span class="hljs-keyword">public</span> <span class="hljs-keyword">static</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">main</span><span class="hljs-params">(String[] args)</span> {
+        <span class="hljs-comment">// Declare and initialize</span>
+        String[][] students = {
+            {<span class="hljs-string">&quot;Alice&quot;</span>, <span class="hljs-string">&quot;Math&quot;</span>},
+            {<span class="hljs-string">&quot;Bob&quot;</span>, <span class="hljs-string">&quot;Science&quot;</span>},
+            {<span class="hljs-string">&quot;Charlie&quot;</span>, <span class="hljs-string">&quot;English&quot;</span>}
+        };
+
+        <span class="hljs-comment">// Display</span>
+        System.out.println(<span class="hljs-string">&quot;Student Subjects:&quot;</span>);
+        <span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">i</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; i &lt; students.length; i++) {
+            <span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">j</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; j &lt; students[i].length; j++) {
+                System.out.print(students[i][j] + <span class="hljs-string">&quot; &quot;</span>);
+            }
+            System.out.println();
+        }
+    }
+}</code></pre></div>
+<p>Output:</p>
+<div class="code-block-wrapper"><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs">Student <span class="hljs-keyword">Subjects:
+</span>Alice Math
+<span class="hljs-keyword">Bob </span><span class="hljs-keyword">Science
+</span>Charlie English</code></pre></div>
+<ul>
+<li><code>students.length</code> = <strong>3</strong> rows. <code>students[i].length</code> = <strong>2</strong> columns.</li>
+<li>The highlighted pieces in the slides: the <strong>outer loop</strong> (rows), the <strong>inner loop</strong> (columns), the <strong>print</strong> of one element, and the <strong>println</strong> that ends each row.</li>
+</ul>
+<h3>Row Sums, Column Sums, and the Total 📌</h3>
+<p>For a matrix <code>m</code>:</p>
+<ul>
+<li><strong>Row sum:</strong> keep the <strong>row fixed</strong>, move across the columns → <code>m[i][j]</code> with <code>j</code> in the inner loop.</li>
+<li><strong>Column sum:</strong> keep the <strong>column fixed</strong>, move down the rows → <code>m[j][i]</code> (or swap the loops).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>col 0</th>
+<th>col 1</th>
+<th>col 2</th>
+<th><strong>Row sum</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>row 0</td>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+<td><strong>6</strong></td>
+</tr>
+<tr>
+<td>row 1</td>
+<td>4</td>
+<td>5</td>
+<td>6</td>
+<td><strong>15</strong></td>
+</tr>
+<tr>
+<td>row 2</td>
+<td>7</td>
+<td>8</td>
+<td>9</td>
+<td><strong>24</strong></td>
+</tr>
+<tr>
+<td><strong>Column sum</strong></td>
+<td><strong>12</strong></td>
+<td><strong>15</strong></td>
+<td><strong>18</strong></td>
+<td><strong>Total 45</strong></td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>🔑 <strong>Reset the sum to 0 inside the outer loop</strong>, before each new row or column. If you declare it once outside, each sum keeps adding the previous ones.</p>
+</blockquote>
+<hr>
+<h2>7. Performance Task: 1D and 2D Arrays 📌</h2>
+<p><strong>PERFORMANCE TASK INDIVIDUAL: 1D AND 2D ARRAY.</strong> It covers char → int, int → char, and arrays. These are clean versions of the solutions you submitted. Each program was compiled and run.</p>
+<h3>Problem 1: Even and Odd Numbers (1D int array)</h3>
+<blockquote>
+<p>Ask for <strong>10 integers</strong>, store them in an array, display the even and odd numbers separately, and count each.</p>
+</blockquote>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-keyword">import</span> java.util.Scanner;
+
+<span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">one</span> {
+    <span class="hljs-keyword">public</span> <span class="hljs-keyword">static</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">main</span><span class="hljs-params">(String[] args)</span> {
+        <span class="hljs-type">Scanner</span> <span class="hljs-variable">sc</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Scanner</span>(System.in);
+        <span class="hljs-type">int</span>[] nums = <span class="hljs-keyword">new</span> <span class="hljs-title class_">int</span>[<span class="hljs-number">10</span>];
+        <span class="hljs-type">int</span> <span class="hljs-variable">even</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>, odd = <span class="hljs-number">0</span>;
+
+        <span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">i</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; i &lt; nums.length; i++) {
+            System.out.print(<span class="hljs-string">&quot;Enter number &quot;</span> + (i + <span class="hljs-number">1</span>) + <span class="hljs-string">&quot;: &quot;</span>);
+            nums[i] = sc.nextInt();
+        }
+
+        System.out.print(<span class="hljs-string">&quot;\nEven numbers: &quot;</span>);
+        <span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">i</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; i &lt; nums.length; i++) {
+            <span class="hljs-keyword">if</span> (nums[i] % <span class="hljs-number">2</span> == <span class="hljs-number">0</span>) {
+                System.out.print(nums[i] + <span class="hljs-string">&quot; &quot;</span>);
+                even++;
+            }
+        }
+
+        System.out.print(<span class="hljs-string">&quot;\nOdd numbers: &quot;</span>);
+        <span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">i</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; i &lt; nums.length; i++) {
+            <span class="hljs-keyword">if</span> (nums[i] % <span class="hljs-number">2</span> != <span class="hljs-number">0</span>) {
+                System.out.print(nums[i] + <span class="hljs-string">&quot; &quot;</span>);
+                odd++;
+            }
+        }
+
+        System.out.println(<span class="hljs-string">&quot;\n\nTotal Even Number: &quot;</span> + even);
+        System.out.println(<span class="hljs-string">&quot;Total Odd Number: &quot;</span> + odd);
+    }
+}</code></pre></div>
+<p>Input <code>12 7 4 9 20 15 6 3 8 11</code>:</p>
+<div class="code-block-wrapper"><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs"><span class="hljs-attribute">Even</span> numbers: <span class="hljs-number">12</span> <span class="hljs-number">4</span> <span class="hljs-number">20</span> <span class="hljs-number">6</span> <span class="hljs-number">8</span>
+<span class="hljs-attribute">Odd</span> numbers: <span class="hljs-number">7</span> <span class="hljs-number">9</span> <span class="hljs-number">15</span> <span class="hljs-number">3</span> <span class="hljs-number">11</span>
+
+<span class="hljs-attribute">Total</span> Even Number: <span class="hljs-number">5</span>
+<span class="hljs-attribute">Total</span> Odd Number: <span class="hljs-number">5</span></code></pre></div>
+<blockquote>
+<p>🔑 Even test: <code>n % 2 == 0</code>. Odd test: <code>n % 2 != 0</code>. (Use <code>!= 0</code>, not <code>== 1</code>, because a negative odd number like −3 gives <code>-3 % 2</code> = <strong>−1</strong>.)</p>
+</blockquote>
+<h3>Problem 2: Character Array + Type Casting, Sum and Average</h3>
+<blockquote>
+<p>Ask for <strong>5 single characters</strong> using a for loop, store them in a <code>char[]</code>, cast each to <code>int</code>, then show the sum and average.</p>
+</blockquote>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-keyword">import</span> java.util.Scanner;
+
+<span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">two</span> {
+    <span class="hljs-keyword">public</span> <span class="hljs-keyword">static</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">main</span><span class="hljs-params">(String[] args)</span> {
+        <span class="hljs-type">Scanner</span> <span class="hljs-variable">sc</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Scanner</span>(System.in);
+        <span class="hljs-type">char</span>[] ch = <span class="hljs-keyword">new</span> <span class="hljs-title class_">char</span>[<span class="hljs-number">5</span>];
+        <span class="hljs-type">int</span> <span class="hljs-variable">sum</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>;
+
+        <span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">i</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; i &lt; ch.length; i++) {
+            System.out.print(<span class="hljs-string">&quot;Enter character &quot;</span> + (i + <span class="hljs-number">1</span>) + <span class="hljs-string">&quot;: &quot;</span>);
+            ch[i] = sc.nextLine().charAt(<span class="hljs-number">0</span>);      <span class="hljs-comment">// first character of what was typed</span>
+        }
+
+        System.out.println();
+        <span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">i</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; i &lt; ch.length; i++) {
+            <span class="hljs-type">int</span> <span class="hljs-variable">val</span> <span class="hljs-operator">=</span> (<span class="hljs-type">int</span>) ch[i];                <span class="hljs-comment">// type casting char -&gt; int</span>
+            System.out.println(ch[i] + <span class="hljs-string">&quot; = &quot;</span> + val);
+            sum += val;
+        }
+
+        <span class="hljs-type">double</span> <span class="hljs-variable">average</span> <span class="hljs-operator">=</span> (<span class="hljs-type">double</span>) sum / ch.length;
+        System.out.println(<span class="hljs-string">&quot;\nSum: &quot;</span> + sum);
+        System.out.println(<span class="hljs-string">&quot;Average: &quot;</span> + average);
+    }
+}</code></pre></div>
+<p>Input <code>a b c d e</code> (one per line):</p>
+<div class="code-block-wrapper"><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs"><span class="hljs-attribute">a</span> = <span class="hljs-number">97</span>
+<span class="hljs-attribute">b</span> = <span class="hljs-number">98</span>
+<span class="hljs-attribute">c</span> = <span class="hljs-number">99</span>
+<span class="hljs-attribute">d</span> = <span class="hljs-number">100</span>
+<span class="hljs-attribute">e</span> = <span class="hljs-number">101</span>
+
+<span class="hljs-attribute">Sum</span>: <span class="hljs-number">495</span>
+<span class="hljs-attribute">Average</span>: <span class="hljs-number">99</span>.<span class="hljs-number">0</span></code></pre></div>
+<blockquote>
+<p>⚠️ <strong>Scanner has no <code>nextChar()</code>.</strong> Read a String, then take <code>.charAt(0)</code>: <code>sc.nextLine().charAt(0)</code> or <code>sc.next().charAt(0)</code>.</p>
+</blockquote>
+<h3>Problem 3: 3 × 3 Matrix, Row Sums, Column Sums, Total</h3>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-keyword">import</span> java.util.Scanner;
+
+<span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">three</span> {
+    <span class="hljs-keyword">public</span> <span class="hljs-keyword">static</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">main</span><span class="hljs-params">(String[] args)</span> {
+        <span class="hljs-type">Scanner</span> <span class="hljs-variable">sc</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Scanner</span>(System.in);
+        <span class="hljs-type">int</span>[][] matrix = <span class="hljs-keyword">new</span> <span class="hljs-title class_">int</span>[<span class="hljs-number">3</span>][<span class="hljs-number">3</span>];
+        <span class="hljs-type">int</span> <span class="hljs-variable">total</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>;
+
+        <span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">i</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; i &lt; <span class="hljs-number">3</span>; i++) {                 <span class="hljs-comment">// rows</span>
+            <span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">j</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; j &lt; <span class="hljs-number">3</span>; j++) {             <span class="hljs-comment">// columns</span>
+                System.out.print(<span class="hljs-string">&quot;Enter row &quot;</span> + (i + <span class="hljs-number">1</span>) + <span class="hljs-string">&quot;, column &quot;</span> + (j + <span class="hljs-number">1</span>) + <span class="hljs-string">&quot;: &quot;</span>);
+                matrix[i][j] = sc.nextInt();
+            }
+        }
+
+        System.out.println();
+        <span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">i</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; i &lt; <span class="hljs-number">3</span>; i++) {                 <span class="hljs-comment">// each row</span>
+            <span class="hljs-type">int</span> <span class="hljs-variable">rowSum</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>;
+            <span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">j</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; j &lt; <span class="hljs-number">3</span>; j++) {
+                rowSum += matrix[i][j];
+            }
+            System.out.println(<span class="hljs-string">&quot;Row &quot;</span> + (i + <span class="hljs-number">1</span>) + <span class="hljs-string">&quot; sum: &quot;</span> + rowSum);
+            total += rowSum;
+        }
+
+        System.out.println();
+        <span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">j</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; j &lt; <span class="hljs-number">3</span>; j++) {                 <span class="hljs-comment">// each column</span>
+            <span class="hljs-type">int</span> <span class="hljs-variable">colSum</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>;
+            <span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">i</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; i &lt; <span class="hljs-number">3</span>; i++) {
+                colSum += matrix[i][j];
+            }
+            System.out.println(<span class="hljs-string">&quot;Column &quot;</span> + (j + <span class="hljs-number">1</span>) + <span class="hljs-string">&quot; sum: &quot;</span> + colSum);
+        }
+
+        System.out.println(<span class="hljs-string">&quot;\nTotal sum: &quot;</span> + total);
+    }
+}</code></pre></div>
+<p>Input <code>1 2 3 4 5 6 7 8 9</code>:</p>
+<div class="code-block-wrapper"><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs"><span class="hljs-attribute">Row</span> <span class="hljs-number">1</span> sum: <span class="hljs-number">6</span>
+<span class="hljs-attribute">Row</span> <span class="hljs-number">2</span> sum: <span class="hljs-number">15</span>
+<span class="hljs-attribute">Row</span> <span class="hljs-number">3</span> sum: <span class="hljs-number">24</span>
+
+<span class="hljs-attribute">Column</span> <span class="hljs-number">1</span> sum: <span class="hljs-number">12</span>
+<span class="hljs-attribute">Column</span> <span class="hljs-number">2</span> sum: <span class="hljs-number">15</span>
+<span class="hljs-attribute">Column</span> <span class="hljs-number">3</span> sum: <span class="hljs-number">18</span>
+
+<span class="hljs-attribute">Total</span> sum: <span class="hljs-number">45</span></code></pre></div>
+<blockquote>
+<p>🔑 Total = sum of all row sums = sum of all column sums. Add it up <strong>once</strong> (rows <strong>or</strong> columns), not both, or you get 90.</p>
+</blockquote>
+<h3>Problem 4: 2D char Array A–Z, Word Sum</h3>
+<blockquote>
+<p>Store <strong>A to Z</strong> (no Ñ) in a 2D char array. Ask for <strong>one word of 4–5 capital letters</strong>. Find each letter in the 2D array, cast it to <code>int</code>, and show the sum.</p>
+</blockquote>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-keyword">import</span> java.util.Scanner;
+
+<span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">four</span> {
+    <span class="hljs-keyword">public</span> <span class="hljs-keyword">static</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">main</span><span class="hljs-params">(String[] args)</span> {
+        <span class="hljs-type">Scanner</span> <span class="hljs-variable">sc</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Scanner</span>(System.in);
+        <span class="hljs-type">char</span>[][] letters = {
+            {<span class="hljs-string">&#x27;A&#x27;</span>, <span class="hljs-string">&#x27;B&#x27;</span>, <span class="hljs-string">&#x27;C&#x27;</span>, <span class="hljs-string">&#x27;D&#x27;</span>, <span class="hljs-string">&#x27;E&#x27;</span>, <span class="hljs-string">&#x27;F&#x27;</span>, <span class="hljs-string">&#x27;G&#x27;</span>, <span class="hljs-string">&#x27;H&#x27;</span>, <span class="hljs-string">&#x27;I&#x27;</span>, <span class="hljs-string">&#x27;J&#x27;</span>, <span class="hljs-string">&#x27;K&#x27;</span>, <span class="hljs-string">&#x27;L&#x27;</span>, <span class="hljs-string">&#x27;M&#x27;</span>},
+            {<span class="hljs-string">&#x27;N&#x27;</span>, <span class="hljs-string">&#x27;O&#x27;</span>, <span class="hljs-string">&#x27;P&#x27;</span>, <span class="hljs-string">&#x27;Q&#x27;</span>, <span class="hljs-string">&#x27;R&#x27;</span>, <span class="hljs-string">&#x27;S&#x27;</span>, <span class="hljs-string">&#x27;T&#x27;</span>, <span class="hljs-string">&#x27;U&#x27;</span>, <span class="hljs-string">&#x27;V&#x27;</span>, <span class="hljs-string">&#x27;W&#x27;</span>, <span class="hljs-string">&#x27;X&#x27;</span>, <span class="hljs-string">&#x27;Y&#x27;</span>, <span class="hljs-string">&#x27;Z&#x27;</span>}
+        };
+        String word;
+        <span class="hljs-type">boolean</span> valid;
+        <span class="hljs-type">int</span> <span class="hljs-variable">sum</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>;
+
+        <span class="hljs-keyword">do</span> {                                          <span class="hljs-comment">// repeat until the input is valid</span>
+            System.out.print(<span class="hljs-string">&quot;Enter a word (4-5 capital letters): &quot;</span>);
+            word = sc.nextLine();
+            valid = word.length() &gt;= <span class="hljs-number">4</span> &amp;&amp; word.length() &lt;= <span class="hljs-number">5</span>;
+            <span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">i</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; i &lt; word.length(); i++) {
+                <span class="hljs-keyword">if</span> (word.charAt(i) &lt; <span class="hljs-string">&#x27;A&#x27;</span> || word.charAt(i) &gt; <span class="hljs-string">&#x27;Z&#x27;</span>) {
+                    valid = <span class="hljs-literal">false</span>;                    <span class="hljs-comment">// not a capital letter</span>
+                }
+            }
+            <span class="hljs-keyword">if</span> (!valid) {
+                System.out.println(<span class="hljs-string">&quot;Invalid input. Try again.&quot;</span>);
+            }
+        } <span class="hljs-keyword">while</span> (!valid);
+
+        <span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">i</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; i &lt; word.length(); i++) {     <span class="hljs-comment">// each letter of the word</span>
+            <span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">r</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; r &lt; letters.length; r++) {
+                <span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">c</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; c &lt; letters[r].length; c++) {
+                    <span class="hljs-keyword">if</span> (letters[r][c] == word.charAt(i)) {
+                        <span class="hljs-type">int</span> <span class="hljs-variable">val</span> <span class="hljs-operator">=</span> (<span class="hljs-type">int</span>) letters[r][c];
+                        System.out.println(letters[r][c] + <span class="hljs-string">&quot; = &quot;</span> + val);
+                        sum += val;
+                    }
+                }
+            }
+        }
+        System.out.println(<span class="hljs-string">&quot;\nSum: &quot;</span> + sum);
+    }
+}</code></pre></div>
+<p>Input <code>JAVA</code>:</p>
+<div class="code-block-wrapper"><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs"><span class="hljs-attribute">J</span> = <span class="hljs-number">74</span>
+<span class="hljs-attribute">A</span> = <span class="hljs-number">65</span>
+<span class="hljs-attribute">V</span> = <span class="hljs-number">86</span>
+<span class="hljs-attribute">A</span> = <span class="hljs-number">65</span>
+
+<span class="hljs-attribute">Sum</span>: <span class="hljs-number">290</span></code></pre></div>
+<blockquote>
+<p>🔑 <code>word.charAt(i) &lt; &#39;A&#39; || word.charAt(i) &gt; &#39;Z&#39;</code> works because chars compare by their ASCII numbers (65–90 are the capital letters).</p>
+</blockquote>
+<h3>Performance Task 12: Spell Your Name from a 2D Letter Array</h3>
+<p>The slide gives this array (5 letters per row, and <strong>Z alone</strong> in the last row):</p>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-type">char</span>[][] letters = {
+    {<span class="hljs-string">&#x27;A&#x27;</span>, <span class="hljs-string">&#x27;B&#x27;</span>, <span class="hljs-string">&#x27;C&#x27;</span>, <span class="hljs-string">&#x27;D&#x27;</span>, <span class="hljs-string">&#x27;E&#x27;</span>},     <span class="hljs-comment">// row 0</span>
+    {<span class="hljs-string">&#x27;F&#x27;</span>, <span class="hljs-string">&#x27;G&#x27;</span>, <span class="hljs-string">&#x27;H&#x27;</span>, <span class="hljs-string">&#x27;I&#x27;</span>, <span class="hljs-string">&#x27;J&#x27;</span>},     <span class="hljs-comment">// row 1</span>
+    {<span class="hljs-string">&#x27;K&#x27;</span>, <span class="hljs-string">&#x27;L&#x27;</span>, <span class="hljs-string">&#x27;M&#x27;</span>, <span class="hljs-string">&#x27;N&#x27;</span>, <span class="hljs-string">&#x27;O&#x27;</span>},     <span class="hljs-comment">// row 2</span>
+    {<span class="hljs-string">&#x27;P&#x27;</span>, <span class="hljs-string">&#x27;Q&#x27;</span>, <span class="hljs-string">&#x27;R&#x27;</span>, <span class="hljs-string">&#x27;S&#x27;</span>, <span class="hljs-string">&#x27;T&#x27;</span>},     <span class="hljs-comment">// row 3</span>
+    {<span class="hljs-string">&#x27;U&#x27;</span>, <span class="hljs-string">&#x27;V&#x27;</span>, <span class="hljs-string">&#x27;W&#x27;</span>, <span class="hljs-string">&#x27;X&#x27;</span>, <span class="hljs-string">&#x27;Y&#x27;</span>},     <span class="hljs-comment">// row 4</span>
+    {<span class="hljs-string">&#x27;Z&#x27;</span>}                          <span class="hljs-comment">// row 5 (only 1 element)</span>
+};
+
+System.out.println(<span class="hljs-string">&quot;&quot;</span> + letters[<span class="hljs-number">1</span>][<span class="hljs-number">4</span>] + letters[<span class="hljs-number">4</span>][<span class="hljs-number">0</span>] + letters[<span class="hljs-number">0</span>][<span class="hljs-number">0</span>] + letters[<span class="hljs-number">2</span>][<span class="hljs-number">3</span>]);
+<span class="hljs-comment">// JUAN</span></code></pre></div>
+<blockquote>
+<p>⚠️ Start with <code>&quot;&quot;</code> so <code>+</code> <strong>joins</strong> the chars. Without it, Java <strong>adds</strong> their ASCII numbers and prints <strong>302</strong> (74 + 85 + 65 + 78) instead of JUAN.</p>
+</blockquote>
+<blockquote>
+<p>🔑 <strong>Shortcut (added):</strong> for a capital letter <code>ch</code>, its position is <code>ch - &#39;A&#39;</code> (A = 0 … Z = 25). In this 5-wide array, <strong>row = position / 5</strong>, <strong>column = position % 5</strong>. J → 9 → row <strong>1</strong>, column <strong>4</strong>.</p>
+</blockquote>
+<blockquote>
+<p>⚠️ Rows in this array are <strong>not all the same length</strong> (row 5 has only 1). This is called a <strong>jagged array (added)</strong>. That is why loops should use <code>letters[r].length</code>, not a fixed 5.</p>
+</blockquote>
+<hr>
+<h2>8. The Final Exam (Lecture and Laboratory, Set A)</h2>
+<h3>Format</h3>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Written examination</strong> (the &quot;Display your answer&quot; items)</td>
+<td><strong>50</strong></td>
+</tr>
+<tr>
+<td><strong>Practical examination</strong> (the working program)</td>
+<td><strong>100</strong></td>
+</tr>
+<tr>
+<td><strong>Time limit</strong></td>
+<td><strong>2 hours</strong></td>
+</tr>
+</tbody></table>
+<ul>
+<li>You build <strong>one selection-based (menu) program</strong>. The user picks <strong>1 to 6</strong> to run a task, and <strong>7</strong> to exit.</li>
+<li>All tasks working with the correct output = <strong>100 points</strong>. If incomplete, each working task is worth <strong>10–15 points</strong>.</li>
+<li>You may use <strong>Notepad, Notepad++, or any IDE</strong>.</li>
+<li><strong>No phones, no notes, no comfort room</strong> once the exam starts. <strong>Memorize the skeleton below.</strong></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Topic</th>
+<th>Practical</th>
+<th>Written</th>
+<th>What the program must do</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>The Java Programming</td>
+<td>10</td>
+<td>5 (history)</td>
+<td>a. Show what Java is · b. <strong>Display</strong> Java history · c. Ask for any message and display it</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Sequence statement</td>
+<td>10</td>
+<td>5</td>
+<td>a. <strong>Display</strong> what a sequence statement is · b. <strong>Two</strong> programs with user input + arithmetic</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Selection statement</td>
+<td>10</td>
+<td>10</td>
+<td>a. <strong>Display</strong> definition + types · b. <strong>Two</strong> programs: one <strong>if-else / if-else-if</strong>, one <strong>nested if-else</strong>, with input</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Iteration statement</td>
+<td>15</td>
+<td>10</td>
+<td>a. <strong>Display</strong> definition + types · b. <strong>Two</strong> programs: one <strong>loop</strong> (for/while/do-while), one <strong>nested loop</strong>, with input</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Problem-solving tools + conversion</td>
+<td>10</td>
+<td>10</td>
+<td>a. <strong>Display at least 3</strong> problem-solving tools · b. <strong>Two</strong> programs using <strong>parsing or ASCII</strong>, with input</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Array and 2D array</td>
+<td>15</td>
+<td>10</td>
+<td>a. <strong>Display</strong> what an array is + types · b. <strong>Two</strong> programs: one <strong>1D</strong>, one <strong>2D</strong>, with input</td>
+</tr>
+</tbody></table>
+<h3>The Sample Output You Must Match</h3>
+<div class="code-block-wrapper"><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs">NAME: JOHN PAUL A. OLEA
+SECTION: BSIT 1-9
+
+--------------------------------------------------
+<span class="hljs-section"> FUNDAMENTAL OF PROGRAMMING FINAL EXAMINATION
+--------------------------------------------------</span>
+CHOOSE A NUMBER FROM 1 TO 7
+<span class="hljs-bullet">1.</span> THE JAVA PROGRAMMING
+<span class="hljs-bullet">2.</span> THE SEQUENCE STATEMENT / SEQUENCE STRUCTURE
+<span class="hljs-bullet">3.</span> THE SELECTION STATEMENT / SELECTION STRUCTURE
+<span class="hljs-bullet">4.</span> THE ITERATION STATEMENT / ITERATION STRUCTURE
+<span class="hljs-bullet">5.</span> PROBLEM-SOLVING TOOLS AND JAVA CONVERSION (ASCII)
+<span class="hljs-bullet">6.</span> THE JAVA ARRAY AND 2D ARRAY
+<span class="hljs-bullet">7.</span> EXIT THE PROGRAM
+Enter your choice:</code></pre></div>
+<ul>
+<li>After each task finishes, the <strong>menu shows again</strong> (that&#39;s the loop).</li>
+<li>Choice <strong>0</strong> (or anything outside 1–7) → <code>Invalid choice! Enter 1 and 7 only.</code></li>
+<li>Choice <strong>7</strong> → <code>Exiting program... Goodbye!</code> and the program ends.</li>
+<li>The sample Case 2 reads <strong>two numbers as doubles</strong>, so the output looks like <code>Addition: 24.0</code>, <code>Division: 1.0</code>.</li>
+</ul>
+<h3>📌 The Menu Skeleton (do-while + switch + Scanner)</h3>
+<div class="code-block-wrapper"><span class="code-lang-label">JAVA</span><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs language-java"><span class="hljs-keyword">import</span> java.util.Scanner;
+
+<span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">exam</span> {
+    <span class="hljs-keyword">public</span> <span class="hljs-keyword">static</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">main</span><span class="hljs-params">(String[] args)</span> {
+        <span class="hljs-type">Scanner</span> <span class="hljs-variable">sc</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Scanner</span>(System.in);
+        <span class="hljs-type">int</span> choice;
+
+        System.out.println(<span class="hljs-string">&quot;NAME: YOUR NAME&quot;</span>);
+        System.out.println(<span class="hljs-string">&quot;SECTION: YOUR SECTION&quot;</span>);
+
+        <span class="hljs-keyword">do</span> {
+            System.out.println(<span class="hljs-string">&quot;\n--------------------------------------------------&quot;</span>);
+            System.out.println(<span class="hljs-string">&quot; FUNDAMENTAL OF PROGRAMMING FINAL EXAMINATION&quot;</span>);
+            System.out.println(<span class="hljs-string">&quot;--------------------------------------------------&quot;</span>);
+            System.out.println(<span class="hljs-string">&quot;CHOOSE A NUMBER FROM 1 TO 7&quot;</span>);
+            System.out.println(<span class="hljs-string">&quot;1. THE JAVA PROGRAMMING&quot;</span>);
+            System.out.println(<span class="hljs-string">&quot;2. THE SEQUENCE STATEMENT / SEQUENCE STRUCTURE&quot;</span>);
+            System.out.println(<span class="hljs-string">&quot;3. THE SELECTION STATEMENT / SELECTION STRUCTURE&quot;</span>);
+            System.out.println(<span class="hljs-string">&quot;4. THE ITERATION STATEMENT / ITERATION STRUCTURE&quot;</span>);
+            System.out.println(<span class="hljs-string">&quot;5. PROBLEM-SOLVING TOOLS AND JAVA CONVERSION (ASCII)&quot;</span>);
+            System.out.println(<span class="hljs-string">&quot;6. THE JAVA ARRAY AND 2D ARRAY&quot;</span>);
+            System.out.println(<span class="hljs-string">&quot;7. EXIT THE PROGRAM&quot;</span>);
+            System.out.print(<span class="hljs-string">&quot;Enter your choice: &quot;</span>);
+            choice = sc.nextInt();
+            sc.nextLine();          <span class="hljs-comment">// eat the leftover Enter so later nextLine() calls work</span>
+
+            <span class="hljs-keyword">switch</span> (choice) {
+                <span class="hljs-keyword">case</span> <span class="hljs-number">1</span>:
+                    System.out.println(<span class="hljs-string">&quot;\nCASE 1: THE JAVA PROGRAMMING&quot;</span>);
+                    <span class="hljs-comment">// a. what is Java, b. history (println lines)</span>
+                    System.out.print(<span class="hljs-string">&quot;c. Enter any message: &quot;</span>);
+                    <span class="hljs-type">String</span> <span class="hljs-variable">msg</span> <span class="hljs-operator">=</span> sc.nextLine();
+                    System.out.println(<span class="hljs-string">&quot;Output: &quot;</span> + msg);
+                    <span class="hljs-keyword">break</span>;
+                <span class="hljs-keyword">case</span> <span class="hljs-number">2</span>:
+                    <span class="hljs-comment">// sequence: definition + 2 arithmetic programs</span>
+                    <span class="hljs-keyword">break</span>;
+                <span class="hljs-keyword">case</span> <span class="hljs-number">3</span>:
+                    <span class="hljs-comment">// selection: definition + if-else-if program + nested if program</span>
+                    <span class="hljs-keyword">break</span>;
+                <span class="hljs-keyword">case</span> <span class="hljs-number">4</span>:
+                    <span class="hljs-comment">// iteration: definition + loop program + nested loop program</span>
+                    <span class="hljs-keyword">break</span>;
+                <span class="hljs-keyword">case</span> <span class="hljs-number">5</span>:
+                    <span class="hljs-comment">// tools + parsing program + ASCII program</span>
+                    <span class="hljs-keyword">break</span>;
+                <span class="hljs-keyword">case</span> <span class="hljs-number">6</span>:
+                    <span class="hljs-comment">// array definition + 1D program + 2D program</span>
+                    <span class="hljs-keyword">break</span>;
+                <span class="hljs-keyword">case</span> <span class="hljs-number">7</span>:
+                    System.out.println(<span class="hljs-string">&quot;\nExiting program... Goodbye!&quot;</span>);
+                    <span class="hljs-keyword">break</span>;
+                <span class="hljs-keyword">default</span>:
+                    System.out.println(<span class="hljs-string">&quot;Invalid choice! Enter 1 and 7 only.&quot;</span>);
+            }
+        } <span class="hljs-keyword">while</span> (choice != <span class="hljs-number">7</span>);
+
+        sc.close();
+    }
+}</code></pre></div>
+<p>Why each part is there:</p>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>do { … } while (choice != 7);</code></td>
+<td>A <strong>do-while</strong> shows the menu <strong>at least once</strong>, then repeats until the user picks 7</td>
+</tr>
+<tr>
+<td><code>switch (choice)</code> with <code>case 1</code> … <code>case 7</code></td>
+<td>One case per menu item</td>
+</tr>
+<tr>
+<td><code>break;</code> at the end of <strong>every</strong> case</td>
+<td>Without it the program <strong>falls through</strong> into the next case and runs that task too</td>
+</tr>
+<tr>
+<td><code>default:</code></td>
+<td>Catches any number that is not 1–7</td>
+</tr>
+<tr>
+<td><code>sc.nextLine();</code> right after <code>nextInt()</code></td>
+<td>See below</td>
+</tr>
+</tbody></table>
+<h3>⚠️ The <code>nextLine()</code> after <code>nextInt()</code> Trap</h3>
+<p>When you type <code>1</code> and press <strong>Enter</strong>, <code>nextInt()</code> takes the <strong>1</strong> but leaves the <strong>Enter</strong> in the input. The next <code>nextLine()</code> grabs that leftover Enter and returns an <strong>empty String</strong>. Your &quot;Enter any message&quot; prompt would be <strong>skipped</strong>.</p>
+<p><strong>Fix:</strong> put one extra <code>sc.nextLine();</code> right after <code>choice = sc.nextInt();</code> (as in the skeleton). Do the same after any <code>nextInt()</code> / <code>nextDouble()</code> that is followed by a <code>nextLine()</code> inside a case.</p>
+<h3>Model Written Answers (&quot;Display your answer&quot;)</h3>
+<p>Put each line in a <code>System.out.println(&quot;...&quot;);</code>. Keep each one short and accurate.</p>
+<p><strong>Task 1a. What is Java programming?</strong> <em>(given in the exam paper)</em></p>
+<blockquote>
+<p>Java is a programming language and a platform. Java is a high-level, robust, object-oriented, and secure programming language. James Gosling is known as the father of Java. Before Java, its name was Oak. Since Oak was already a registered company, James Gosling and his team changed the name from Oak to Java.</p>
+</blockquote>
+<p><strong>Task 1b. History of Java (5 pts)</strong></p>
+<blockquote>
+<p>Java was created by James Gosling and his team at Sun Microsystems in the early 1990s under the Green Project. It was first made for digital devices like set-top boxes and TVs. It was first called Greentalk (file extension .gt), then renamed Oak after an oak tree outside Gosling&#39;s office. Oak was already trademarked by Oak Technologies, so it was renamed Java, after a type of espresso coffee bean. Java 1.0 was released in 1995 with the idea &quot;Write Once, Run Anywhere,&quot; and TIME Magazine named it one of the Ten Best Products of 1995. In 2010, Oracle bought Sun Microsystems, so Java is now owned by Oracle.</p>
+</blockquote>
+<blockquote>
+<p>⚠️ Your lesson says Java 1.0 came out in <strong>1995</strong>. Some sources say <strong>January 1996</strong> (Sun announced Java in 1995 and released JDK 1.0 in January 1996). Write <strong>1995</strong>, as your lesson does. If you also want to name the latest version, your midterm notes list <strong>Java 26 (August 2026)</strong>. A new version comes out every 6 months, so check the current one before the exam.</p>
+</blockquote>
+<p><strong>Task 2a. What is a sequence statement? (5 pts)</strong></p>
+<blockquote>
+<p>A sequence statement (sequence structure) is the simplest control structure. The statements run one after another, from top to bottom, in the exact order they are written. No statement is skipped and no statement is repeated.</p>
+</blockquote>
+<p><strong>Task 3a. What is a selection statement, and its types? (10 pts)</strong></p>
+<blockquote>
+<p>A selection statement (decision structure) lets the program choose which block of code to run, based on a condition that is either true or false.<br>Types:</p>
+<ol>
+<li><strong>if</strong>: runs a block only if the condition is true.</li>
+<li><strong>if-else</strong>: runs one block if true, and another block if false.</li>
+<li><strong>if-else-if ladder</strong>: checks several conditions one by one and runs the first one that is true.</li>
+<li><strong>nested if</strong>: an if or if-else inside another if or if-else.</li>
+<li><strong>switch</strong>: compares one variable against a list of constant values (cases) and runs the matching case.</li>
+</ol>
+</blockquote>
+<p><strong>Task 4a. What is an iteration statement, and its types? (10 pts)</strong></p>
+<blockquote>
+<p>An iteration statement (looping structure) repeats a block of code as long as its condition is true. When the condition becomes false, the loop stops.<br>Types:</p>
+<ol>
+<li><strong>for loop</strong>: used when the number of repetitions is known. It has initialization, condition, and update.</li>
+<li><strong>while loop</strong>: checks the condition first, so it may run zero times.</li>
+<li><strong>do-while loop</strong>: runs the body first, then checks the condition, so it always runs at least once.<br>(A <strong>nested loop</strong> is a loop inside another loop.)</li>
+</ol>
+</blockquote>
+<p><strong>Task 5a. At least 3 problem-solving tools (10 pts)</strong></p>
+<blockquote>
+<ol>
+<li><strong>Algorithm</strong>: a step-by-step list of instructions in plain English to solve a problem.</li>
+<li><strong>Pseudocode</strong>: the steps written in plain English mixed with code-like words (START, INPUT, IF, DISPLAY, END). It is also called &quot;false code.&quot;</li>
+<li><strong>Flowchart</strong>: a diagram that shows the steps of a program using symbols (oval, rectangle, parallelogram, diamond) connected by arrows.</li>
+</ol>
+</blockquote>
+<p><strong>Task 6a. What is a Java array, and its types? (10 pts)</strong></p>
+<blockquote>
+<p>An array is a special kind of object that stores a collection of values of the same data type under one name. Each value is called an element and is accessed by its index, which starts at 0. The size of an array is fixed once it is created.<br>Types:</p>
+<ol>
+<li><strong>One-dimensional (1D) array</strong>: elements stored in a single line (one row), accessed with one index, like <code>arr[2]</code>.</li>
+<li><strong>Two-dimensional (2D) / multidimensional array</strong>: elements stored in rows and columns like a table, accessed with two indexes, like <code>arr[1][2]</code> (row, column).</li>
+</ol>
+</blockquote>
+<h3>Small Program Ideas for Each Task (all need user input)</h3>
+<table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Program 1</th>
+<th>Program 2</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1c</td>
+<td><code>String msg = sc.nextLine();</code> then print it</td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Read two numbers → show +, −, ×, ÷</td>
+<td>Area of a rectangle (length × width)</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>if-else-if:</strong> grade → Excellent / Very Good / Passed / Failed</td>
+<td><strong>nested if:</strong> number → positive and even / positive and odd / not positive</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>for loop:</strong> sum from 1 to N</td>
+<td><strong>nested loop:</strong> multiplication table N × N</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Parsing:</strong> read two numbers with <code>nextLine()</code>, <code>Double.parseDouble</code>, show the sum</td>
+<td><strong>ASCII:</strong> read a character, show <code>(int) ch</code></td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>1D:</strong> read 5 numbers into an array, show the sum</td>
+<td><strong>2D:</strong> read a 2 × 2 matrix, display it and its sum</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>⚠️ In Case 2, <strong>check for division by zero</strong> with doubles: <code>10.0 / 0</code> does not crash, it prints <strong>Infinity</strong>. An <code>if (num2 != 0)</code> check looks cleaner.</p>
+</blockquote>
+<blockquote>
+<p>⚠️ Variable names must be <strong>unique across the whole switch</strong> (all cases share one block). If Case 2 declares <code>double num1</code>, Case 5 cannot declare another <code>num1</code>. Use different names like <code>parsed1</code>.</p>
+</blockquote>
+<hr>
+<h2>9. Exam Traps / Easy to Confuse</h2>
+<table>
+<thead>
+<tr>
+<th>Confusing pair</th>
+<th>How to tell them apart</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>&#39;A&#39;</code> vs <code>&quot;A&quot;</code></td>
+<td>Single quotes = <strong>char</strong> (one character) · Double quotes = <strong>String</strong></td>
+</tr>
+<tr>
+<td><code>&#39;5&#39;</code> vs <code>5</code></td>
+<td><code>&#39;5&#39;</code> is a char with ASCII <strong>53</strong> · <code>5</code> is the int five</td>
+</tr>
+<tr>
+<td><code>&#39;A&#39; + &#39;C&#39;</code> vs <code>&quot;A&quot; + &quot;C&quot;</code></td>
+<td>char + char <strong>adds numbers</strong> (132) · String + String <strong>joins</strong> (&quot;AC&quot;)</td>
+</tr>
+<tr>
+<td><code>(int) &#39;A&#39;</code> vs <code>(char) 65</code></td>
+<td>char → number = <strong>65</strong> · number → char = <strong>&#39;A&#39;</strong></td>
+</tr>
+<tr>
+<td><code>&#39;A&#39;</code> vs <code>&#39;a&#39;</code></td>
+<td><strong>65</strong> vs <strong>97</strong>. Lowercase = uppercase <strong>+ 32</strong></td>
+</tr>
+<tr>
+<td>Parsing vs casting</td>
+<td><strong>parse</strong> turns a <strong>String</strong> into a number · <strong>cast</strong> <code>(int)</code> turns a char or double into an int</td>
+</tr>
+<tr>
+<td><code>Character.toUpperCase(c)</code> vs <code>s.toUpperCase()</code></td>
+<td>First works on <strong>one char</strong> · second works on a <strong>String</strong> and returns a new String</td>
+</tr>
+<tr>
+<td><code>isLetter</code> vs <code>isDigit</code></td>
+<td><code>&#39;5&#39;</code> → isDigit <strong>true</strong>, isLetter <strong>false</strong></td>
+</tr>
+<tr>
+<td><code>==</code> vs <code>equals()</code> on Strings</td>
+<td><code>==</code> compares <strong>memory location</strong> · <code>equals()</code> compares the <strong>text</strong>. Use <code>equals()</code></td>
+</tr>
+<tr>
+<td><code>equals()</code> vs <code>equalsIgnoreCase()</code></td>
+<td><code>equals</code> is <strong>case-sensitive</strong> · <code>equalsIgnoreCase</code> is not</td>
+</tr>
+<tr>
+<td><code>length()</code> vs <code>length</code></td>
+<td>String: <code>s.length()</code> <strong>with ()</strong> · Array: <code>arr.length</code> <strong>no ()</strong></td>
+</tr>
+<tr>
+<td>First vs last index</td>
+<td>First = <strong>0</strong> · Last = <strong>length − 1</strong></td>
+</tr>
+<tr>
+<td><code>substring(0, 4)</code></td>
+<td>End index is <strong>not included</strong> → 4 characters (0–3)</td>
+</tr>
+<tr>
+<td><code>substring(4)</code></td>
+<td>From index 4 <strong>to the end</strong></td>
+</tr>
+<tr>
+<td><code>trim()</code></td>
+<td>Removes spaces at the <strong>ends only</strong>, not between words</td>
+</tr>
+<tr>
+<td><code>s.toUpperCase();</code> alone</td>
+<td>Does <strong>nothing</strong> to <code>s</code>. Write <code>s = s.toUpperCase();</code></td>
+</tr>
+<tr>
+<td><code>next()</code> vs <code>nextLine()</code></td>
+<td><code>next()</code> = <strong>one word</strong> · <code>nextLine()</code> = <strong>whole line</strong> with spaces</td>
+</tr>
+<tr>
+<td><code>nextInt()</code> then <code>nextLine()</code></td>
+<td>Add an extra <code>sc.nextLine();</code> to eat the leftover <strong>Enter</strong></td>
+</tr>
+<tr>
+<td><code>int[] a;</code> vs <code>a = new int[5];</code></td>
+<td>First only <strong>declares</strong> · second <strong>creates</strong> room for 5</td>
+</tr>
+<tr>
+<td><code>new int[5]</code></td>
+<td>Indexes <strong>0–4</strong>. <code>a[5]</code> → <strong>ArrayIndexOutOfBoundsException</strong></td>
+</tr>
+<tr>
+<td>Default values</td>
+<td><code>int</code> <strong>0</strong> · <code>double</code> <strong>0.0</strong> · <code>boolean</code> <strong>false</strong> · <code>String</code> <strong>null</strong></td>
+</tr>
+<tr>
+<td><code>{1, 2, 3}</code> initializer</td>
+<td>Only allowed <strong>on the declaration line</strong></td>
+</tr>
+<tr>
+<td><code>numbers[1] + numbers[3]</code> in {10,20,30,40,50}</td>
+<td>20 + <strong>40</strong> = <strong>60</strong> (the slide&#39;s &quot;50&quot; is a mistake)</td>
+</tr>
+<tr>
+<td><code>(i + 1)</code> in a print</td>
+<td>Needs <strong>parentheses</strong>, or it joins as text (&quot;Student 01&quot;)</td>
+</tr>
+<tr>
+<td><code>sum / length</code></td>
+<td><strong>Integer division</strong> cuts decimals. Use <code>(double) sum / length</code></td>
+</tr>
+<tr>
+<td>2D <code>[row][col]</code></td>
+<td><strong>Row first</strong>, then column</td>
+</tr>
+<tr>
+<td><code>arr.length</code> vs <code>arr[0].length</code> (2D)</td>
+<td>Number of <strong>rows</strong> vs number of <strong>columns</strong></td>
+</tr>
+<tr>
+<td>Row sum vs column sum</td>
+<td>Row: <code>m[i][j]</code>, <strong>j</strong> moves · Column: <code>m[j][i]</code> (or <code>m[i][j]</code> with <strong>i</strong> in the inner loop)</td>
+</tr>
+<tr>
+<td>Where to reset <code>rowSum = 0</code></td>
+<td><strong>Inside</strong> the outer loop, before the inner loop</td>
+</tr>
+<tr>
+<td><code>println()</code> in nested loops</td>
+<td><strong>After</strong> the inner loop, so each row ends with a new line</td>
+</tr>
+<tr>
+<td><code>while</code> vs <code>do-while</code> for a menu</td>
+<td>do-while shows the menu <strong>at least once</strong>. Use <strong>do-while</strong></td>
+</tr>
+<tr>
+<td>Missing <code>break;</code></td>
+<td><strong>Fall-through</strong>: the next case runs too</td>
+</tr>
+<tr>
+<td>Menu 1–7</td>
+<td><strong>1–6</strong> = tasks · <strong>7</strong> = exit · anything else = <strong>default</strong></td>
+</tr>
+<tr>
+<td>Scanner and chars</td>
+<td>No <code>nextChar()</code>. Use <code>sc.next().charAt(0)</code></td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Quick Check</h2>
+<div class="quiz" data-quiz><script type="application/json" class="quiz-data">[{"q":"Which of these is a valid char literal in Java?","c":"'A'","w":["\"A\"","'AB'","A"],"e":"A char uses single quotes and holds exactly one character. \"A\" is a String."},{"q":"How can you tell if a value assigned to a variable is a char or a String?","c":"char uses single quotes, String uses double quotes","w":["char uses double quotes, String uses single quotes","Both use double quotes; only the variable name differs","A char always has a number in it"],"e":"'A' is a char. \"A\" is a String."},{"q":"What is printed by: char a = 'A'; char b = 'C'; System.out.println(a + b);","c":"132","w":["AC","65","A+C"],"e":"char + char adds the ASCII values: 65 + 67 = 132."},{"q":"What is printed by: String a = \"A\"; String b = \"C\"; System.out.println(a + b);","c":"AC","w":["132","A C","65"],"e":"With Strings, + joins (concatenates) the text."},{"q":"What is printed by: char a = 'A'; System.out.println(-a);","c":"-65","w":["-A","65","Compile error"],"e":"Unary minus works on the char's number value, 65, so the result is -65."},{"q":"What is printed by: char a = 'A'; char b = 'C'; System.out.println(!(a > b));","c":"true","w":["false","132","Compile error"],"e":"65 > 67 is false, and !false is true."},{"q":"What is the ASCII value of 'A'?","c":"65","w":["97","48","1"],"e":"Capital A is 65. Lowercase a is 97. The digit '0' is 48."},{"q":"What is the ASCII value of 'a'?","c":"97","w":["65","122","32"],"e":"Lowercase letters start at 97. Lowercase = uppercase + 32."},{"q":"What is the ASCII value of the character '0'?","c":"48","w":["0","30","65"],"e":"The digit character '0' is stored as 48, not as zero."},{"q":"What is printed by: System.out.println((char) 66);","c":"B","w":["66","A","b"],"e":"Casting the int 66 to char gives 'B'."},{"q":"Which statement correctly gets the ASCII value of char c?","c":"int ascii = (int) c;","w":["int ascii = Integer.parseInt(c);","int ascii = c.toInt();","int ascii = (ascii) c;"],"e":"Cast the char to int. parseInt is for Strings, not chars."},{"q":"How many characters does the original (standard) ASCII have?","c":"128 (0 to 127)","w":["256 (0 to 255)","26","100"],"e":"Standard ASCII has 128 characters. Extended ASCII adds 128 to 255."},{"q":"What does Unicode do?","c":"Represents characters from many languages and symbol systems using number codes","w":["Converts a String into an int","Removes spaces from a String","Compiles Java code into bytecode"],"e":"Java stores chars as Unicode, which matches ASCII for standard characters."},{"q":"What is printed by: System.out.println((char) ('A' + 32));","c":"a","w":["97","A","B"],"e":"'A' is 65. 65 + 32 = 97, which is 'a'."},{"q":"What is printed by: System.out.println('A' + 1);","c":"66","w":["B","A1","Compile error"],"e":"'A' + 1 is int math (65 + 1). Without a (char) cast it prints the number 66."},{"q":"What is printed by: System.out.println(Character.toUpperCase('j'));","c":"J","w":["j","74","true"],"e":"Character.toUpperCase converts one char to uppercase."},{"q":"What does Character.isDigit('8') return?","c":"true","w":["false","8","56"],"e":"'8' is a digit character, so isDigit returns true."},{"q":"What does Character.isLetter('5') return?","c":"false","w":["true","5","Compile error"],"e":"'5' is a digit, not a letter."},{"q":"Which method checks whether a character is a space?","c":"Character.isWhitespace()","w":["Character.isSpace()","Character.isEmpty()","Character.isBlank()"],"e":"isWhitespace returns true for a space, tab, or new line."},{"q":"What is 'B' > 'A'?","c":"true","w":["false","1","Compile error"],"e":"Characters compare by Unicode value: 66 > 65."},{"q":"What is 'a' > 'Z'?","c":"true","w":["false","Compile error","It depends on the computer"],"e":"'a' is 97 and 'Z' is 90, so lowercase a is greater."},{"q":"What is character manipulation?","c":"Accessing, converting, checking, and comparing individual characters","w":["Converting a String into an int","Storing many values in rows and columns","Repeating code while a condition is true"],"e":"The lesson defines character manipulation with these four actions."},{"q":"What is parsing in Java?","c":"Converting a String into another data type like int, double, or boolean","w":["Converting a char into its ASCII value","Joining two Strings together","Changing a String to uppercase"],"e":"Parsing turns text like \"50\" into a number you can do math with."},{"q":"What is printed by: System.out.println(\"50\" + \"50\");","c":"5050","w":["100","50","Compile error"],"e":"Two Strings joined with + are concatenated, not added."},{"q":"What is printed by: System.out.println(Integer.parseInt(\"50\") + Integer.parseInt(\"50\"));","c":"100","w":["5050","50","50 + 50"],"e":"Both Strings are parsed to ints first, so + adds them."},{"q":"What is printed by: System.out.println(Double.parseDouble(\"150.75\") + 50);","c":"200.75","w":["150.7550","200","200.0"],"e":"parseDouble gives 150.75, and 150.75 + 50 = 200.75."},{"q":"Which method converts the String \"true\" into a boolean?","c":"Boolean.parseBoolean(\"true\")","w":["Integer.parseInt(\"true\")","(boolean) \"true\"","Boolean.toBoolean(\"true\")"],"e":"Boolean.parseBoolean returns true for \"true\" (any case) and false for anything else."},{"q":"What happens with Integer.parseInt(\"12.5\")?","c":"It crashes with a NumberFormatException","w":["It returns 12","It returns 13","It returns 12.5"],"e":"parseInt only accepts whole-number text. Use Double.parseDouble for decimals."},{"q":"What is printed by: System.out.println(\"John Michael\".length());","c":"12","w":["11","2","10"],"e":"length() counts every character, including the space."},{"q":"What is printed by: System.out.println(\"HELLO\".charAt(3));","c":"L","w":["H","O","E"],"e":"Indexes start at 0: H=0, E=1, L=2, L=3, O=4."},{"q":"In \"JAVA\", what is the index of the letter V?","c":"2","w":["3","1","4"],"e":"J=0, A=1, V=2, A=3."},{"q":"What does \"HELLO\".charAt(5) cause?","c":"StringIndexOutOfBoundsException","w":["It prints O","It prints a space","It prints nothing"],"e":"\"HELLO\" has indexes 0 to 4. Index 5 does not exist."},{"q":"Which expression gets the LAST character of String s?","c":"s.charAt(s.length() - 1)","w":["s.charAt(s.length())","s.charAt(-1)","s.charAt(0)"],"e":"The last index is always length - 1."},{"q":"What is printed by: System.out.println(\"PROGRAMMING\".substring(0, 4));","c":"PROG","w":["PROGR","ROGR","RAMMING"],"e":"substring(0, 4) takes indexes 0 to 3. Index 4 is not included."},{"q":"What is printed by: System.out.println(\"PROGRAMMING\".substring(4));","c":"RAMMING","w":["GRAMMING","PROG","AMMING"],"e":"substring(4) starts at index 4 (R) and goes to the end."},{"q":"What is printed by: System.out.println(\"Hello\".substring(1, 3));","c":"el","w":["ell","He","llo"],"e":"Indexes 1 and 2: e and l. Index 3 is excluded."},{"q":"What is printed by: System.out.println(\"Java\".equals(\"java\"));","c":"false","w":["true","0","Compile error"],"e":"equals() is case-sensitive, so J and j are different."},{"q":"What is printed by: System.out.println(\"Java\".equalsIgnoreCase(\"java\"));","c":"true","w":["false","1","java"],"e":"equalsIgnoreCase ignores uppercase and lowercase."},{"q":"Why should you use equals() instead of == to compare Strings?","c":"== checks if both point to the same object in memory; equals() checks the text","w":["== is slower but more accurate","equals() only works on numbers","== ignores letter case"],"e":"For objects like String, == compares references, not the characters."},{"q":"What is printed by: String x1 = \"java\"; String x2 = new String(\"java\"); System.out.println(x1 == x2);","c":"false","w":["true","java","Compile error"],"e":"new String creates a separate object, so == is false even though the text matches."},{"q":"What does \"PROGRAMMING\".contains(\"gram\") return?","c":"false","w":["true","4","gram"],"e":"contains() is case-sensitive. \"GRAM\" is inside, but lowercase \"gram\" is not."},{"q":"What is printed by: System.out.println(\"Java Programming\".toUpperCase());","c":"JAVA PROGRAMMING","w":["Java Programming","java programming","JAVA programming"],"e":"toUpperCase returns a new String with every letter capitalized."},{"q":"What is printed by: String s = \"code\"; s.toUpperCase(); System.out.println(s);","c":"code","w":["CODE","Code","Compile error"],"e":"Strings cannot change. The uppercase result was never stored back in s."},{"q":"What does trim() remove?","c":"Spaces at the beginning and end of a String only","w":["Every space in the String","Only the spaces between words","The first and last characters"],"e":"trim() keeps the spaces between words."},{"q":"What is printed by: System.out.println(\"banana\".replace('a', 'o'));","c":"bonono","w":["bonana","banano","obnono"],"e":"replace() changes every 'a' to 'o', not just the first one."},{"q":"What is printed by: System.out.println(\"BANANA\".indexOf('N'));","c":"2","w":["3","1","-1"],"e":"B=0, A=1, N=2. indexOf returns the first match."},{"q":"What does indexOf return when the text is NOT found?","c":"-1","w":["0","null","It crashes"],"e":"-1 means \"not found,\" because 0 is a real index."},{"q":"In a loop through String s, which condition is correct?","c":"i \u003c s.length()","w":["i \u003c= s.length()","i \u003c s.length","i \u003c= s.length() + 1"],"e":"The last index is length - 1, so stop before length. Strings use length() with parentheses."},{"q":"What is the FIRST character printed by: String c = \"LEBRON JAMES\"; for (int i = 0; i \u003c c.length(); i++) System.out.print(c.charAt(i) + \" \");","c":"L","w":["E","S","12"],"e":"The loop starts at index 0, which is L."},{"q":"Which loop header prints the word s in reverse?","c":"for (int i = s.length() - 1; i >= 0; i--)","w":["for (int i = 0; i \u003c s.length(); i++)","for (int i = s.length(); i > 0; i--)","for (int i = s.length() - 1; i > 0; i++)"],"e":"Start at the last index and count down to 0."},{"q":"What is the reverse of the word \"CODE\"?","c":"EDOC","w":["CODE","DOCE","EDCO"],"e":"Reading C-O-D-E from the end gives E-D-O-C."},{"q":"Which check correctly tests if word is a palindrome, ignoring case (reversed holds the reversed word)?","c":"word.equalsIgnoreCase(reversed)","w":["word == reversed","word.equals(reversed.toUpperCase())","word.length() == reversed.length()"],"e":"Compare the text, ignore case. == compares memory, and equal lengths prove nothing."},{"q":"A username must have AT LEAST 5 characters. Which condition is correct?","c":"username.length() >= 5","w":["username.length() > 5","username.length() == 5","username.length >= 5"],"e":"\"At least 5\" includes 5, so use >=. Strings need length()."},{"q":"In the vowel and consonant counter, why check Character.isLetter(ch) first?","c":"So spaces, digits, and symbols are not counted as consonants","w":["So uppercase letters are skipped","Because vowels are not letters","To convert the character to lowercase"],"e":"Only letters should be counted. Everything else is ignored."},{"q":"What is printed by: System.out.println(\"Java\".charAt(0) + \"Java\".charAt(3));","c":"171","w":["Ja","J a","Compile error"],"e":"charAt returns chars, and char + char adds the numbers: 'J' (74) + 'a' (97) = 171."},{"q":"What is an array?","c":"A special object that stores a collection of data of the same type","w":["A single variable that holds one value","A method that converts Strings to numbers","A loop that repeats code"],"e":"All elements of an array must be the same data type."},{"q":"An array always starts at index:","c":"0","w":["1","-1","Any number you choose"],"e":"The first element of every Java array is at index 0."},{"q":"Which line correctly declares and creates an array for 5 integers?","c":"int[] numbers = new int[5];","w":["int numbers = new int[5];","int[] numbers = int[5];","int[5] numbers = new int[];"],"e":"Syntax: Base_Type[] Array_Name = new Base_Type[Length];"},{"q":"After int[] numbers = new int[5]; what is the value of numbers[2]?","c":"0","w":["null","5","It is random garbage"],"e":"int array elements start at 0 by default."},{"q":"What is the default value of each element in a new String[3]?","c":"null","w":["\"\" (empty String)","0","\" \""],"e":"Object arrays like String start with null (no object yet)."},{"q":"For int[] numbers = {10, 20, 30, 40, 50}; what is numbers.length?","c":"5","w":["4","50","6"],"e":"There are 5 elements. The last index is 4, but the length is 5."},{"q":"For int[] numbers = {10, 20, 30, 40, 50}; what is printed by System.out.println(numbers[4]);","c":"50","w":["40","ArrayIndexOutOfBoundsException","4"],"e":"Index 4 is the 5th and last element, 50."},{"q":"For int[] numbers = {10, 20, 30, 40, 50}; what is numbers[1] + numbers[3]?","c":"60","w":["50","40","70"],"e":"numbers[1] is 20 and numbers[3] is 40. (One slide wrongly says 20 + 30 = 50.)"},{"q":"For int[] numbers = {10, 20, 30, 40, 50}; what does System.out.println(numbers[3] += 10); print?","c":"50","w":["40","10","true"],"e":"+= adds 10 to numbers[3] (40) and stores 50."},{"q":"For int[] numbers = {10, 20, 30, 40, 50}; what does System.out.println(++numbers[4]); print?","c":"51","w":["50","5","6"],"e":"Pre-increment adds 1 first, then prints the new value."},{"q":"For int[] numbers = {10, 20, 30, 40, 50}; what is !(numbers[3] > numbers[2])?","c":"false","w":["true","10","Compile error"],"e":"40 > 30 is true, and !true is false."},{"q":"What happens when a program uses numbers[5] on an array of length 5?","c":"It crashes at run time with ArrayIndexOutOfBoundsException","w":["It returns 0","It returns the last element","The compiler adds a new element"],"e":"Valid indexes are 0 to 4. Java checks this when the program runs."},{"q":"How do you get the number of elements in an array called arr?","c":"arr.length","w":["arr.length()","arr.size()","length(arr)"],"e":"Arrays use the .length property with no parentheses."},{"q":"Which is a compile error?","c":"int[] a; a = {1, 2, 3};","w":["int[] a = {1, 2, 3};","int[] a = new int[3];","int[] a; a = new int[3];"],"e":"The { } initializer list only works on the same line as the declaration."},{"q":"Which loop correctly visits every element of array arr?","c":"for (int i = 0; i \u003c arr.length; i++)","w":["for (int i = 1; i \u003c= arr.length; i++)","for (int i = 0; i \u003c= arr.length; i++)","for (int i = 1; i \u003c arr.length; i++)"],"e":"Start at index 0 and stop before length."},{"q":"In the grades example, what is printed by System.out.println(\"Student \" + (i + 1) + \": \" + grades[i]); when i is 0 and grades[0] is 90?","c":"Student 1: 90","w":["Student 0: 90","Student 01: 90","Student 1: 85"],"e":"(i + 1) turns index 0 into the human number 1."},{"q":"Five numbers 5, 10, 15, 20, 15 are entered into an array. What are the sum and average using (double) sum / numbers.length?","c":"Sum 65, Average 13.0","w":["Sum 65, Average 13","Sum 60, Average 12.0","Sum 65, Average 13.5"],"e":"5+10+15+20+15 = 65, and 65.0 / 5 = 13.0."},{"q":"Why write average = (double) sum / numbers.length; instead of sum / numbers.length?","c":"To avoid integer division, which cuts off the decimal part","w":["Because arrays can only hold doubles","Because length is a double","To round the answer up"],"e":"int / int drops the decimal. Casting one side to double keeps it."},{"q":"Why must int sum = 0; be set before the loop that adds array elements?","c":"A local variable must have a value before += can use it","w":["Because arrays start at index 0","Because sum is a keyword","It is optional; Java sets it to 0 automatically"],"e":"Local variables have no default value. Using sum += x without initializing it is a compile error."},{"q":"Which condition tests if nums[i] is even?","c":"nums[i] % 2 == 0","w":["nums[i] / 2 == 0","nums[i] % 2 == 1","nums[i] == 2"],"e":"An even number has no remainder when divided by 2."},{"q":"Scanner has no nextChar(). How do you read one character from the user?","c":"sc.next().charAt(0)","w":["sc.nextChar()","(char) sc.nextLine()","sc.nextInt().charAt(0)"],"e":"Read a String, then take its first character with charAt(0)."},{"q":"What is a 2D array?","c":"A collection of data organized in rows and columns, like a table","w":["An array that can only hold two elements","Two separate 1D arrays with the same name","An array of characters only"],"e":"A 2D array is a grid. A 1D array is like a single row of lockers."},{"q":"When you access arr[1][2] in a 2D array, the numbers mean:","c":"row 1, column 2","w":["column 1, row 2","element 1 to element 2","1 row and 2 columns in total"],"e":"Row index first, then column index."},{"q":"How many elements does new int[3][4] create?","c":"12","w":["7","3","4"],"e":"3 rows times 4 columns = 12 elements."},{"q":"For int[][] t = new int[3][4]; what is t.length?","c":"3","w":["4","12","7"],"e":"In a 2D array, arr.length is the number of rows."},{"q":"For int[][] t = new int[3][4]; what is t[0].length?","c":"4","w":["3","12","0"],"e":"arr[0].length is the number of columns in row 0."},{"q":"For String[][] fruits = {{\"Apple\",\"Banana\",\"Cherry\"},{\"Mango\",\"Orange\",\"Grapes\"},{\"Pineapple\",\"Melon\",\"Kiwi\"}}; what is fruits[2][2]?","c":"Kiwi","w":["Orange","Cherry","Pineapple"],"e":"Row 2 is Pineapple, Melon, Kiwi. Column 2 of that row is Kiwi."},{"q":"For the same fruits array, what is fruits[1][1]?","c":"Orange","w":["Mango","Banana","Melon"],"e":"Row 1 is Mango, Orange, Grapes. Column 1 is Orange."},{"q":"For int[][] n = {{10,20,30,40,40},{20,30,40,50,60},{30,40,50,60,70},{80,90,100,120,130}}; what is n[3][4] + n[0][0]?","c":"140","w":["130","90","50"],"e":"n[3][4] is 130 (last row, last column) and n[0][0] is 10."},{"q":"For the same array n, what is n[3][1] - n[2][3]?","c":"30","w":["40","-30","20"],"e":"n[3][1] is 90 and n[2][3] is 60. 90 - 60 = 30."},{"q":"For the same array n, what is !(n[1][2] >= n[1][1])?","c":"false","w":["true","10","40"],"e":"n[1][2] is 40 and n[1][1] is 30. 40 >= 30 is true, so !true is false."},{"q":"For the same array n, what does System.out.println(++n[3][4]); print?","c":"131","w":["130","140","31"],"e":"n[3][4] is 130. Pre-increment makes it 131 and prints it."},{"q":"In nested loops that display a 2D array, what does the OUTER loop usually go through?","c":"The rows","w":["The columns","Only the first row","The characters of each String"],"e":"Outer loop = rows (i), inner loop = columns (j)."},{"q":"Which inner loop header works even when rows have different lengths?","c":"for (int j = 0; j \u003c arr[i].length; j++)","w":["for (int j = 0; j \u003c arr.length; j++)","for (int j = 0; j \u003c 5; j++)","for (int j = 0; j \u003c= arr[i].length; j++)"],"e":"arr[i].length is the number of columns in the current row."},{"q":"In nested loops printing a 2D array, where does System.out.println(); go so each row is on its own line?","c":"After the inner loop, inside the outer loop","w":["Inside the inner loop","Before the outer loop","After the outer loop"],"e":"It ends the line once each row is done."},{"q":"For the matrix {{1,2,3},{4,5,6},{7,8,9}}, what is the sum of row 2 (the third row)?","c":"24","w":["18","15","12"],"e":"Row 2 is 7, 8, 9, and 7 + 8 + 9 = 24."},{"q":"For the matrix {{1,2,3},{4,5,6},{7,8,9}}, what is the sum of column 0 (the first column)?","c":"12","w":["6","15","24"],"e":"Column 0 is 1, 4, 7, and 1 + 4 + 7 = 12."},{"q":"When computing each row sum with nested loops, where should rowSum = 0 be set?","c":"Inside the outer loop, before the inner loop","w":["Once, before both loops","Inside the inner loop","After both loops"],"e":"Resetting it for every row stops the sums from piling up."},{"q":"In the performance task, what is the sum of the letters in the word JAVA using (int) casting?","c":"290","w":["286","302","260"],"e":"J 74 + A 65 + V 86 + A 65 = 290."},{"q":"In the 2D letter array {{'A'..'E'},{'F'..'J'},{'K'..'O'},{'P'..'T'},{'U'..'Y'},{'Z'}}, where is the letter J?","c":"letters[1][4]","w":["letters[1][5]","letters[2][0]","letters[0][9]"],"e":"J is position 9. Row = 9 / 5 = 1, column = 9 % 5 = 4."},{"q":"In that same letter array, what is letters[5].length?","c":"1","w":["5","6","26"],"e":"The last row only holds 'Z'. Rows with different lengths make a jagged array."},{"q":"What are the two types of Java arrays in this course?","c":"One-dimensional (1D) and two-dimensional / multidimensional (2D)","w":["Static and dynamic","char arrays and String arrays","Primitive and boolean"],"e":"A 1D array is a single row. A 2D array has rows and columns."},{"q":"In the final exam program, which menu number exits the program?","c":"7","w":["6","0","1"],"e":"1 to 6 are the tasks and 7 is EXIT THE PROGRAM."},{"q":"Which loop is best for the exam's menu, so it shows at least once and repeats until the user picks 7?","c":"do-while","w":["for","while (false)","No loop is needed"],"e":"do-while runs the body first, then checks while (choice != 7)."},{"q":"In the menu's switch, what happens if you forget break; at the end of case 1?","c":"It falls through and also runs case 2","w":["The program stops","The default case is skipped","Nothing; break is optional with no effect"],"e":"Without break, execution continues into the next case."},{"q":"The menu reads choice = sc.nextInt(); and Case 1 then calls sc.nextLine() for a message. The message prompt gets skipped. What is the fix?","c":"Add sc.nextLine(); right after sc.nextInt();","w":["Change nextLine() to nextInt()","Remove the break statements","Use System.out.print instead of println"],"e":"nextInt() leaves the Enter behind. An extra nextLine() eats it."},{"q":"Which is the best written definition of a sequence statement?","c":"Statements run one after another from top to bottom, with no skipping or repeating","w":["Statements that choose a path based on a condition","Statements that repeat while a condition is true","Statements that store values in rows and columns"],"e":"Sequence is the simplest control structure: straight-line order."},{"q":"Which list correctly names the types of selection statements?","c":"if, if-else, if-else-if ladder, nested if, switch","w":["for, while, do-while","algorithm, pseudocode, flowchart","1D array and 2D array"],"e":"for, while, and do-while are iteration statements."},{"q":"Which list correctly names the types of iteration statements?","c":"for, while, do-while","w":["if, if-else, switch","sequence, selection, iteration","parseInt, parseDouble, parseBoolean"],"e":"These are the three loops. A nested loop is a loop inside another loop."},{"q":"Which are three problem-solving tools used in programming?","c":"Algorithm, pseudocode, flowchart","w":["Compiler, interpreter, JVM","if, for, switch","Scanner, String, Character"],"e":"These three tools plan the logic before coding."},{"q":"Who is known as the father of Java?","c":"James Gosling","w":["Bill Gates","Dennis Ritchie","Larry Ellison"],"e":"James Gosling led the Green Project at Sun Microsystems."},{"q":"What was Java's name right before it was called Java?","c":"Oak","w":["Greentalk","Coffee","C++"],"e":"Greentalk came first, then Oak. Oak was already trademarked, so it became Java."},{"q":"Which company bought Sun Microsystems in 2010 and now owns Java?","c":"Oracle","w":["Microsoft","Google","IBM"],"e":"Oracle acquired Sun Microsystems in 2010."},{"q":"How many points is the practical part of the final exam worth, and how long do you have?","c":"100 points, 2 hours","w":["50 points, 1 hour","150 points, 3 hours","100 points, 1 hour"],"e":"The written part is 50 points and the practical part is 100 points, within 2 hours."}]</script></div>
+
+  </div>
+  <div class="note-nav">
+    <a href="Y1S1-CC1-finals.html" class="note-nav-prev">← CC1</a>
+    <a href="Y1S1-HCI101-finals.html" class="note-nav-next">HCI101 →</a>
+  </div>
+</article>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <p class="footer-copyright">© 2026 DtvKuro, Tarub Corp.</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/dtvkuroo/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="https://github.com/DtvKuro?tab=repositories" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        </a>
+        <a href="https://www.facebook.com/joachimjade.japos" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+</body>
+</html>

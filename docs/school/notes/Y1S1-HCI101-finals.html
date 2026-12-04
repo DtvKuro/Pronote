@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-mode="school">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'dark');</script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%237c3aed'/><text x='16' y='23' font-family='Arial' font-weight='bold' font-size='20' fill='white' text-anchor='middle'>P</text></svg>">
+  <title>Pronote | HCI101 Introduction to Human-Computer Interaction — Finals</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/school.css">
+</head>
+<body data-page-type="note">
+  <div class="progress-bar" id="progressBar"></div>
+  <nav class="nav">
+    <div class="nav-container">
+      <button class="notes-menu-toggle" aria-label="Browse notes" aria-expanded="false"><span></span><span></span><span></span></button>
+      <a href="../index.html" class="nav-logo">Pronote</a>
+      <div class="mode-switch" role="group" aria-label="Switch notes collection"><a href="../../index.html" class="mode-switch-btn" data-mode-target="dev">Dev</a><a href="../../school/index.html" class="mode-switch-btn active" data-mode-target="school">School</a></div>
+      <div class="nav-search" id="navSearch">
+        <input type="text" class="nav-search-input" id="searchInput" placeholder="Search..." aria-label="Search">
+        <button class="nav-search-close" id="searchClose" aria-label="Close search">&times;</button>
+        <div class="search-nav-panel" id="searchNavPanel" style="display:none">
+          <span id="searchMatchInfo"></span>
+          <button class="search-nav-btn" id="searchPrevBtn" aria-label="Previous match">&uarr;</button>
+          <button class="search-nav-btn" id="searchNextBtn" aria-label="Next match">&darr;</button>
+        </div>
+      </div>
+      <button class="nav-search-toggle" id="searchToggle" aria-label="Search" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+      <a href="../../cysql/index.html" class="nav-cysql" title="CySQL Playground" target="_blank">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"/></svg>
+        <span>CySQL</span>
+      </a>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="notes-menu-overlay"></div>
+  <aside class="notes-menu">
+    <div class="notes-menu-header">
+      <h3>All Notes</h3>
+      <button class="notes-menu-close" aria-label="Close menu">&times;</button>
+    </div>
+    <div class="notes-menu-body">
+      <a href="../../cysql/index.html" class="notes-menu-cysql" target="_blank">CySQL Playground</a>
+      <div class="notes-menu-category">
+  <h4 class="notes-menu-category-title">1st Year · 1st Sem</h4>
+  <ul class="notes-menu-list">
+        <li><a href="Y1S1-CC1-finals.html" class="notes-menu-link"><span class="notes-menu-code">CC1</span> Introduction to Computing</a></li>
+        <li><a href="Y1S1-CC2-finals.html" class="notes-menu-link"><span class="notes-menu-code">CC2</span> Fundamentals of Programming</a></li>
+        <li><a href="Y1S1-HCI101-finals.html" class="notes-menu-link active"><span class="notes-menu-code">HCI101</span> Introduction to Human-Computer Interaction</a></li>
+        <li><a href="Y1S1-GE4-finals.html" class="notes-menu-link"><span class="notes-menu-code">GE4</span> Mathematics in the Modern World</a></li>
+        <li><a href="Y1S1-GE5-finals.html" class="notes-menu-link"><span class="notes-menu-code">GE5</span> Purposive Communication</a></li>
+        <li><a href="Y1S1-GE6-finals.html" class="notes-menu-link"><span class="notes-menu-code">GE6</span> Art Appreciation</a></li>
+        <li><a href="Y1S1-GE9-midterm.html" class="notes-menu-link"><span class="notes-menu-code">GE9</span> Readings in Philippine History</a></li>
+        <li><a href="Y1S1-PATHFIT1-midterm.html" class="notes-menu-link"><span class="notes-menu-code">PATHFIT1</span> Physical Activity Towards Health and Fitness 1</a></li>
+  </ul>
+</div>
+
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="skeleton-loader" id="skeletonLoader">
+      <div class="skeleton-bar skeleton-bar--title"></div>
+      <div class="skeleton-bar skeleton-bar--text"></div>
+      <div class="skeleton-bar skeleton-bar--text skeleton-bar--short"></div>
+      <div class="skeleton-bar skeleton-bar--text"></div>
+    </div>
+    <article class="note-page">
+  <div class="note-header">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a>
+      <span class="breadcrumb-sep">&rsaquo;</span>
+      <span>1st Year · 1st Sem</span>
+      <span class="breadcrumb-sep">&rsaquo;</span>
+      <span class="breadcrumb-current">Introduction to Human-Computer Interaction</span>
+    </nav>
+    <div class="note-actions">
+      <button class="note-action-btn" id="shareBtn" aria-label="Copy link" title="Share">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+      </button>
+      <button class="note-action-btn" id="exportPdfBtn" aria-label="Export PDF" title="Export PDF">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      </button>
+    </div>
+  </div>
+  <p class="note-eyebrow"><span class="note-code">HCI101</span><span class="note-units">1st Year · 1st Sem</span></p>
+  <h1 class="note-title">Introduction to Human-Computer Interaction</h1>
+  <p class="note-meta">Last updated: December 3, 2026</p>
+  <nav class="term-tabs" aria-label="Exam period"><a href="Y1S1-HCI101-midterm.html" class="term-tab">Midterm</a><a href="Y1S1-HCI101-finals.html" class="term-tab active" aria-current="page">Finals</a></nav>
+  <div class="note-content">
+    <blockquote>
+<p>Covers: Cognition &amp; Mental Models (mental model, attention, perception, memory, learning and reasoning) · Norman&#39;s Action Cycle &amp; the Gulfs of Execution and Evaluation · GOMS · Hierarchical Task Analysis (HTA) · Keystroke-Level Model (KLM) · Fitts&#39;s Law · Communication &amp; Collaboration (face-to-face, synchronous, asynchronous, quoted reply, pinned summary, shared pointer, anchored comment, guided practice) · Applying them to a Team Prototype · The Two Short Essays · 10 Practice Questions</p>
+</blockquote>
+<blockquote>
+<p><strong>How to use this:</strong> The exam follows the <strong>HCI101 Final Exam Review Guide</strong>, so this reviewer follows it too. Each concept has <strong>① the guide&#39;s definition → ② what to look for in a scenario → ③ traps (⚠️)</strong>. The <strong>KLM</strong> and <strong>Fitts&#39;s law</strong> problems are worked step by step and marked <strong>📌</strong>, because you must <strong>show the calculation</strong> on the exam. Section 8 gives <strong>fill-in templates</strong> for both essays, and Section 9 has the guide&#39;s <strong>10 practice questions</strong> with model answers. The midterm topics (design process, software life cycle, design rules, evaluation) are <strong>not</strong> re-taught here. Section 10 only points to where they connect. Items marked <strong>(added)</strong> aren&#39;t in the course materials. One mixed <strong>Quick Check</strong> quiz is at the very end.</p>
+</blockquote>
+<hr>
+<h2>1. Cognition and Mental Models</h2>
+<p>These are the thinking skills a user brings to an interface. On the exam you get a <strong>short scenario</strong> and must name the concept.</p>
+<h3>The Five Concepts</h3>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Guide definition</th>
+<th>What to look for in a scenario</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Mental model</strong></td>
+<td>What the user <strong>believes</strong> about <strong>how the system works</strong></td>
+<td>The user <strong>expects</strong> something to happen. <em>A student expects a <strong>cart icon</strong> to open a list of chosen items.</em></td>
+</tr>
+<tr>
+<td><strong>Attention</strong></td>
+<td><strong>Focusing</strong> on relevant information</td>
+<td>Something important is <strong>among many things</strong>. <em>Spotting a <strong>warning among several messages</strong>.</em></td>
+</tr>
+<tr>
+<td><strong>Perception</strong></td>
+<td><strong>Noticing or recognizing</strong> what is displayed</td>
+<td>The user <strong>sees / recognizes</strong> something on screen. <em>Recognizing a <strong>magnifying glass icon</strong>.</em></td>
+</tr>
+<tr>
+<td><strong>Memory</strong></td>
+<td><strong>Keeping or retrieving</strong> information</td>
+<td>The user must <strong>remember</strong> something. <em>Recalling a <strong>code from another screen</strong>.</em></td>
+</tr>
+<tr>
+<td><strong>Learning</strong></td>
+<td>Builds <strong>skill through experience</strong></td>
+<td>The user gets <strong>better over time</strong> with practice</td>
+</tr>
+<tr>
+<td><strong>Reasoning</strong></td>
+<td>Uses <strong>available information</strong> to <strong>draw a conclusion</strong> or decide what to do</td>
+<td>The user <strong>figures something out</strong> from clues on screen</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>🔑 <strong>Memory fix from the guide:</strong> if users must remember something from another screen, <strong>display it again</strong> where it is needed. This <strong>reduces memory demand</strong>.</p>
+</blockquote>
+<h3>More Scenarios (added)</h3>
+<table>
+<thead>
+<tr>
+<th>Scenario</th>
+<th>Concept</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A user taps a <strong>star icon</strong> expecting it to <strong>bookmark</strong> the page</td>
+<td><strong>Mental model</strong></td>
+</tr>
+<tr>
+<td>A user thinks a <strong>trash icon</strong> deletes forever, but the app actually moves files to a Recycle Bin</td>
+<td><strong>Mental model</strong> (the belief doesn&#39;t match the system)</td>
+</tr>
+<tr>
+<td>A red &quot;Payment failed&quot; notice is buried among <strong>10 promo banners</strong>, so the user misses it</td>
+<td><strong>Attention</strong></td>
+</tr>
+<tr>
+<td>A user <strong>notices</strong> the small gray &quot;Saved&quot; text in the corner</td>
+<td><strong>Perception</strong></td>
+</tr>
+<tr>
+<td>A student must type an <strong>access code shown two screens earlier</strong></td>
+<td><strong>Memory</strong></td>
+</tr>
+<tr>
+<td>After a month of using the portal, a student finds <strong>Submit</strong> without searching</td>
+<td><strong>Learning</strong></td>
+</tr>
+<tr>
+<td>The <strong>Submit</strong> button is grayed out, so the user concludes a <strong>required field is still empty</strong></td>
+<td><strong>Reasoning</strong></td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>⚠️ <strong>Mental model vs Perception:</strong> <em>recognizing</em> an icon (seeing a magnifying glass and knowing it is an icon for search) is <strong>perception</strong>. <em>Expecting</em> what something will <strong>do</strong> or how the system <strong>works</strong> (&quot;the star will bookmark this&quot;) is a <strong>mental model</strong>. Look for the words <strong>expects / believes / assumes</strong>.</p>
+</blockquote>
+<blockquote>
+<p>⚠️ <strong>Attention vs Perception:</strong> attention is about <strong>focusing on the relevant thing among many</strong>. Perception is about <strong>noticing or recognizing</strong> what is shown. If the scenario stresses &quot;<strong>among several messages</strong>,&quot; answer <strong>attention</strong>.</p>
+</blockquote>
+<blockquote>
+<p>⚠️ <strong>Learning vs Reasoning:</strong> learning = <strong>skill over time</strong> (experience). Reasoning = <strong>a conclusion right now</strong> from available information.</p>
+</blockquote>
+<hr>
+<h2>2. Norman&#39;s Action Cycle and the Two Gulfs</h2>
+<h3>The 7 Stages (memorize the order)</h3>
+<div class="code-block-wrapper"><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs"><span class="hljs-number">1</span>. Form a goal
+<span class="hljs-number">2</span>. Form an intention
+<span class="hljs-number">3</span>. Specify the action
+<span class="hljs-number">4</span>. Execute the action
+<span class="hljs-number">5</span>. Perceive the system <span class="hljs-keyword">state</span>
+<span class="hljs-number">6</span>. Interpret the <span class="hljs-keyword">state</span>
+<span class="hljs-number">7</span>. Evaluate the outcome against the goal</code></pre></div>
+<blockquote>
+<p>🔑 <strong>Two halves (added):</strong> stages <strong>2–4</strong> are the <strong>doing</strong> side (execution). Stages <strong>5–7</strong> are the <strong>checking</strong> side (evaluation). Stage 1 (the goal) starts the cycle, and stage 7 compares the result back to that goal.</p>
+</blockquote>
+<blockquote>
+<p><strong>Memory trick (added):</strong> <strong>G</strong>ood <strong>I</strong>deas <strong>S</strong>tart <strong>E</strong>asy, <strong>P</strong>lease <strong>I</strong>nterpret <strong>E</strong>verything = <strong>G</strong>oal, <strong>I</strong>ntention, <strong>S</strong>pecify, <strong>E</strong>xecute, <strong>P</strong>erceive, <strong>I</strong>nterpret, <strong>E</strong>valuate.</p>
+</blockquote>
+<h3>The Guide&#39;s Example (📌 likely exam item)</h3>
+<p>After uploading a report, the user:</p>
+<table>
+<thead>
+<tr>
+<th>What the user does</th>
+<th>Stage</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Notices</strong> &quot;Upload complete&quot;</td>
+<td><strong>Perceive</strong> the system state</td>
+</tr>
+<tr>
+<td><strong>Understands</strong> that the file reached the system</td>
+<td><strong>Interpret</strong> the state</td>
+</tr>
+<tr>
+<td><strong>Checks</strong> whether the assignment itself was submitted</td>
+<td><strong>Evaluate</strong> the outcome against the goal</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>⚠️ Order matters: <strong>perception → interpretation → evaluation</strong>. &quot;Upload complete&quot; only tells the user the <strong>file</strong> arrived. The <strong>goal</strong> was to <strong>submit the assignment</strong>, so the user still has to evaluate.</p>
+</blockquote>
+<h3>Gulf of Execution vs Gulf of Evaluation</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Gulf of Execution</th>
+<th>Gulf of Evaluation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Question</strong></td>
+<td>Can users <strong>figure out what action to take</strong>?</td>
+<td>Can users <strong>tell what happened</strong> and whether it <strong>met their goal</strong>?</td>
+</tr>
+<tr>
+<td><strong>When</strong></td>
+<td><strong>Before / during</strong> the action</td>
+<td><strong>After</strong> the action</td>
+</tr>
+<tr>
+<td><strong>What helps</strong></td>
+<td><strong>Clear labels</strong> and <strong>visible controls</strong> help users choose and perform the intended action</td>
+<td><strong>Specific feedback</strong> helps users interpret the outcome</td>
+</tr>
+<tr>
+<td><strong>Scenario clue</strong></td>
+<td>&quot;Users don&#39;t know <strong>which button</strong> to press&quot;</td>
+<td>&quot;Users can&#39;t tell <strong>if it worked</strong>&quot;</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Memory trick (added):</strong> <strong>Ex</strong>ecution = getting your intention <strong>out</strong> into the system. <strong>Eval</strong>uation = getting the system&#39;s state <strong>back</strong> into your head.</p>
+</blockquote>
+<h3>Gulf Scenarios</h3>
+<table>
+<thead>
+<tr>
+<th>Scenario</th>
+<th>Gulf</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A button labeled <strong>&quot;Next&quot;</strong> actually <strong>finalizes</strong> a topic reservation, so students can&#39;t predict it</td>
+<td><strong>Execution</strong></td>
+<td>Rename it <strong>&quot;Confirm Topic Reservation&quot;</strong></td>
+</tr>
+<tr>
+<td>After clicking, students land on the dashboard with <strong>no status</strong></td>
+<td><strong>Evaluation</strong></td>
+<td>Show <strong>&quot;Topic reserved&quot;</strong> with the topic name</td>
+</tr>
+<tr>
+<td>The password setting is hidden inside an <strong>unlabeled ⋮ menu</strong> (added)</td>
+<td><strong>Execution</strong></td>
+<td>Add a visible <strong>&quot;Change password&quot;</strong> link in Settings</td>
+</tr>
+<tr>
+<td>A user clicks <strong>Save</strong> and nothing visible changes, so they click 5 more times (added)</td>
+<td><strong>Evaluation</strong></td>
+<td>Show <strong>&quot;Saved at 3:42 PM&quot;</strong></td>
+</tr>
+<tr>
+<td>An upload shows <strong>&quot;Error&quot;</strong> with no reason (added)</td>
+<td><strong>Evaluation</strong></td>
+<td>Say <strong>what</strong> failed and <strong>why</strong>: &quot;File is over 25 MB&quot;</td>
+</tr>
+</tbody></table>
+<h3>How to Test Outcome Feedback</h3>
+<blockquote>
+<p>🔑 Ask users <strong>what happened after acting</strong> and <strong>which on-screen evidence supports their answer</strong>. If they can&#39;t point to evidence on the screen, the gulf of evaluation is still wide.</p>
+</blockquote>
+<hr>
+<h2>3. GOMS and Hierarchical Task Analysis (HTA)</h2>
+<p>Both are <strong>task models</strong>: they describe how a user does a task.</p>
+<h3>GOMS</h3>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Guide definition</th>
+<th>Find-a-record example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>G</strong>oal</td>
+<td><strong>What the user wants to achieve</strong></td>
+<td>Find a record</td>
+</tr>
+<tr>
+<td><strong>O</strong>perators</td>
+<td><strong>Basic actions</strong> such as <strong>clicks or keystrokes</strong></td>
+<td>Click, type a digit</td>
+</tr>
+<tr>
+<td><strong>M</strong>ethods</td>
+<td><strong>Sequences of operators</strong></td>
+<td>① Search by record number · ② Browse by year</td>
+</tr>
+<tr>
+<td><strong>S</strong>election rules</td>
+<td><strong>Conditions for choosing</strong> methods</td>
+<td><strong>Search by number when it is known. Otherwise, browse by year.</strong></td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>🔑 A selection rule is usually an <strong>if / otherwise</strong> sentence. It chooses <strong>between methods</strong>.</p>
+</blockquote>
+<p><strong>Library book example (practice Q3):</strong></p>
+<ul>
+<li><strong>Goal:</strong> locate the book</li>
+<li><strong>Operator:</strong> type a character (or press a key / click)</li>
+<li><strong>Methods:</strong> scan the barcode · search by title</li>
+<li><strong>Selection rule:</strong> <strong>scan if the barcode is available. Otherwise, search by title.</strong></li>
+</ul>
+<p><strong>Own example (added): sending a file to a classmate</strong></p>
+<ul>
+<li><strong>Goal:</strong> send the file · <strong>Operators:</strong> click, drag, type · <strong>Methods:</strong> ① drag the file into the chat · ② click the paperclip and browse · <strong>Selection rule:</strong> drag if the file is already open in a folder; otherwise use the paperclip.</li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>Operator vs Method:</strong> an operator is <strong>one basic action</strong> (one click). A method is a <strong>sequence</strong> of operators (a whole way of doing the task).</p>
+</blockquote>
+<h3>Hierarchical Task Analysis (HTA)</h3>
+<ul>
+<li>Break a <strong>goal</strong> into <strong>smaller subgoals</strong>.</li>
+<li>A <strong>plan</strong> states <strong>which steps happen, in what order, and under what conditions</strong>.</li>
+</ul>
+<p><strong>Guide example: reserve a room</strong></p>
+<div class="code-block-wrapper"><button class="code-copy-btn" aria-label="Copy code" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><pre><code class="hljs"><span class="hljs-number">0.</span> Reserve <span class="hljs-keyword">a</span> room
+   <span class="hljs-number">1.</span> Select <span class="hljs-keyword">a</span> <span class="hljs-built_in">date</span>
+   <span class="hljs-number">2.</span> Review <span class="hljs-keyword">the</span> available slots
+   <span class="hljs-number">3.</span> Confirm <span class="hljs-keyword">the</span> reservation
+
+Plan <span class="hljs-number">0</span>: Do <span class="hljs-number">1</span>, <span class="hljs-keyword">then</span> <span class="hljs-number">2.</span>
+        If no slot fits, go back <span class="hljs-built_in">to</span> <span class="hljs-number">1</span> (choose another <span class="hljs-built_in">date</span>) <span class="hljs-keyword">and</span> <span class="hljs-built_in">do</span> <span class="hljs-number">2</span> again.
+        Do <span class="hljs-number">3</span> once <span class="hljs-keyword">a</span> suitable slot is selected.</code></pre></div>
+<blockquote>
+<p>The numbered tree and &quot;Plan 0&quot; layout are the usual way to write HTA <strong>(added)</strong>. On the exam, a clear sentence plan like the guide&#39;s is enough.</p>
+</blockquote>
+<blockquote>
+<p>🔑 A good plan always covers: <strong>the normal order</strong>, <strong>the condition</strong> (what if it fails?), <strong>the repeat</strong>, and <strong>when to finish</strong>.</p>
+</blockquote>
+<blockquote>
+<p>⚠️ <strong>GOMS selection rule vs HTA plan:</strong> a selection rule picks <strong>which method</strong> to use. An HTA plan gives the <strong>order and conditions</strong> of the subgoals (including repeats).</p>
+</blockquote>
+<hr>
+<h2>4. Keystroke-Level Model (KLM)</h2>
+<p>KLM <strong>estimates how long a practiced user takes to perform a routine task</strong>.</p>
+<blockquote>
+<p>🔑 <strong>The rule:</strong> <strong>multiply each operator&#39;s time by its count and add</strong> the times for the method.</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>Operator</th>
+<th>Meaning</th>
+<th>Example (added)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>K</strong></td>
+<td><strong>Keystroke or button press</strong></td>
+<td>Typing one letter, one mouse click</td>
+</tr>
+<tr>
+<td><strong>P</strong></td>
+<td><strong>Pointing</strong> to a target</td>
+<td>Moving the cursor onto a button</td>
+</tr>
+<tr>
+<td><strong>H</strong></td>
+<td>Moving the <strong>hand between input devices</strong></td>
+<td>Hand from mouse to keyboard</td>
+</tr>
+<tr>
+<td><strong>M</strong></td>
+<td><strong>Mental preparation</strong></td>
+<td>Deciding what to do next</td>
+</tr>
+<tr>
+<td><strong>R</strong></td>
+<td><strong>System response time</strong> when the user <strong>must wait</strong></td>
+<td>Waiting for a page to load</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Memory trick (added):</strong> <strong>K</strong>ey, <strong>P</strong>oint, <strong>H</strong>and (<strong>H</strong>oming), <strong>M</strong>ind, <strong>R</strong>esponse.</p>
+</blockquote>
+<blockquote>
+<p>⚠️ <strong>2K means two keystrokes</strong>, so it is <strong>2 × K</strong>, not K. Only include <strong>R</strong> when the user <strong>must wait</strong>. &quot;No wait&quot; means <strong>no R</strong>.</p>
+</blockquote>
+<h3>📌 Worked Example 1 (from the guide)</h3>
+<p><strong>Times:</strong> M = 1.2 s · P = 0.8 s · K = 0.2 s · H = 0.4 s · R = 0.3 s</p>
+<p><strong>Method A = M + P + 2K + R</strong></p>
+<table>
+<thead>
+<tr>
+<th>Operator</th>
+<th>Count</th>
+<th>Time each</th>
+<th>Subtotal</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>M</td>
+<td>1</td>
+<td>1.2</td>
+<td>1.2</td>
+</tr>
+<tr>
+<td>P</td>
+<td>1</td>
+<td>0.8</td>
+<td>0.8</td>
+</tr>
+<tr>
+<td>K</td>
+<td>2</td>
+<td>0.2</td>
+<td>0.4</td>
+</tr>
+<tr>
+<td>R</td>
+<td>1</td>
+<td>0.3</td>
+<td>0.3</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td><strong>Total</strong></td>
+<td><strong>2.7 s</strong></td>
+</tr>
+</tbody></table>
+<p><strong>Method B = M + H + 2K</strong></p>
+<table>
+<thead>
+<tr>
+<th>Operator</th>
+<th>Count</th>
+<th>Time each</th>
+<th>Subtotal</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>M</td>
+<td>1</td>
+<td>1.2</td>
+<td>1.2</td>
+</tr>
+<tr>
+<td>H</td>
+<td>1</td>
+<td>0.4</td>
+<td>0.4</td>
+</tr>
+<tr>
+<td>K</td>
+<td>2</td>
+<td>0.2</td>
+<td>0.4</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td><strong>Total</strong></td>
+<td><strong>2.0 s</strong></td>
+</tr>
+</tbody></table>
+<p><strong>Compare:</strong> 2.7 − 2.0 = 0.7 → <strong>Method B is faster by 0.7 s.</strong></p>
+<h3>📌 Worked Example 2 (practice Q4)</h3>
+<p><strong>Times:</strong> M = 1.0 s · P = 0.7 s · K = 0.2 s · H = 0.3 s · R = 0.4 s</p>
+<ol>
+<li><strong>First method = M + P + 2K + R</strong> = 1.0 + 0.7 + 2(0.2) + 0.4 = 1.0 + 0.7 + 0.4 + 0.4 = <strong>2.5 s</strong></li>
+<li><strong>Second method = M + H + 3K</strong> (no wait, so no R) = 1.0 + 0.3 + 3(0.2) = 1.0 + 0.3 + 0.6 = <strong>1.9 s</strong></li>
+<li><strong>Compare:</strong> 2.5 − 1.9 = <strong>0.6 s</strong></li>
+</ol>
+<blockquote>
+<p><strong>Answer:</strong> the <strong>second method is faster by 0.6 s.</strong></p>
+</blockquote>
+<h3>Extra Practice (added)</h3>
+<p>Use the guide&#39;s times (M = 1.2, P = 0.8, K = 0.2, H = 0.4, R = 0.3).</p>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Work</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>M + 4K (type a 4-digit PIN)</td>
+<td>1.2 + 4(0.2) = 1.2 + 0.8</td>
+<td><strong>2.0 s</strong></td>
+</tr>
+<tr>
+<td>M + P + K (click one button)</td>
+<td>1.2 + 0.8 + 0.2</td>
+<td><strong>2.2 s</strong></td>
+</tr>
+<tr>
+<td>M + 3K (keyboard shortcut)</td>
+<td>1.2 + 3(0.2) = 1.2 + 0.6</td>
+<td><strong>1.8 s</strong></td>
+</tr>
+<tr>
+<td>H + M + P + K + R</td>
+<td>0.4 + 1.2 + 0.8 + 0.2 + 0.3</td>
+<td><strong>2.9 s</strong></td>
+</tr>
+<tr>
+<td>2M + 3P + 3K</td>
+<td>2(1.2) + 3(0.8) + 3(0.2) = 2.4 + 2.4 + 0.6</td>
+<td><strong>5.4 s</strong></td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>Shortcut (1.8 s) vs clicking a button (2.2 s): the shortcut is <strong>faster by 0.4 s</strong>.</p>
+</blockquote>
+<blockquote>
+<p><strong>How to show your work:</strong> ① write the formula, ② substitute the numbers with counts, ③ add, ④ subtract to compare, ⑤ write a sentence: &quot;Method __ is faster by __ s.&quot;</p>
+</blockquote>
+<hr>
+<h2>5. Fitts&#39;s Law</h2>
+<blockquote>
+<p>🔑 Holding other conditions constant, targets are generally <strong>faster to select</strong> when they are <strong>closer</strong> (smaller <strong>D</strong>istance) or have a <strong>larger selectable width</strong> (<strong>W</strong>) <strong>in the direction of movement</strong>.</p>
+</blockquote>
+<p>When <strong>both D and W change</strong>, compare <strong>D ÷ W</strong> under equivalent conditions.</p>
+<blockquote>
+<p>🔑 <strong>Smaller D/W = predicted faster.</strong> Bigger D/W = predicted slower.</p>
+</blockquote>
+<blockquote>
+<p>The full Fitts&#39;s law formula uses a logarithm, ID = log₂(2D/W) <strong>(added)</strong>. Because it grows whenever D/W grows, comparing <strong>D/W</strong> gives the same answer. For this course, <strong>just compare D/W</strong>.</p>
+</blockquote>
+<h3>📌 Worked Example 1 (from the guide)</h3>
+<table>
+<thead>
+<tr>
+<th>Target</th>
+<th>D</th>
+<th>W</th>
+<th>D/W</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Button A</td>
+<td>150 px</td>
+<td>50 px</td>
+<td>150 ÷ 50 = <strong>3</strong></td>
+</tr>
+<tr>
+<td>Button B</td>
+<td>100 px</td>
+<td>25 px</td>
+<td>100 ÷ 25 = <strong>4</strong></td>
+</tr>
+</tbody></table>
+<p>3 &lt; 4 → <strong>Button A is predicted to be faster to select.</strong></p>
+<blockquote>
+<p>⚠️ Button A is <strong>farther</strong> (150 vs 100), but it is <strong>twice as wide</strong>, so it still wins. Never compare D alone when W is different.</p>
+</blockquote>
+<h3>📌 Worked Example 2 (practice Q5)</h3>
+<table>
+<thead>
+<tr>
+<th>Target</th>
+<th>D</th>
+<th>W</th>
+<th>D/W</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A</td>
+<td>144 px</td>
+<td>48 px</td>
+<td>144 ÷ 48 = <strong>3</strong></td>
+</tr>
+<tr>
+<td>B</td>
+<td>100 px</td>
+<td>20 px</td>
+<td>100 ÷ 20 = <strong>5</strong></td>
+</tr>
+</tbody></table>
+<p>3 &lt; 5 → <strong>Target A is predicted to be faster.</strong></p>
+<h3>Extra Practice (added)</h3>
+<table>
+<thead>
+<tr>
+<th>A (D, W)</th>
+<th>A&#39;s D/W</th>
+<th>B (D, W)</th>
+<th>B&#39;s D/W</th>
+<th>Faster</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>200, 40</td>
+<td>5</td>
+<td>120, 40</td>
+<td>3</td>
+<td><strong>B</strong> (same width, closer)</td>
+</tr>
+<tr>
+<td>300, 100</td>
+<td>3</td>
+<td>300, 50</td>
+<td>6</td>
+<td><strong>A</strong> (same distance, wider)</td>
+</tr>
+<tr>
+<td>240, 60</td>
+<td>4</td>
+<td>90, 15</td>
+<td>6</td>
+<td><strong>A</strong> (even though farther)</td>
+</tr>
+<tr>
+<td>180, 30</td>
+<td>6</td>
+<td>160, 40</td>
+<td>4</td>
+<td><strong>B</strong></td>
+</tr>
+<tr>
+<td>120, 40</td>
+<td>3</td>
+<td>90, 30</td>
+<td>3</td>
+<td><strong>About the same</strong></td>
+</tr>
+</tbody></table>
+<p><strong>Design use:</strong> to make an important button (like <strong>Submit</strong>) faster to hit, make it <strong>wider</strong> and place it <strong>closer</strong> to where the user&#39;s pointer or thumb already is. Doubling W from 20 to 40 px at D = 160 px cuts D/W from <strong>8 to 4</strong>.</p>
+<hr>
+<h2>6. Communication and Collaboration</h2>
+<table>
+<thead>
+<tr>
+<th>Concept or feature</th>
+<th>When it helps (guide)</th>
+<th>Scenario</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Face-to-face discussion</strong></td>
+<td><strong>Immediate clarification</strong> using <strong>speech and cues</strong> such as <strong>pointing, gestures, or facial expressions</strong></td>
+<td>Two teammates at one laptop; one points at the screen and says &quot;this one&quot;</td>
+</tr>
+<tr>
+<td><strong>Synchronous text</strong></td>
+<td><strong>Live chat</strong> when participants are <strong>available at the same time</strong> and need <strong>quick responses</strong></td>
+<td>Everyone is online at 8 p.m. and needs to agree on a color fast</td>
+</tr>
+<tr>
+<td><strong>Asynchronous communication</strong></td>
+<td><strong>Email or discussion posts</strong> when teammates work on <strong>different schedules</strong> and need <strong>time to reply</strong></td>
+<td>One teammate works nights, another has morning classes</td>
+</tr>
+<tr>
+<td><strong>Collaboration</strong></td>
+<td>Teammates <strong>coordinate their work toward a shared goal</strong>, such as <strong>revising and testing a prototype</strong></td>
+<td>The team splits screens to fix and retests the prototype together</td>
+</tr>
+<tr>
+<td><strong>Quoted reply</strong></td>
+<td><strong>Links a reply to the specific message</strong> it answers</td>
+<td>In a busy chat, Ana quotes &quot;Should we drop the splash screen?&quot; and replies &quot;Yes&quot;</td>
+</tr>
+<tr>
+<td><strong>Pinned summary</strong></td>
+<td>Makes an <strong>agreed decision easy for the team to find later</strong></td>
+<td>After a long thread, the leader pins &quot;Final: use v3, blue theme&quot; at the top</td>
+</tr>
+<tr>
+<td><strong>Shared pointer</strong></td>
+<td>Shows <strong>which control someone is referring to</strong> during a <strong>live</strong> discussion</td>
+<td>During a call, the presenter&#39;s cursor highlights the exact icon</td>
+</tr>
+<tr>
+<td><strong>Anchored comment</strong></td>
+<td>Keeps <strong>feedback attached to the exact screen or control</strong> in the <strong>current version</strong></td>
+<td>A comment pinned on the &quot;Accessible Entrance&quot; button in Campus Map v3</td>
+</tr>
+<tr>
+<td><strong>Guided practice</strong></td>
+<td>Helps teammates <strong>learn an unfamiliar feature</strong>, such as <strong>screen sharing</strong>. A <strong>short help guide</strong> supports <strong>later use</strong></td>
+<td>A teammate walks a classmate through screen sharing once, then sends a 5-step guide</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>🔑 <strong>Live vs later:</strong> <strong>shared pointer</strong> = during the call (live). <strong>Anchored comment</strong> = stays on the exact spot so someone can find it <strong>later</strong>. Practice Q8 uses <strong>both</strong>.</p>
+</blockquote>
+<blockquote>
+<p>⚠️ <strong>Quoted reply vs Anchored comment:</strong> a quoted reply is tied to a <strong>message</strong>. An anchored comment is tied to a <strong>screen or control</strong> in the design.</p>
+</blockquote>
+<blockquote>
+<p>⚠️ <strong>Pinned summary vs Anchored comment:</strong> a pinned summary keeps a <strong>team decision</strong> easy to find. An anchored comment keeps <strong>feedback on one exact place</strong> in the prototype.</p>
+</blockquote>
+<blockquote>
+<p>⚠️ <strong>Synchronous vs Asynchronous:</strong> <strong>syn</strong> = <strong>same time</strong> (live chat, calls). <strong>A</strong>synchronous = <strong>not</strong> at the same time (email, posts).</p>
+</blockquote>
+<hr>
+<h2>7. Applying the Concepts to a Team Prototype</h2>
+<p>The guide gives three moves:</p>
+<table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A short message sounds <strong>ambiguous</strong> (e.g. &quot;Okay&quot;)</td>
+<td><strong>Ask the sender to clarify</strong> what they <strong>agree with</strong> or what <strong>concerns</strong> they have</td>
+</tr>
+<tr>
+<td>A change is <strong>disputed</strong>, or there are <strong>multiple file versions</strong></td>
+<td>Use a <strong>brief live discussion</strong> to <strong>settle the change</strong> and <strong>confirm which file version</strong> the team will use</td>
+</tr>
+<tr>
+<td>Some teammates were <strong>absent</strong></td>
+<td>Share a <strong>written decision</strong> with the <strong>current version, affected screen or control, required revision, owner, and deadline</strong> so they can act</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>🔑 <strong>The 5 parts of a written decision:</strong> <strong>V</strong>ersion · <strong>S</strong>creen/control · <strong>R</strong>evision · <strong>O</strong>wner · <strong>D</strong>eadline.<br><strong>Memory trick (added):</strong> <strong>V</strong>ery <strong>S</strong>mart <strong>R</strong>eviewers <strong>O</strong>wn <strong>D</strong>eadlines.</p>
+</blockquote>
+<blockquote>
+<p><strong>Example of an explicit confirmation question (practice Q7):</strong> &quot;Do you approve this change, or should we revise it first?&quot;</p>
+</blockquote>
+<blockquote>
+<p>⚠️ &quot;Okay&quot; is <strong>not</strong> approval. Never <strong>assume</strong> a decision. Ask for <strong>explicit confirmation</strong>.</p>
+</blockquote>
+<hr>
+<h2>8. Writing the Two Short Essays</h2>
+<blockquote>
+<p>The guide says <strong>&quot;Answer in your own words.&quot;</strong> Write <strong>one short paragraph</strong> per essay. Clear and specific beats long.</p>
+</blockquote>
+<h3>Essay Type 1: Usability Scenario (the two gulfs)</h3>
+<p><strong>Checklist from the guide:</strong></p>
+<ol>
+<li><strong>Name each gulf</strong> (execution AND evaluation).</li>
+<li><strong>Connect</strong> each one to the problem <strong>before</strong> (execution) or <strong>after</strong> (evaluation) the action.</li>
+<li>Propose <strong>one specific change</strong> for each.</li>
+<li><strong>Explain how</strong> each change helps.</li>
+</ol>
+<p><strong>Fill-in template</strong></p>
+<blockquote>
+<p>The <strong>[unclear label / hidden control]</strong> creates a <strong>gulf of execution</strong> because, <strong>before</strong> acting, users cannot tell <strong>[which action does what they want]</strong>. Change it to <strong>[specific new label / visible control]</strong> so users can <strong>[predict the result before they click]</strong>. The <strong>[missing / vague feedback]</strong> creates a <strong>gulf of evaluation</strong> because, <strong>after</strong> acting, users cannot tell <strong>[whether it worked]</strong>. Show <strong>[specific message with details]</strong> so users can <strong>[verify the outcome matches their goal]</strong>.</p>
+</blockquote>
+<p><strong>📌 Sample essay (guide, practice Q9):</strong></p>
+<blockquote>
+<p>The vague &quot;Next&quot; label creates a gulf of execution because students cannot predict which action will finalize their reservation. Rename the button &quot;Confirm Topic Reservation&quot; so its effect is clear before they click. The dashboard creates a gulf of evaluation because students cannot tell whether the reservation succeeded. Show &quot;Topic reserved&quot; with the topic name after confirmation so students can verify the result.</p>
+</blockquote>
+<p><strong>Another sample (added):</strong> <em>A library app has an unlabeled arrow icon to renew a book. After tapping it, the screen does not change.</em></p>
+<blockquote>
+<p>The unlabeled arrow icon creates a gulf of execution because users cannot tell which control renews their book before they act. Replace it with a button labeled &quot;Renew Book&quot; so the action is clear. The unchanged screen creates a gulf of evaluation because users cannot tell whether the renewal worked. Show &quot;Renewed. New due date: March 14&quot; so users can check that the result matches their goal.</p>
+</blockquote>
+<blockquote>
+<p>⚠️ Common mistakes: naming only <strong>one</strong> gulf; vague fixes like &quot;make it better&quot; or &quot;improve the UI&quot;; forgetting to say <strong>how</strong> the fix helps.</p>
+</blockquote>
+<h3>Essay Type 2: Team Revision Scenario</h3>
+<p><strong>Checklist from the guide:</strong></p>
+<ol>
+<li>Explain <strong>what the live meeting should settle</strong> and <strong>why</strong>.</li>
+<li>Include a <strong>short follow-up message</strong> with <strong>version, screen, revision, owner, deadline</strong>.</li>
+<li><strong>Name the feature</strong> that ties feedback to the exact place being revised (<strong>anchored comment</strong>).</li>
+</ol>
+<p><strong>Fill-in template</strong></p>
+<blockquote>
+<p>I would use a short live meeting to <strong>[compare the copies / settle the disputed change]</strong> and agree on <strong>one working version and one revision</strong>, so <strong>[everyone edits the same file]</strong>. My follow-up would say: &quot;Please use <strong>[Project] v[N]</strong>. On the <strong>[Screen name]</strong> screen, <strong>[specific revision]</strong>. <strong>[Owner]</strong> will make the revision by <strong>[day, time]</strong>.&quot; I would <strong>anchor a comment</strong> to <strong>[the exact control]</strong> in <strong>v[N]</strong> so <strong>[the absent teammate]</strong> can find it.</p>
+</blockquote>
+<p><strong>📌 Sample essay (guide, practice Q10):</strong></p>
+<blockquote>
+<p>I would use the meeting to compare the two copies and agree on one working version and one revision so everyone edits the same file. My follow-up would say, &quot;Please use Campus Map v3. On the Building Details screen, move the Accessible Entrance button above the map. Sam will make the revision by Friday at 5 p.m.&quot; I would anchor a comment to the Accessible Entrance button in v3 so the teammate who missed the meeting can find it.</p>
+</blockquote>
+<p><strong>Another sample (added):</strong> <em>Two teammates disagree about the color of the Pay button in a canteen ordering prototype. One teammate was absent.</em></p>
+<blockquote>
+<p>I would use a short live meeting to settle the disputed color and confirm that everyone works on the same file, because chatting back and forth could leave two versions again. My follow-up would say, &quot;Please use Canteen App v2. On the Checkout screen, change the Pay button to dark green. Mia will make the revision by Wednesday at 3 p.m.&quot; I would anchor a comment to the Pay button in v2 so the absent teammate sees exactly where the change applies.</p>
+</blockquote>
+<blockquote>
+<p>⚠️ Check your follow-up message has <strong>all five</strong>: version · screen · revision · owner · deadline. Missing even one (usually the <strong>deadline</strong> or <strong>owner</strong>) loses points.</p>
+</blockquote>
+<hr>
+<h2>9. Practice Questions with Model Answers (📌 from the guide)</h2>
+<blockquote>
+<p>📌 These are the guide&#39;s own practice questions. Expect the exam to look like these.</p>
+</blockquote>
+<p><strong>1. A user expects a star icon to bookmark a page. Which HCI concept describes this expectation?</strong></p>
+<blockquote>
+<p><strong>Mental model.</strong> The user has an expectation (belief) about what the star does.</p>
+</blockquote>
+<p><strong>2. A student must remember an access code shown two screens earlier. Which cognitive skill is taxed, and what design change would help?</strong></p>
+<blockquote>
+<p><strong>Memory.</strong> Carry the access code forward and <strong>display it where it is needed</strong>, so the student doesn&#39;t have to remember it.</p>
+</blockquote>
+<p><strong>3. A student can locate a library book by scanning its barcode or typing its title. Identify a goal, an operator, the two methods, and a selection rule.</strong></p>
+<blockquote>
+<p><strong>Goal:</strong> locate the book. <strong>Operator:</strong> type a character. <strong>Methods:</strong> scan the barcode, or search by title. <strong>Selection rule:</strong> scan if the barcode is available; otherwise, search by title.</p>
+</blockquote>
+<p><strong>4. A routine method uses M + P + 2K + R. Another uses M + H + 3K with no wait. Use M = 1.0 s, P = 0.7 s, K = 0.2 s, H = 0.3 s, R = 0.4 s. Which method is faster and by how much?</strong></p>
+<blockquote>
+<p>First = 1.0 + 0.7 + 2(0.2) + 0.4 = <strong>2.5 s</strong>. Second = 1.0 + 0.3 + 3(0.2) = <strong>1.9 s</strong>. 2.5 − 1.9 = 0.6. The <strong>second method is faster by 0.6 s</strong>.</p>
+</blockquote>
+<p><strong>5. Target A is 144 px away and 48 px wide. Target B is 100 px away and 20 px wide. Which is predicted to be faster under equivalent conditions?</strong></p>
+<blockquote>
+<p>A: 144 ÷ 48 = <strong>3</strong>. B: 100 ÷ 20 = <strong>5</strong>. A has the smaller D/W, so <strong>A is predicted to be faster</strong>.</p>
+</blockquote>
+<p><strong>6. To book an adviser, students choose a date and time, review the details, and confirm. If the time becomes unavailable, they must select another time and review again. Write the HTA plan.</strong></p>
+<blockquote>
+<p>Choose a date and time, then review the details. <strong>If</strong> the selected time becomes unavailable, choose another time and <strong>repeat the review</strong>. <strong>Confirm once</strong> the slot is available and the details are correct.</p>
+</blockquote>
+<p><strong>7. A teammate reads &quot;Okay&quot; in a project chat and assumes a design change was approved. What should the team do to verify the decision?</strong></p>
+<blockquote>
+<p><strong>Ask for explicit confirmation</strong>, such as: &quot;Do you approve this change, or should we revise it first?&quot;</p>
+</blockquote>
+<p><strong>8. What feature would identify a particular icon during a live call? What feature would let a teammate who missed the call find the same icon later?</strong></p>
+<blockquote>
+<p>Use a <strong>shared pointer</strong> during the call. <strong>Anchor a comment</strong> to the exact icon in the <strong>current version</strong> for later reference.</p>
+</blockquote>
+<p><strong>9. (Essay)</strong> &quot;Next&quot; button finalizes a topic reservation; afterward, the dashboard shows no status. → See the <strong>sample essay in Section 8, Type 1</strong>.</p>
+<p><strong>10. (Essay)</strong> Two teammates updated different copies of the campus map prototype; a third missed the discussion. → See the <strong>sample essay in Section 8, Type 2</strong>.</p>
+<hr>
+<h2>10. Links to the Midterm Readings</h2>
+<blockquote>
+<p>The <strong>HCI Reviewer</strong>, <strong>Part 1 (Design and the Software Process)</strong>, and <strong>Part 2 (HCI in the Software Process)</strong> are already covered in full in the <strong>HCI101 Midterm</strong> reviewer (Sections 3 and 4). They don&#39;t teach the finals concepts directly. The links below are study aids <strong>(added)</strong>.</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>Finals concept</th>
+<th>Where it connects in the midterm</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Perception, attention, memory</td>
+<td>Golden rule: <strong>understand people</strong> (Part 1). Human factors and the <strong>cognitive paradigm</strong> (Midterm §1–2)</td>
+</tr>
+<tr>
+<td>Mental model</td>
+<td><strong>System image</strong>: good design makes the <strong>user&#39;s model</strong> match the <strong>designer&#39;s model</strong> (Midterm §2)</td>
+</tr>
+<tr>
+<td>Memory fix (show the code again)</td>
+<td>Shneiderman rule 8: <strong>reduce short-term memory load</strong> (Midterm §5)</td>
+</tr>
+<tr>
+<td>Gulf of execution</td>
+<td><strong>Signifiers</strong>, clear labels, <strong>visible</strong> controls, <strong>mapping</strong> (Midterm §2)</td>
+</tr>
+<tr>
+<td>Gulf of evaluation</td>
+<td><strong>Feedback</strong> principle and <strong>observability</strong> (Midterm §2, §5)</td>
+</tr>
+<tr>
+<td>GOMS / KLM</td>
+<td><strong>Model-based evaluation</strong> using GOMS (Midterm §7). KLM measures <strong>time</strong>, which fits ISO 9241 <strong>efficiency</strong> (Part 2)</td>
+</tr>
+<tr>
+<td>HTA</td>
+<td>Requirements can be written as <strong>task analysis</strong> (Part 2, requirements specification)</td>
+</tr>
+<tr>
+<td>Team prototype, revising and testing</td>
+<td><strong>Prototyping and iteration</strong>: create → test → find problems → revise → test again (Part 1, Part 2)</td>
+</tr>
+<tr>
+<td>Written decision, pinned summary</td>
+<td>Similar purpose to <strong>design rationale</strong>: recording <strong>why</strong> a decision was made so others can understand it later (Part 2)</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>11. Easy to Confuse</h2>
+<table>
+<thead>
+<tr>
+<th>Pair</th>
+<th>How to tell them apart</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Mental model vs Perception</td>
+<td><strong>Believes / expects</strong> how it works vs <strong>notices / recognizes</strong> what is shown</td>
+</tr>
+<tr>
+<td>Attention vs Perception</td>
+<td><strong>Focusing</strong> on the relevant thing among many vs <strong>noticing</strong> it at all</td>
+</tr>
+<tr>
+<td>Learning vs Reasoning</td>
+<td>Skill built <strong>over time</strong> vs a <strong>conclusion</strong> drawn now from available info</td>
+</tr>
+<tr>
+<td>Gulf of execution vs Gulf of evaluation</td>
+<td><strong>Before</strong>: what action do I take? vs <strong>After</strong>: what happened, did it meet my goal?</td>
+</tr>
+<tr>
+<td>Fix for execution vs Fix for evaluation</td>
+<td><strong>Clear labels, visible controls</strong> vs <strong>specific feedback</strong></td>
+</tr>
+<tr>
+<td>Perceive vs Interpret vs Evaluate</td>
+<td><strong>Notice</strong> &quot;Upload complete&quot; vs <strong>understand</strong> the file arrived vs <strong>check</strong> it met the goal</td>
+</tr>
+<tr>
+<td>Form an intention vs Specify the action</td>
+<td><strong>Decide what</strong> to do vs <strong>plan the exact steps</strong></td>
+</tr>
+<tr>
+<td>GOMS Operator vs Method</td>
+<td><strong>One basic action</strong> (a click) vs a <strong>sequence</strong> of operators</td>
+</tr>
+<tr>
+<td>GOMS Method vs Selection rule</td>
+<td>A <strong>way</strong> to do the task vs the <strong>condition</strong> for choosing a way</td>
+</tr>
+<tr>
+<td>GOMS selection rule vs HTA plan</td>
+<td>Picks <strong>which method</strong> vs gives <strong>order, conditions, repeats</strong> of subgoals</td>
+</tr>
+<tr>
+<td>KLM P vs H</td>
+<td><strong>Pointing</strong> the cursor at a target vs moving the <strong>hand</strong> between devices</td>
+</tr>
+<tr>
+<td>KLM M vs R</td>
+<td>The <strong>user</strong> thinking vs the <strong>system</strong> making the user wait</td>
+</tr>
+<tr>
+<td>2K vs K</td>
+<td><strong>Two</strong> keystrokes (2 × 0.2) vs one keystroke</td>
+</tr>
+<tr>
+<td>Fitts: bigger D/W vs smaller D/W</td>
+<td><strong>Slower</strong> vs <strong>faster</strong></td>
+</tr>
+<tr>
+<td>Fitts: D alone vs D/W</td>
+<td>Only valid when W is the <strong>same</strong> vs use when <strong>both change</strong></td>
+</tr>
+<tr>
+<td>Synchronous vs Asynchronous</td>
+<td><strong>Same time</strong> (live chat) vs <strong>different schedules</strong> (email, posts)</td>
+</tr>
+<tr>
+<td>Face-to-face vs Synchronous text</td>
+<td><strong>Speech + gestures + facial cues</strong> vs <strong>live typed</strong> chat</td>
+</tr>
+<tr>
+<td>Quoted reply vs Anchored comment</td>
+<td>Tied to a <strong>message</strong> vs tied to a <strong>screen/control</strong></td>
+</tr>
+<tr>
+<td>Pinned summary vs Anchored comment</td>
+<td><strong>Team decision</strong> easy to find vs <strong>feedback</strong> on an exact spot</td>
+</tr>
+<tr>
+<td>Shared pointer vs Anchored comment</td>
+<td><strong>During</strong> a live call vs found <strong>later</strong></td>
+</tr>
+<tr>
+<td>Guided practice vs Help guide</td>
+<td><strong>Learn</strong> the feature now with help vs <strong>later use</strong> on your own</td>
+</tr>
+<tr>
+<td>&quot;Okay&quot; vs Approval</td>
+<td><strong>Ambiguous</strong> vs <strong>explicit confirmation</strong></td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Quick Check</h2>
+<div class="quiz" data-quiz><script type="application/json" class="quiz-data">[{"q":"A student expects a cart icon to open a list of the items they chose. Which concept is this?","c":"Mental model","w":["Perception","Attention","Selection rule"],"e":"A mental model is what the user believes about how the system works."},{"q":"A user expects a star icon to bookmark a page. Which HCI concept describes this expectation?","c":"Mental model","w":["Memory","Gulf of evaluation","Reasoning"],"e":"Practice Q1. The user has an expectation about what the star does."},{"q":"A red \"Payment failed\" warning is lost among several promo messages, and the user misses it. Which cognitive skill is involved?","c":"Attention","w":["Memory","Learning","Mental model"],"e":"Attention = focusing on relevant information, like a warning among several messages."},{"q":"A user sees a magnifying glass icon and recognizes it. Which concept is this?","c":"Perception","w":["Attention","Memory","Reasoning"],"e":"Perception = noticing or recognizing what is displayed."},{"q":"A student must remember an access code shown two screens earlier. Which cognitive skill is taxed?","c":"Memory","w":["Perception","Attention","Learning"],"e":"Practice Q2. Keeping or retrieving information is memory."},{"q":"What design change best reduces the memory demand in the access-code scenario?","c":"Display the code again where it is needed","w":["Add a timer so the user types faster","Make the code longer and more secure","Show a warning telling users to memorize the code"],"e":"Carry the code forward so the user doesn't have to recall it."},{"q":"After using the class portal for a month, a student finds the Submit button without searching. Which concept is this?","c":"Learning","w":["Reasoning","Perception","Mental model"],"e":"Learning builds skill through experience."},{"q":"The Submit button is grayed out, so a user concludes a required field must still be empty. Which concept is this?","c":"Reasoning","w":["Learning","Attention","Memory"],"e":"Reasoning uses available information to draw a conclusion or decide what to do."},{"q":"Which is the guide's definition of a mental model?","c":"What the user believes about how the system works","w":["Noticing or recognizing what is displayed","Focusing on relevant information","A sequence of operators"],"e":"Look for the words expects, believes, or assumes."},{"q":"Which definition matches perception?","c":"Noticing or recognizing what is displayed","w":["Keeping or retrieving information","Building skill through experience","Using information to decide what to do"],"e":"Keeping/retrieving = memory; skill over time = learning; deciding = reasoning."},{"q":"A user believes deleting an email removes it forever, but the app moves it to a Trash folder. The mismatch is in the user's:","c":"Mental model","w":["Attention","Gulf of execution","Operator"],"e":"The user's belief about how the system works doesn't match the system."},{"q":"What is the FIRST stage of Norman's action cycle?","c":"Form a goal","w":["Form an intention","Specify the action","Perceive the system state"],"e":"Goal → intention → specify → execute → perceive → interpret → evaluate."},{"q":"What is the LAST stage of Norman's action cycle?","c":"Evaluate the outcome against the goal","w":["Interpret the state","Perceive the system state","Execute the action"],"e":"The cycle ends by comparing the outcome to the original goal."},{"q":"Which stage comes right after \"execute the action\"?","c":"Perceive the system state","w":["Interpret the state","Specify the action","Evaluate the outcome against the goal"],"e":"After acting, the user first notices what the system shows."},{"q":"Which stage comes between \"form an intention\" and \"execute the action\"?","c":"Specify the action","w":["Perceive the system state","Form a goal","Interpret the state"],"e":"Intention → specify the action → execute the action."},{"q":"Which is the correct order of Norman's 7 stages?","c":"Goal, intention, specify, execute, perceive, interpret, evaluate","w":["Goal, specify, intention, execute, interpret, perceive, evaluate","Intention, goal, execute, specify, perceive, evaluate, interpret","Goal, intention, execute, specify, perceive, evaluate, interpret"],"e":"Memory trick: Good Ideas Start Easy, Please Interpret Everything."},{"q":"After uploading a report, the user notices the message \"Upload complete.\" Which stage is this?","c":"Perceive the system state","w":["Interpret the state","Evaluate the outcome against the goal","Execute the action"],"e":"Noticing the message is perception."},{"q":"The user understands from \"Upload complete\" that the file reached the system. Which stage is this?","c":"Interpret the state","w":["Perceive the system state","Evaluate the outcome against the goal","Specify the action"],"e":"Understanding what the message means is interpretation."},{"q":"The user then checks whether the assignment itself was actually submitted. Which stage is this?","c":"Evaluate the outcome against the goal","w":["Interpret the state","Perceive the system state","Form an intention"],"e":"The guide's order: perception, interpretation, then evaluation."},{"q":"Which question describes the gulf of execution?","c":"Can users figure out what action to take?","w":["Can users tell what happened?","Can users remember the code?","Can users select a target quickly?"],"e":"Execution = before/during the action."},{"q":"Which question describes the gulf of evaluation?","c":"Can users tell what happened and whether it met their goal?","w":["Can users figure out what action to take?","Can users find the control on screen?","Can users type faster with a shortcut?"],"e":"Evaluation = after the action."},{"q":"A class portal uses a button labeled \"Next\" to finalize a topic reservation. Students can't predict which button finalizes it. Which gulf is this?","c":"Gulf of execution","w":["Gulf of evaluation","Formality gap","Memory gap"],"e":"The problem is before the action: what should I click?"},{"q":"After clicking, students see the dashboard with no status message. Which gulf is this?","c":"Gulf of evaluation","w":["Gulf of execution","Selection rule","Attention gap"],"e":"The problem is after the action: did it work?"},{"q":"Which change best narrows the gulf of execution in the \"Next\" button scenario?","c":"Rename the button \"Confirm Topic Reservation\"","w":["Show \"Topic reserved\" after confirming","Add a loading animation","Email the student a week later"],"e":"Clear labels help users choose the intended action. Showing \"Topic reserved\" fixes evaluation instead."},{"q":"Which change best narrows the gulf of evaluation in the same scenario?","c":"Show \"Topic reserved\" with the topic name after confirmation","w":["Rename the button \"Confirm Topic Reservation\"","Make the button larger","Move the button closer to the cursor"],"e":"Specific feedback helps users interpret the outcome."},{"q":"A user clicks Save, nothing visible changes, and they click it five more times. Which gulf is wide?","c":"Gulf of evaluation","w":["Gulf of execution","Gulf of memory","Gulf of attention"],"e":"They can't tell what happened after acting."},{"q":"The \"Change password\" option is hidden inside an unlabeled menu, so users don't know how to start. Which gulf is wide?","c":"Gulf of execution","w":["Gulf of evaluation","Asynchronous gap","Formality gap"],"e":"Visible, labeled controls help users figure out what action to take."},{"q":"According to the guide, what generally helps with the gulf of execution?","c":"Clear labels and visible controls","w":["Specific feedback after the action","A pinned summary","A shorter D/W ratio"],"e":"Feedback is the fix for the gulf of evaluation."},{"q":"To test outcome feedback, what should you ask users?","c":"What happened after acting, and which on-screen evidence supports their answer","w":["How fast they can type their name","Which color they like best","Whether they read the user manual"],"e":"If users can't point to on-screen evidence, the feedback is weak."},{"q":"In GOMS, what are \"operators\"?","c":"Basic actions such as clicks or keystrokes","w":["Sequences of actions","Conditions for choosing a method","What the user wants to achieve"],"e":"Operator = one basic action."},{"q":"In GOMS, what are \"methods\"?","c":"Sequences of operators","w":["Basic actions such as clicks","Conditions for choosing between options","Smaller subgoals with a plan"],"e":"A method is a whole way of doing the task."},{"q":"In GOMS, what are \"selection rules\"?","c":"Conditions for choosing methods","w":["Sequences of operators","Basic keystrokes","The order of Norman's stages"],"e":"Usually an if/otherwise sentence."},{"q":"What does GOMS stand for?","c":"Goals, Operators, Methods, Selection rules","w":["Goals, Options, Measures, Systems","Gulfs, Operators, Models, Selection rules","Goals, Outcomes, Methods, Standards"],"e":"G-O-M-S."},{"q":"\"Search by record number when it is known. Otherwise, browse by year.\" In GOMS, this sentence is a:","c":"Selection rule","w":["Method","Operator","Goal"],"e":"It is the condition for choosing between the two methods."},{"q":"In the find-a-record example, \"search by record number\" and \"browse by year\" are:","c":"Methods","w":["Operators","Selection rules","Goals"],"e":"They are two different sequences of operators."},{"q":"A student can locate a library book by scanning its barcode or typing its title. In GOMS, \"type a character\" is:","c":"An operator","w":["A method","A selection rule","A goal"],"e":"Practice Q3. One keystroke is a basic action."},{"q":"In the library book example, what is the selection rule?","c":"Scan if the barcode is available; otherwise, search by title","w":["Locate the book","Type a character","Scan the barcode and search by title"],"e":"The rule chooses between the two methods."},{"q":"In the library book example, what is the goal?","c":"Locate the book","w":["Scan the barcode","Type the title","Press Enter"],"e":"The goal is what the user wants to achieve."},{"q":"Hierarchical Task Analysis (HTA) breaks a goal into:","c":"Smaller subgoals","w":["Operators and keystroke times","Distance and width","Synchronous and asynchronous messages"],"e":"A plan then says how the subgoals are done."},{"q":"In HTA, what does a plan state?","c":"Which steps happen, in what order, and under what conditions","w":["How long each keystroke takes","Which method a user prefers","Who owns the revision and the deadline"],"e":"Plans cover order, conditions, and repeats."},{"q":"\"If no slot fits, choose another date and review again.\" In HTA, this sentence is part of the:","c":"Plan","w":["Operator","Selection rule","Method time"],"e":"It states a condition and a repeat."},{"q":"To book an adviser, the selected time becomes unavailable. What should the HTA plan say?","c":"Choose another time and repeat the review","w":["Confirm the booking anyway","Cancel the whole task","Skip the review and confirm"],"e":"Practice Q6. Confirm only once the slot is available and details are correct."},{"q":"In the reserve-a-room HTA, when does the user confirm?","c":"Once a suitable slot is selected","w":["Before selecting a date","Right after selecting any date","Before reviewing the slots"],"e":"Select date → review slots → (repeat if none fit) → confirm."},{"q":"Which task model uses a \"plan\" to describe the order and conditions of subgoals?","c":"Hierarchical Task Analysis","w":["GOMS","Keystroke-Level Model","Fitts's law"],"e":"GOMS uses selection rules to choose methods instead."},{"q":"What does the Keystroke-Level Model estimate?","c":"How long a practiced user takes to perform a routine task","w":["How many errors a new user makes","How satisfied users feel","Which target is wider"],"e":"KLM predicts time for skilled, routine work."},{"q":"How do you compute a KLM time?","c":"Multiply each operator's time by its count and add","w":["Add each operator's time once, ignoring counts","Divide distance by width","Multiply all the operator times together"],"e":"2K means 2 × K."},{"q":"In KLM, what does K stand for?","c":"Keystroke or button press","w":["Keyboard homing","Knowledge","Key mental step"],"e":"A mouse click is also a button press (K)."},{"q":"In KLM, what does P stand for?","c":"Pointing to a target","w":["Pressing a key","Planning the action","Pausing for the system"],"e":"P = moving the pointer onto a target."},{"q":"In KLM, what does H stand for?","c":"Moving the hand between input devices","w":["Holding a button down","Help lookup time","Hovering over a target"],"e":"Example: hand from mouse to keyboard."},{"q":"In KLM, what does M stand for?","c":"Mental preparation","w":["Mouse movement","Method selection","Memory retrieval from another screen"],"e":"M = the user getting ready to act."},{"q":"In KLM, what does R stand for?","c":"System response time when the user must wait","w":["Reading time","Reasoning","Repeating a keystroke"],"e":"Include R only when the user must wait."},{"q":"A user moves their hand from the mouse to the keyboard to start typing. Which KLM operator is this?","c":"H","w":["P","K","M"],"e":"H = homing between input devices."},{"q":"A user pauses to decide which menu to open. Which KLM operator is this?","c":"M","w":["R","P","H"],"e":"M is the user thinking. R is the system making the user wait."},{"q":"A user waits for a page to finish loading before clicking again. Which KLM operator is this?","c":"R","w":["M","H","K"],"e":"R = system response time when the user must wait."},{"q":"Using M = 1.2 s, P = 0.8 s, K = 0.2 s, R = 0.3 s, what is M + P + 2K + R?","c":"2.7 s","w":["2.5 s","2.9 s","3.1 s"],"e":"1.2 + 0.8 + 2(0.2) + 0.3 = 1.2 + 0.8 + 0.4 + 0.3 = 2.7 s."},{"q":"Using M = 1.2 s, H = 0.4 s, K = 0.2 s, what is M + H + 2K?","c":"2.0 s","w":["1.8 s","2.2 s","1.6 s"],"e":"1.2 + 0.4 + 2(0.2) = 1.2 + 0.4 + 0.4 = 2.0 s."},{"q":"Method A (M + P + 2K + R) takes 2.7 s and Method B (M + H + 2K) takes 2.0 s. Which is faster, and by how much?","c":"Method B, by 0.7 s","w":["Method A, by 0.7 s","Method B, by 0.5 s","They take the same time"],"e":"2.7 − 2.0 = 0.7 s."},{"q":"Using M = 1.0 s, P = 0.7 s, K = 0.2 s, R = 0.4 s, what is M + P + 2K + R?","c":"2.5 s","w":["2.3 s","2.1 s","2.7 s"],"e":"1.0 + 0.7 + 2(0.2) + 0.4 = 1.0 + 0.7 + 0.4 + 0.4 = 2.5 s."},{"q":"Using M = 1.0 s, H = 0.3 s, K = 0.2 s, what is M + H + 3K (no wait)?","c":"1.9 s","w":["1.5 s","2.3 s","1.7 s"],"e":"1.0 + 0.3 + 3(0.2) = 1.0 + 0.3 + 0.6 = 1.9 s. No wait means no R."},{"q":"Practice Q4: M + P + 2K + R = 2.5 s and M + H + 3K = 1.9 s. Which is faster, and by how much?","c":"The second method, by 0.6 s","w":["The first method, by 0.6 s","The second method, by 0.4 s","The second method, by 1.0 s"],"e":"2.5 − 1.9 = 0.6 s."},{"q":"Using M = 1.2 s and K = 0.2 s, how long does M + 4K (typing a 4-digit PIN) take?","c":"2.0 s","w":["1.4 s","2.4 s","1.8 s"],"e":"1.2 + 4(0.2) = 1.2 + 0.8 = 2.0 s."},{"q":"Using M = 1.2 s, P = 0.8 s, K = 0.2 s, how long does 2M + 3P + 3K take?","c":"5.4 s","w":["2.2 s","4.6 s","6.0 s"],"e":"2(1.2) + 3(0.8) + 3(0.2) = 2.4 + 2.4 + 0.6 = 5.4 s."},{"q":"Using H = 0.4 s, M = 1.2 s, P = 0.8 s, K = 0.2 s, R = 0.3 s, what is H + M + P + K + R?","c":"2.9 s","w":["2.5 s","3.3 s","2.6 s"],"e":"0.4 + 1.2 + 0.8 + 0.2 + 0.3 = 2.9 s."},{"q":"Clicking a button takes M + P + K. A keyboard shortcut takes M + 3K. With M = 1.2 s, P = 0.8 s, K = 0.2 s, which is faster and by how much?","c":"The shortcut, by 0.4 s","w":["The button, by 0.4 s","The shortcut, by 0.6 s","They take the same time"],"e":"Button = 1.2 + 0.8 + 0.2 = 2.2 s. Shortcut = 1.2 + 0.6 = 1.8 s. 2.2 − 1.8 = 0.4 s."},{"q":"A student computed M + P + 2K + R as 1.2 + 0.8 + 0.2 + 0.3 = 2.5 s. What mistake did they make?","c":"They did not multiply K by its count of 2","w":["They should have left out M","They should have divided by the number of operators","They added R when there was no wait"],"e":"2K = 2 × 0.2 = 0.4, so the correct total is 2.7 s."},{"q":"According to Fitts's law, holding other conditions constant, which targets are generally faster to select?","c":"Closer targets, or targets with a larger selectable width in the direction of movement","w":["Farther targets with smaller width","Targets with brighter colors","Targets that need more keystrokes"],"e":"Smaller distance or bigger width = faster."},{"q":"When both distance and width change, what should you compare under Fitts's law?","c":"Distance divided by width (D/W)","w":["Width divided by distance, choosing the smaller","Distance alone","Width alone"],"e":"Compare D/W under equivalent conditions."},{"q":"Under Fitts's law, a smaller D/W means the target is predicted to be:","c":"Faster to select","w":["Slower to select","Harder to see","Exactly the same speed"],"e":"Smaller D/W = predicted faster."},{"q":"Button A has D = 150 px and W = 50 px. What is its D/W?","c":"3","w":["4","2","5"],"e":"150 ÷ 50 = 3."},{"q":"Button A: D = 150 px, W = 50 px. Button B: D = 100 px, W = 25 px. Which is predicted to be faster?","c":"Button A","w":["Button B","They are equal","Can't tell without color"],"e":"A = 150 ÷ 50 = 3. B = 100 ÷ 25 = 4. Smaller D/W wins."},{"q":"Target A is 144 px away and 48 px wide. Target B is 100 px away and 20 px wide. What is B's D/W?","c":"5","w":["3","4","6"],"e":"100 ÷ 20 = 5."},{"q":"Target A: 144 px away, 48 px wide. Target B: 100 px away, 20 px wide. Which is predicted to be faster?","c":"Target A","w":["Target B","They are equal","Target B, because it is closer"],"e":"Practice Q5. A = 144 ÷ 48 = 3, B = 100 ÷ 20 = 5."},{"q":"Target A: D = 240 px, W = 60 px. Target B: D = 90 px, W = 15 px. Which is predicted to be faster?","c":"Target A, even though it is farther","w":["Target B, because it is closer","They are equal","Neither, because widths differ"],"e":"A = 240 ÷ 60 = 4. B = 90 ÷ 15 = 6. Never compare D alone when W changes."},{"q":"Target A: D = 180 px, W = 30 px. Target B: D = 160 px, W = 40 px. Which is predicted to be faster?","c":"Target B","w":["Target A","They are equal","Can't be compared"],"e":"A = 180 ÷ 30 = 6. B = 160 ÷ 40 = 4."},{"q":"A button is 160 px away. Its width is increased from 20 px to 40 px. What happens to D/W?","c":"It drops from 8 to 4, so the button is predicted to be faster to select","w":["It rises from 4 to 8, so it is slower","It stays at 8","It drops from 8 to 2"],"e":"160 ÷ 20 = 8; 160 ÷ 40 = 4."},{"q":"In Fitts's law, the target's width that matters is the width:","c":"In the direction of movement","w":["Of the whole screen","Of the text label only","Perpendicular to the movement"],"e":"The guide says \"larger selectable width in the direction of movement.\""},{"q":"Teammates work on different schedules and need time to reply. Which communication fits best?","c":"Asynchronous communication (email or discussion posts)","w":["Synchronous text","Face-to-face discussion","Shared pointer"],"e":"Asynchronous = not at the same time."},{"q":"All teammates are online at the same time and need quick responses. Which communication fits best?","c":"Synchronous text (live chat)","w":["Asynchronous email","Pinned summary","Help guide"],"e":"Synchronous = same time."},{"q":"Which communication allows immediate clarification using speech, pointing, gestures, and facial expressions?","c":"Face-to-face discussion","w":["Synchronous text","Asynchronous communication","Quoted reply"],"e":"Only face-to-face carries all those cues."},{"q":"In a busy group chat, Ana wants her \"Yes\" to clearly answer one specific earlier message. Which feature should she use?","c":"Quoted reply","w":["Pinned summary","Anchored comment","Shared pointer"],"e":"A quoted reply links a reply to the specific message it answers."},{"q":"The team agreed on a final decision and wants everyone to find it easily later. Which feature fits?","c":"Pinned summary","w":["Quoted reply","Shared pointer","Guided practice"],"e":"A pinned summary makes an agreed decision easy to find later."},{"q":"During a live call, a teammate wants to show exactly which control she means. Which feature fits?","c":"Shared pointer","w":["Anchored comment","Pinned summary","Asynchronous post"],"e":"Shared pointer = live discussion."},{"q":"Which feature keeps feedback attached to the exact screen or control in the current version?","c":"Anchored comment","w":["Quoted reply","Pinned summary","Synchronous text"],"e":"Anchored = tied to one exact place in the design."},{"q":"A teammate has never used screen sharing. What helps them learn it, and what supports later use?","c":"Guided practice, plus a short help guide","w":["A pinned summary, plus a quoted reply","A shared pointer, plus an anchored comment","Asynchronous email only"],"e":"Guided practice teaches the unfamiliar feature; the help guide supports later use."},{"q":"Teammates coordinate their work toward a shared goal, such as revising and testing a prototype. This is:","c":"Collaboration","w":["Asynchronous communication","Guided practice","A quoted reply"],"e":"Collaboration = working together toward one goal."},{"q":"What feature identifies an icon during a live call, and what lets an absent teammate find the same icon later?","c":"Shared pointer during the call; anchored comment on the icon in the current version","w":["Anchored comment during the call; shared pointer later","Quoted reply during the call; pinned summary later","Face-to-face during the call; email later"],"e":"Practice Q8. Live = shared pointer. Later = anchored comment."},{"q":"A teammate reads \"Okay\" in a project chat and assumes a design change was approved. What should the team do?","c":"Ask for explicit confirmation, e.g. \"Do you approve this change, or should we revise it first?\"","w":["Treat \"Okay\" as final approval","Start revising without telling anyone","Delete the message"],"e":"Practice Q7. Short messages can be ambiguous."},{"q":"Two teammates edited different copies of the prototype and disagree on a change. What does the guide recommend?","c":"A brief live discussion to settle the change and confirm which file version to use","w":["Each keeps editing their own copy","A long asynchronous email thread","A vote by anchored comments only"],"e":"Settle disputes live, then confirm the one working version."},{"q":"Which written decision gives an absent teammate enough information to act?","c":"\"Use Campus Map v3. On Building Details, move the Accessible Entrance button above the map. Sam will do it by Friday 5 p.m.\"","w":["\"Fix the map soon.\"","\"Sam, move the button.\"","\"Use v3. Make it better by Friday.\""],"e":"It has all five: version, screen, revision, owner, deadline."},{"q":"What five things should a written team decision include?","c":"Current version, affected screen or control, required revision, owner, deadline","w":["Goal, operators, methods, selection rules, plan","Distance, width, time, count, total","Goal, intention, action, perception, evaluation"],"e":"Memory trick: Very Smart Reviewers Own Deadlines."},{"q":"In the team revision essay, which feature ties feedback to the exact place being revised?","c":"Anchored comment","w":["Pinned summary","Quoted reply","Synchronous text"],"e":"The guide's sample anchors a comment to the Accessible Entrance button in v3."},{"q":"What must a good usability (gulfs) essay include?","c":"Name each gulf, link it to before or after the action, propose a specific change for each, and explain how each helps","w":["Name one gulf and give a general tip","Only the KLM time of each method","A follow-up message with owner and deadline"],"e":"The owner/deadline message belongs to the team revision essay."},{"q":"In a usability essay, the gulf of execution is connected to the problem that happens:","c":"Before the action","w":["After the action","During system response time only","Only when the user is absent"],"e":"Execution = before; evaluation = after."},{"q":"Showing password rules right beside the password field mainly reduces the load on which cognitive skill?","c":"Memory","w":["Attention","Perception","Learning"],"e":"Same idea as Shneiderman's \"reduce short-term memory load\" from the midterm."},{"q":"In the midterm, GOMS was introduced as which kind of evaluation?","c":"Model-based evaluation","w":["Heuristic evaluation","Think aloud","Field study"],"e":"GOMS estimates skilled performance without users."},{"q":"Good design makes the user's mental model match the designer's model. Through what do they \"talk\"?","c":"The system image","w":["The shared pointer","The pinned summary","The selection rule"],"e":"Midterm link: designer's model → system image → user's model."}]</script></div>
+
+  </div>
+  <div class="note-nav">
+    <a href="Y1S1-CC2-finals.html" class="note-nav-prev">← CC2</a>
+    <a href="Y1S1-GE4-finals.html" class="note-nav-next">GE4 →</a>
+  </div>
+</article>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <p class="footer-copyright">© 2026 DtvKuro, Tarub Corp.</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/dtvkuroo/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="https://github.com/DtvKuro?tab=repositories" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        </a>
+        <a href="https://www.facebook.com/joachimjade.japos" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+</body>
+</html>
