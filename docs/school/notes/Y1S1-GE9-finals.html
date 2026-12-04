@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-mode="school">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'dark');</script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%237c3aed'/><text x='16' y='23' font-family='Arial' font-weight='bold' font-size='20' fill='white' text-anchor='middle'>P</text></svg>">
+  <title>Pronote | GE9 Readings in Philippine History — Finals</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/school.css">
+</head>
+<body data-page-type="note">
+  <div class="progress-bar" id="progressBar"></div>
+  <nav class="nav">
+    <div class="nav-container">
+      <button class="notes-menu-toggle" aria-label="Browse notes" aria-expanded="false"><span></span><span></span><span></span></button>
+      <a href="../index.html" class="nav-logo">Pronote</a>
+      <div class="mode-switch" role="group" aria-label="Switch notes collection"><a href="../../index.html" class="mode-switch-btn" data-mode-target="dev">Dev</a><a href="../../school/index.html" class="mode-switch-btn active" data-mode-target="school">School</a></div>
+      <div class="nav-search" id="navSearch">
+        <input type="text" class="nav-search-input" id="searchInput" placeholder="Search..." aria-label="Search">
+        <button class="nav-search-close" id="searchClose" aria-label="Close search">&times;</button>
+        <div class="search-nav-panel" id="searchNavPanel" style="display:none">
+          <span id="searchMatchInfo"></span>
+          <button class="search-nav-btn" id="searchPrevBtn" aria-label="Previous match">&uarr;</button>
+          <button class="search-nav-btn" id="searchNextBtn" aria-label="Next match">&darr;</button>
+        </div>
+      </div>
+      <button class="nav-search-toggle" id="searchToggle" aria-label="Search" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+      <a href="../../cysql/index.html" class="nav-cysql" title="CySQL Playground" target="_blank">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"/></svg>
+        <span>CySQL</span>
+      </a>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="notes-menu-overlay"></div>
+  <aside class="notes-menu">
+    <div class="notes-menu-header">
+      <h3>All Notes</h3>
+      <button class="notes-menu-close" aria-label="Close menu">&times;</button>
+    </div>
+    <div class="notes-menu-body">
+      <a href="../../cysql/index.html" class="notes-menu-cysql" target="_blank">CySQL Playground</a>
+      <div class="notes-menu-category">
+  <h4 class="notes-menu-category-title">1st Year · 1st Sem</h4>
+  <ul class="notes-menu-list">
+        <li><a href="Y1S1-CC1-finals.html" class="notes-menu-link"><span class="notes-menu-code">CC1</span> Introduction to Computing</a></li>
+        <li><a href="Y1S1-CC2-finals.html" class="notes-menu-link"><span class="notes-menu-code">CC2</span> Fundamentals of Programming</a></li>
+        <li><a href="Y1S1-HCI101-finals.html" class="notes-menu-link"><span class="notes-menu-code">HCI101</span> Introduction to Human-Computer Interaction</a></li>
+        <li><a href="Y1S1-GE4-finals.html" class="notes-menu-link"><span class="notes-menu-code">GE4</span> Mathematics in the Modern World</a></li>
+        <li><a href="Y1S1-GE5-finals.html" class="notes-menu-link"><span class="notes-menu-code">GE5</span> Purposive Communication</a></li>
+        <li><a href="Y1S1-GE6-finals.html" class="notes-menu-link"><span class="notes-menu-code">GE6</span> Art Appreciation</a></li>
+        <li><a href="Y1S1-GE9-finals.html" class="notes-menu-link active"><span class="notes-menu-code">GE9</span> Readings in Philippine History</a></li>
+        <li><a href="Y1S1-PATHFIT1-midterm.html" class="notes-menu-link"><span class="notes-menu-code">PATHFIT1</span> Physical Activity Towards Health and Fitness 1</a></li>
+  </ul>
+</div>
+
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="skeleton-loader" id="skeletonLoader">
+      <div class="skeleton-bar skeleton-bar--title"></div>
+      <div class="skeleton-bar skeleton-bar--text"></div>
+      <div class="skeleton-bar skeleton-bar--text skeleton-bar--short"></div>
+      <div class="skeleton-bar skeleton-bar--text"></div>
+    </div>
+    <article class="note-page">
+  <div class="note-header">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a>
+      <span class="breadcrumb-sep">&rsaquo;</span>
+      <span>1st Year · 1st Sem</span>
+      <span class="breadcrumb-sep">&rsaquo;</span>
+      <span class="breadcrumb-current">Readings in Philippine History</span>
+    </nav>
+    <div class="note-actions">
+      <button class="note-action-btn" id="shareBtn" aria-label="Copy link" title="Share">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+      </button>
+      <button class="note-action-btn" id="exportPdfBtn" aria-label="Export PDF" title="Export PDF">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      </button>
+    </div>
+  </div>
+  <p class="note-eyebrow"><span class="note-code">GE9</span><span class="note-units">1st Year · 1st Sem</span></p>
+  <h1 class="note-title">Readings in Philippine History</h1>
+  <p class="note-meta">Last updated: December 4, 2026</p>
+  <nav class="term-tabs" aria-label="Exam period"><a href="Y1S1-GE9-midterm.html" class="term-tab">Midterm</a><a href="Y1S1-GE9-finals.html" class="term-tab active" aria-current="page">Finals</a></nav>
+  <div class="note-content">
+    <p><strong>Covers:</strong> Unit 1 (The Katipunan) · Unit 2 (The American Period) · Unit 3 (The Japanese Occupation) · Unit 4 (Martial Law &amp; the Marcos Years) · Unit 5 (The South China Sea) · Unit 6 (Indigenous Peoples)</p>
+<blockquote>
+<p><strong>How to use this:</strong> Every topic has 3 parts: <strong>① what it is (one line) → ② the key facts (who, when, where, why it matters) → ③ a memory hook.</strong> Exam focus items are marked <strong>🎯 (must-know)</strong>. Facts that are not in the teacher&#39;s reviewer are marked <strong>(added)</strong>. If my sources say something different from the teacher&#39;s reviewer, I <strong>follow the teacher</strong> and add a short <strong>📝 Note</strong>. There is one mixed <strong>Practice Quiz</strong> covering all units at the very end.</p>
+</blockquote>
+<p><img src="../images/ge9-finals/timeline.svg" alt="Timeline from the founding of the Katipunan in 1892 to EDSA in 1986, grouped by era"></p>
+<hr>
+<h2>🎯 MUST-KNOW POINTERS (cheat sheet)</h2>
+<p>Read this table first and last. Every row is a likely exam item.</p>
+<table>
+<thead>
+<tr>
+<th>🎯 Pointer</th>
+<th>The one-line answer</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>KKK founder</strong></td>
+<td><strong>Andrés Bonifacio</strong> (the <strong>Supremo</strong>). Founded <strong>July 7, 1892</strong>, <strong>Tondo, Manila</strong>, the day Rizal was exiled to Dapitan</td>
+</tr>
+<tr>
+<td><strong>Battle of Pinaglabanan</strong></td>
+<td><strong>Aug 30, 1896</strong>, <strong>San Juan del Monte</strong>. Bonifacio attacked <strong>El Deposito</strong> (water reservoir + gunpowder store). <strong>First major battle</strong> of the 1896 Revolution. Spain won</td>
+</tr>
+<tr>
+<td><strong>Triumvirate of the Katipunan</strong></td>
+<td>The 3 leaders: <strong>Bonifacio · Ladislao Diwa · Teodoro Plata</strong> (&quot;B-D-P&quot;)</td>
+</tr>
+<tr>
+<td><strong>Pío Valenzuela</strong></td>
+<td>The <strong>doctor</strong> (Polo, Bulacan) who went to <strong>Dapitan in June 1896</strong> to ask <strong>Rizal</strong> if the revolt should start. Rizal: <strong>&quot;not yet&quot;</strong></td>
+</tr>
+<tr>
+<td><strong>Thomasites</strong></td>
+<td>American <strong>teachers</strong> who came on the <strong>USS Thomas</strong> in <strong>Aug 1901</strong> to open <strong>public schools</strong> and teach in <strong>English</strong></td>
+</tr>
+<tr>
+<td><strong>Manuel L. Quezon</strong></td>
+<td><strong>1st President of the Commonwealth</strong> (Nov 15, 1935). <strong>Father of the National Language</strong></td>
+</tr>
+<tr>
+<td><strong>Douglas MacArthur</strong></td>
+<td>US general, <strong>Field Marshal</strong> of the Philippine Army. <strong>&quot;I shall return&quot;</strong> (1942). Returned at <strong>Palo, Leyte, Oct 20, 1944</strong></td>
+</tr>
+<tr>
+<td><strong>Neocolonialism</strong></td>
+<td>A strong country <strong>still controls</strong> a weaker one <strong>indirectly</strong> after independence (Bell Trade Act, <strong>parity rights</strong>, US bases)</td>
+</tr>
+<tr>
+<td><strong>Tydings-McDuffie Act</strong></td>
+<td><strong>1934</strong> Philippine Independence Act: <strong>10-year Commonwealth</strong>, then independence on <strong>July 4, 1946</strong></td>
+</tr>
+<tr>
+<td><strong>Battle of Leyte Gulf</strong></td>
+<td><strong>Oct 23–26, 1944</strong>. <strong>Largest naval battle of WWII</strong>. Japan&#39;s navy crushed. First <strong>kamikaze</strong> attacks</td>
+</tr>
+<tr>
+<td><strong>José P. Laurel</strong></td>
+<td>President of the Japanese-sponsored <strong>Second Republic</strong> (<strong>Oct 14, 1943</strong>), a <strong>&quot;puppet government&quot;</strong></td>
+</tr>
+<tr>
+<td><strong>Battle of Manila</strong></td>
+<td><strong>Feb 3 – Mar 3, 1945</strong>. Manila liberated, but about <strong>100,000 civilians</strong> died; <strong>Intramuros</strong> destroyed</td>
+</tr>
+<tr>
+<td><strong>Greater East Asia Co-Prosperity Sphere</strong></td>
+<td>Japan&#39;s plan: <strong>&quot;Asia for Asians.&quot;</strong> In reality <strong>Japan was the boss</strong> and took Asia&#39;s resources</td>
+</tr>
+<tr>
+<td><strong>KALIBAPI</strong></td>
+<td><em>Kapisanan sa Paglilingkod sa Bagong Pilipinas</em>, <strong>Dec 30, 1942</strong>. The <strong>only legal political party</strong> under Japan. Head: <strong>Benigno Aquino Sr.</strong></td>
+</tr>
+<tr>
+<td><strong>Consequences of Martial Law</strong></td>
+<td><strong>Politics:</strong> Congress closed, media controlled, habeas corpus suspended · <strong>Human rights:</strong> abuses, torture, killings · <strong>Economy:</strong> huge foreign debt · <strong>Corruption:</strong> cronies, ill-gotten wealth</td>
+</tr>
+<tr>
+<td><strong>The 2 dates of PH Independence</strong></td>
+<td><strong>June 12, 1898</strong> = from <strong>Spain</strong> (Aguinaldo, Kawit) · <strong>July 4, 1946</strong> = from the <strong>USA</strong> (Roxas)</td>
+</tr>
+<tr>
+<td><strong>Cronies</strong></td>
+<td><strong>Friends of Marcos</strong> who got monopolies, loans, and contracts (<strong>crony capitalism</strong>)</td>
+</tr>
+<tr>
+<td><strong>IMF &amp; World Bank</strong></td>
+<td><strong>Big international lenders</strong>. Marcos borrowed heavily; the loans had <strong>conditions</strong> → <strong>debt trap</strong></td>
+</tr>
+<tr>
+<td><strong>EEZ</strong></td>
+<td>Sea up to <strong>200 nautical miles</strong> from the coast. The coastal country alone may use its <strong>fish, oil, and gas</strong> (UNCLOS 1982)</td>
+</tr>
+<tr>
+<td><strong>5 countries in the dispute</strong></td>
+<td><strong>China, Vietnam, Philippines, Malaysia, Brunei</strong> (Taiwan also claims)</td>
+</tr>
+<tr>
+<td><strong>9-dash line</strong></td>
+<td><strong>China&#39;s U-shaped line</strong> claiming about <strong>90%</strong> of the sea. The 2016 ruling: <strong>no legal basis</strong></td>
+</tr>
+<tr>
+<td><strong>Tomás Cloma</strong></td>
+<td>Filipino lawyer/businessman who claimed <strong>&quot;Freedomland&quot;</strong> in <strong>1956</strong>. It became the <strong>Kalayaan Island Group</strong> (<strong>PD 1596</strong>, 1978)</td>
+</tr>
+<tr>
+<td><strong>&quot;IPMR&quot;</strong></td>
+<td><strong>Indigenous Peoples Mandatory Representative</strong>: an IP&#39;s <strong>required seat in local councils</strong> (barangay to province). It is an <strong>IPRA</strong> term, not a South China Sea term. See 6.4</td>
+</tr>
+<tr>
+<td><strong>Permanent Court of Arbitration</strong></td>
+<td>Court in <strong>The Hague</strong>. PH filed <strong>Jan 22, 2013</strong>; ruling <strong>July 12, 2016</strong>: <strong>PH won</strong>, China <strong>rejected</strong> it</td>
+</tr>
+<tr>
+<td><strong>4 rights under IPRA</strong></td>
+<td><strong>Ancestral Domains/Lands · Self-Governance &amp; Empowerment · Social Justice &amp; Human Rights · Cultural Integrity</strong> (LAND · SELF-RULE · JUSTICE · CULTURE)</td>
+</tr>
+<tr>
+<td><strong>Mangyan</strong></td>
+<td><strong>Mindoro</strong></td>
+</tr>
+<tr>
+<td><strong>Dumagat / Agta</strong></td>
+<td><strong>Rizal, Aurora</strong></td>
+</tr>
+<tr>
+<td><strong>Aeta</strong></td>
+<td><strong>Tarlac, Zambales, Pampanga</strong></td>
+</tr>
+<tr>
+<td><strong>Ati</strong></td>
+<td><strong>Panay Island</strong></td>
+</tr>
+<tr>
+<td><strong>Tagbanua</strong></td>
+<td><strong>Palawan</strong></td>
+</tr>
+<tr>
+<td><strong>T&#39;boli, B&#39;laan</strong></td>
+<td><strong>Cotabato</strong></td>
+</tr>
+<tr>
+<td><strong>Igorot</strong></td>
+<td><strong>Cordillera Administrative Region (CAR)</strong></td>
+</tr>
+<tr>
+<td><strong>Lumad</strong></td>
+<td><strong>Mindanao</strong></td>
+</tr>
+<tr>
+<td><strong>Bajau</strong></td>
+<td><strong>Sulu, Tawi-Tawi, Zamboanga</strong></td>
+</tr>
+</tbody></table>
+<hr>
+<h2>UNIT 1 — THE KATIPUNAN</h2>
+<p><img src="../images/ge9-finals/katipunan-triumvirate.svg" alt="The Katipunan triumvirate (Bonifacio, Diwa, Plata) and the triangle method of recruiting"></p>
+<h3>1.1 🎯 KKK: Who founded it?</h3>
+<p><strong>What it is:</strong> a <strong>secret revolutionary society</strong> that wanted to free the Philippines from Spain <strong>by armed revolution</strong>.</p>
+<ul>
+<li><strong>Full name:</strong> <em>Kataastaasang Kagalanggalangang Katipunan ng mga Anak ng Bayan</em> (Highest and Most Respectable Society of the Sons of the People).</li>
+<li><strong>🎯 Founder:</strong> <strong>Andrés Bonifacio</strong>, the <strong>Supremo</strong>.</li>
+<li><strong>When / where:</strong> <strong>July 7, 1892</strong>, in <strong>Tondo, Manila</strong>. This was the <strong>same day Rizal was exiled to Dapitan</strong> (news of the exile pushed them to act).</li>
+<li><strong>Co-founders:</strong> <strong>Deodato Arellano</strong> (the <strong>1st president</strong>), Ladislao Diwa, Teodoro Plata, Valentín Díaz, José Dizon.</li>
+<li><strong>Newspaper:</strong> <em><strong>Kalayaan</strong></em> (1896).</li>
+<li><strong>Why it matters:</strong> the Katipunan <strong>started the 1896 Revolution</strong>, the first revolution in Asia against a Western colonizer. <strong>(added)</strong></li>
+</ul>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> Katipunan = a <strong>secret club</strong> of ordinary Filipinos. <strong>Boss = Bonifacio. Dream = freedom from Spain, by fighting.</strong><br>⚠️ The <strong>founder / Supremo</strong> is <strong>Bonifacio</strong>, but the <strong>first president</strong> of the Supreme Council was <strong>Deodato Arellano</strong>. Read the question carefully.</p>
+</blockquote>
+<h3>1.2 🎯 The Triumvirate of the Katipunan</h3>
+<p><strong>What it is:</strong> &quot;Tri&quot; = three. The <strong>Triumvirate</strong> = the <strong>3 leaders</strong> at the start of the Katipunan.</p>
+<ul>
+<li><strong>🎯 Bonifacio · Diwa · Plata</strong> (Andrés Bonifacio, Ladislao Diwa, Teodoro Plata).</li>
+<li><strong>Triangle method</strong> (to keep it secret): each member recruits <strong>only 2 new people</strong>, and the <strong>2 recruits do not know each other</strong>. Bonifacio, Diwa, and Plata were the <strong>first triangle</strong>. <strong>(added)</strong></li>
+<li>Later the triangle method became too slow, so they switched to recruiting through <strong>initiation rites</strong>. <strong>(added)</strong></li>
+</ul>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> <strong>B-D-P = &quot;Big Dreams, Plenty of Plans.&quot;</strong> <strong>B</strong>onifacio, <strong>D</strong>iwa, <strong>P</strong>lata.<br>📝 Note: other sources describe these 3 as the Katipunan&#39;s <strong>first triangle</strong> (the 3 founders&#39; own cell). Same 3 names, so the answer does not change.</p>
+</blockquote>
+<h3>1.3 🎯 Pío Valenzuela</h3>
+<p><strong>What it is:</strong> the <strong>doctor</strong> of the Katipunan who <strong>asked Rizal for advice</strong>.</p>
+<ul>
+<li>A <strong>doctor</strong> from <strong>Polo, Bulacan</strong> (now <strong>Valenzuela City</strong>, named after him).</li>
+<li>Helped with the Katipunan newspaper <em><strong>Kalayaan</strong></em>.</li>
+<li><strong>🎯 June 1896:</strong> went <strong>secretly to Dapitan</strong> to ask <strong>Rizal</strong> if the revolt should start. Rizal said <strong>&quot;not yet&quot;</strong>: they had <strong>few weapons</strong> and were <strong>not ready</strong>.</li>
+<li>Was present at the <strong>Cry of Pugad Lawin</strong> (Aug 1896).</li>
+</ul>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> <strong>Valenzuela = the doctor who visited Rizal in Dapitan.</strong> (Doctor visits doctor: Rizal was also a doctor.)</p>
+</blockquote>
+<h3>1.4 🎯 Battle of Pinaglabanan</h3>
+<p><strong>What it is:</strong> the <strong>first major battle</strong> of the 1896 Revolution.</p>
+<ul>
+<li><strong>When / where:</strong> <strong>August 30, 1896</strong>, in <strong>San Juan del Monte</strong> (now <strong>San Juan City</strong>).</li>
+<li>The name means <strong>&quot;place of the fight.&quot;</strong></li>
+<li><strong>Led by Bonifacio.</strong> Target: <strong>El Deposito</strong>, the Spanish <strong>water reservoir and gunpowder store</strong>.</li>
+<li>Katipuneros had <strong>bolos and few guns</strong>, so Spanish reinforcements <strong>won</strong>.</li>
+<li><strong>Same day:</strong> Gov.-Gen. <strong>Ramón Blanco</strong> put <strong>8 provinces</strong> under <strong>martial law</strong>. These became the <strong>8 rays of the sun</strong> on our flag (Manila, Bulacan, Pampanga, Nueva Ecija, Tarlac, Laguna, Batangas, Cavite <strong>(added)</strong>).</li>
+</ul>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> <strong>Pinaglabanan = &quot;Pina-fight-an&quot;:</strong> the <strong>first big fight, Aug 30.</strong></p>
+</blockquote>
+<h3>1.5 Timeline: The Road to War</h3>
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Event</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>July 7, 1892</strong></td>
+<td>Katipunan <strong>founded</strong> in Tondo (Rizal exiled to Dapitan)</td>
+</tr>
+<tr>
+<td><strong>June 1896</strong></td>
+<td><strong>Pío Valenzuela</strong> asks Rizal in Dapitan → &quot;not yet&quot;</td>
+</tr>
+<tr>
+<td><strong>Aug 19, 1896</strong></td>
+<td>The Katipunan is <strong>discovered</strong> by the Spanish</td>
+</tr>
+<tr>
+<td><strong>Aug 23, 1896</strong></td>
+<td><strong>Cry of Pugad Lawin</strong>: Katipuneros <strong>tear their cedulas</strong> (tax certificates)</td>
+</tr>
+<tr>
+<td><strong>Aug 30, 1896</strong></td>
+<td><strong>Battle of Pinaglabanan</strong>; 8 provinces under martial law</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>📝 Note: some older books put the &quot;Cry&quot; on <strong>Aug 26</strong> at <strong>Balintawak</strong>. The teacher&#39;s reviewer (and the official NHCP date) uses <strong>Aug 23, Pugad Lawin</strong>. Use <strong>Aug 23</strong>.</p>
+</blockquote>
+<hr>
+<h2>UNIT 2 — THE AMERICAN PERIOD</h2>
+<h3>2.1 Quick Background</h3>
+<ul>
+<li>Spain <strong>&quot;sold&quot;</strong> the Philippines to the USA for <strong>$20 million</strong> in the <strong>Treaty of Paris, Dec 10, 1898</strong>.</li>
+<li>Filipinos fought back: the <strong>Philippine-American War (1899–1902)</strong>.</li>
+<li><strong>American rule: 1898 to 1946.</strong> One colonizer left, a new one came.</li>
+</ul>
+<h3>2.2 🎯 Thomasites</h3>
+<p><strong>What it is:</strong> <strong>American teachers</strong> who came to teach in the new <strong>public schools</strong>.</p>
+<ul>
+<li>Arrived in Manila on the ship <strong>USS Thomas</strong> in <strong>August 1901</strong>. That is why they are called <strong>&quot;Thomas-ites.&quot;</strong></li>
+<li>About <strong>500+ teachers</strong> came.</li>
+<li><strong>Job:</strong> open <strong>public schools</strong>, teach <strong>in English</strong>, and <strong>train Filipino teachers</strong>.</li>
+<li>Backed by the <strong>Education Act of 1901 (Act No. 74)</strong>, which created the <strong>public school system</strong>.</li>
+<li><strong>Effect:</strong> more Filipinos could <strong>read and write</strong>, and <strong>English spread</strong>. But it also brought <strong>Americanization</strong> (American ways, American books, a colonial mindset).</li>
+</ul>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> <strong>Thomasites = teachers on a ship named Thomas who taught English.</strong></p>
+</blockquote>
+<h3>2.3 🎯 Neocolonialism</h3>
+<p><strong>What it is:</strong> <strong>&quot;Neo&quot; = new.</strong> A strong country <strong>still controls</strong> a weaker one <strong>indirectly</strong>, even after giving it independence.</p>
+<ul>
+<li>Control through <strong>money (economy), politics, military, and culture</strong>.</li>
+<li><strong>Examples in the Philippines:</strong></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Example</th>
+<th>What it did</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Bell Trade Act (1946)</strong></td>
+<td><strong>Free trade</strong> with the US + <strong>parity rights</strong>: Americans could use our <strong>natural resources</strong> just like Filipinos</td>
+</tr>
+<tr>
+<td><strong>Military Bases Agreement (1947)</strong></td>
+<td><strong>US military bases</strong> stayed (e.g. Clark, Subic <strong>(added)</strong>)</td>
+</tr>
+<tr>
+<td><strong>Laurel-Langley Agreement (1955)</strong></td>
+<td>A <strong>revised</strong> trade deal (replaced the Bell Trade Act)</td>
+</tr>
+<tr>
+<td><strong>Culture</strong></td>
+<td>American <strong>movies, songs, and English</strong> in daily life</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> Neocolonialism = <strong>&quot;colony in disguise&quot;:</strong> no flag, but still the boss.</p>
+</blockquote>
+<h3>2.4 🎯 Tydings-McDuffie Act (1934)</h3>
+<p><strong>What it is:</strong> the US law that <strong>promised Philippine independence</strong> after 10 years.</p>
+<ul>
+<li>Also called the <strong>Philippine Independence Act</strong>.</li>
+<li>Signed by US President <strong>Franklin D. Roosevelt</strong>, <strong>March 24, 1934</strong>.</li>
+<li>Named after <strong>Sen. Millard Tydings</strong> and <strong>Rep. John McDuffie</strong>.</li>
+<li><strong>The promise:</strong> a <strong>10-year Commonwealth</strong> (a &quot;practice government&quot;), then <strong>independence on July 4, 1946</strong>.</li>
+<li>Filipinos would write <strong>their own constitution (the 1935 Constitution)</strong> and <strong>elect a president</strong>.</li>
+<li>The USA <strong>still controlled foreign affairs</strong> and <strong>kept military bases</strong>.</li>
+</ul>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> <strong>T-M = &quot;Ten More&quot;</strong> years until independence.</p>
+</blockquote>
+<h3>2.5 🎯 Manuel L. Quezon</h3>
+<p><strong>What it is:</strong> the <strong>first President of the Commonwealth</strong>.</p>
+<ul>
+<li><strong>Inaugurated Nov 15, 1935.</strong></li>
+<li><strong>&quot;Father of the National Language&quot;:</strong> pushed for a national language <strong>based on Tagalog</strong> (1937).</li>
+<li>Started a <strong>Social Justice</strong> program and supported <strong>women&#39;s suffrage</strong> (the right of women to vote, 1937).</li>
+<li>During <strong>WWII</strong> he led the <strong>government in exile in the USA</strong> (he died there in 1944 <strong>(added)</strong>).</li>
+</ul>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> <strong>Q = &quot;Quezon, first Commonwealth president, Quality language (Tagalog-based).&quot;</strong></p>
+</blockquote>
+<h3>2.6 🎯 Douglas MacArthur</h3>
+<p><strong>What it is:</strong> the <strong>American general</strong> most tied to the Philippines in WWII.</p>
+<ul>
+<li><strong>Military adviser</strong> of the Commonwealth and <strong>Field Marshal of the Philippine Army</strong> (1936).</li>
+<li>Famous line: <strong>&quot;I shall return.&quot;</strong> (March 1942, when he left for <strong>Australia</strong>).</li>
+<li>He <strong>kept his promise:</strong> landed at <strong>Palo, Leyte</strong>, on <strong>Oct 20, 1944</strong> (&quot;I have returned&quot;).</li>
+</ul>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> <strong>MacArthur = &quot;I shall return&quot; → Leyte, 1944.</strong><br>📝 Note: he left Corregidor on <strong>March 11, 1942</strong> and said the famous line on arriving in Australia (March 20, 1942). The teacher&#39;s &quot;March 1942&quot; covers both. <strong>(added)</strong></p>
+</blockquote>
+<h3>2.7 Timeline: American Period</h3>
+<table>
+<thead>
+<tr>
+<th>Year</th>
+<th>Event</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>1898</strong></td>
+<td><strong>Treaty of Paris</strong> (Dec 10): Spain gives the PH to the USA for $20M</td>
+</tr>
+<tr>
+<td><strong>1899–1902</strong></td>
+<td><strong>Philippine-American War</strong></td>
+</tr>
+<tr>
+<td><strong>1901</strong></td>
+<td><strong>Thomasites</strong> arrive; <strong>Act No. 74</strong> creates public schools</td>
+</tr>
+<tr>
+<td><strong>1934</strong></td>
+<td><strong>Tydings-McDuffie Act</strong></td>
+</tr>
+<tr>
+<td><strong>1935</strong></td>
+<td><strong>Commonwealth</strong> begins; <strong>Quezon</strong> is president (Nov 15)</td>
+</tr>
+<tr>
+<td><strong>1936</strong></td>
+<td><strong>MacArthur</strong> becomes Field Marshal</td>
+</tr>
+<tr>
+<td><strong>1946</strong></td>
+<td><strong>Independence</strong> (July 4); <strong>Bell Trade Act</strong></td>
+</tr>
+<tr>
+<td><strong>1947</strong></td>
+<td><strong>Military Bases Agreement</strong></td>
+</tr>
+</tbody></table>
+<hr>
+<h2>UNIT 3 — THE JAPANESE OCCUPATION</h2>
+<h3>3.1 How It Started (1941–1942)</h3>
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Event</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Dec 8, 1941</strong></td>
+<td>Japan <strong>attacks</strong> the Philippines, just <strong>hours after Pearl Harbor</strong></td>
+</tr>
+<tr>
+<td><strong>Dec 26, 1941</strong></td>
+<td>Manila declared an <strong>open city</strong> (no fighting, to save it)</td>
+</tr>
+<tr>
+<td><strong>Jan 2, 1942</strong></td>
+<td>Japanese soldiers <strong>enter Manila</strong></td>
+</tr>
+<tr>
+<td><strong>Apr 9, 1942</strong></td>
+<td><strong>Bataan falls</strong>, followed by the <strong>Death March</strong></td>
+</tr>
+<tr>
+<td><strong>May 6, 1942</strong></td>
+<td><strong>Corregidor falls</strong></td>
+</tr>
+</tbody></table>
+<h3>3.2 🎯 Greater East Asia Co-Prosperity Sphere</h3>
+<p><strong>What it is:</strong> <strong>Japan&#39;s plan for Asia</strong>, sold with the slogan <strong>&quot;Asia for Asians.&quot;</strong></p>
+<ul>
+<li><strong>The promise:</strong> free Asia from <strong>Western powers</strong> (USA, Britain, Netherlands, France) and <strong>grow rich together</strong>.</li>
+<li><strong>The reality:</strong> <strong>Japan became the boss.</strong> It took <strong>rice, oil, rubber, and metals</strong>, used <strong>forced labor</strong>, and ran <strong>propaganda</strong>.</li>
+</ul>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> &quot;<strong>Co</strong>-prosperity&quot; sounds <strong>shared</strong>, but <strong>only Japan got rich</strong>.</p>
+</blockquote>
+<h3>3.3 🎯 KALIBAPI</h3>
+<p><strong>What it is:</strong> the <strong>one and only political party</strong> Japan allowed.</p>
+<ul>
+<li><em>Kapisanan sa Paglilingkod sa Bagong Pilipinas</em> (<strong>Association for Service to the New Philippines</strong>).</li>
+<li>Created <strong>Dec 30, 1942</strong>.</li>
+<li><strong>The only legal political party.</strong> All other parties were <strong>banned</strong>.</li>
+<li><strong>Head (Director-General): Benigno Aquino Sr.</strong> (grandfather of President Noynoy Aquino <strong>(added)</strong>).</li>
+<li><strong>Purpose:</strong> get Filipinos to <strong>support Japanese rule</strong> and the <strong>Co-Prosperity Sphere</strong>.</li>
+</ul>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> <strong>KALIBAPI = &quot;KA-LI-BA-PI: the one party, pro-Japan, under Aquino Sr.&quot;</strong></p>
+</blockquote>
+<h3>3.4 🎯 José P. Laurel</h3>
+<p><strong>What it is:</strong> the <strong>President of the Second Republic</strong>, the government Japan set up.</p>
+<ul>
+<li>Inaugurated <strong>Oct 14, 1943</strong>.</li>
+<li>Called a <strong>&quot;puppet government,&quot;</strong> since <strong>Japan really controlled it</strong>.</li>
+<li>But Laurel <strong>tried to protect Filipinos</strong> from harsh Japanese rule and <strong>resisted drafting Filipinos</strong> to fight the Americans.</li>
+</ul>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> <strong>Laurel = Second Republic, 1943, &quot;puppet,&quot; but protective.</strong><br>⚠️ <strong>Quezon</strong> = Commonwealth president (in <strong>exile</strong> in the USA). <strong>Laurel</strong> = Second Republic president (in <strong>Manila</strong>, under Japan). Same time, two governments.</p>
+</blockquote>
+<h3>3.5 🎯 Battle of Leyte Gulf</h3>
+<p><strong>What it is:</strong> the <strong>largest naval battle of World War II</strong>.</p>
+<ul>
+<li><strong>Oct 23–26, 1944</strong>, in the waters <strong>near Leyte</strong>.</li>
+<li><strong>Allied forces (USA + Australia) vs. Japan&#39;s navy.</strong></li>
+<li><strong>Result:</strong> Japan&#39;s navy was <strong>crushed</strong>. The <strong>first time kamikaze</strong> (suicide plane) attacks were used.</li>
+<li><strong>Context:</strong> <strong>MacArthur</strong> landed at <strong>Palo, Leyte, on Oct 20</strong> (&quot;I have returned&quot;), three days before the sea battle.</li>
+</ul>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> <strong>Leyte Gulf = &quot;Largest&quot; sea battle. L = Leyte = Largest.</strong></p>
+</blockquote>
+<h3>3.6 🎯 Battle of Manila</h3>
+<p><strong>What it is:</strong> the month-long city fight that <strong>liberated Manila</strong> and <strong>destroyed</strong> it.</p>
+<ul>
+<li><strong>Feb 3 – Mar 3, 1945.</strong> Americans and Filipinos vs. Japanese troops in the city.</li>
+<li>Heavy fighting in <strong>Intramuros</strong> and all over Manila.</li>
+<li>About <strong>100,000 Filipino civilians</strong> died.</li>
+<li>Manila was <strong>ruined</strong>: one of the <strong>most destroyed Allied capitals after Warsaw</strong>.</li>
+<li><strong>Result:</strong> Manila was <strong>liberated</strong>.</li>
+</ul>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> <strong>Manila 1945 = &quot;free, but flattened.&quot;</strong><br>⚠️ <strong>Leyte Gulf</strong> = <strong>sea</strong> battle, <strong>Oct 1944</strong>. <strong>Battle of Manila</strong> = <strong>city</strong> battle, <strong>Feb–Mar 1945</strong>.</p>
+</blockquote>
+<h3>3.7 Timeline: Japanese Occupation</h3>
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Event</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Dec 8, 1941</strong></td>
+<td>Japan attacks</td>
+</tr>
+<tr>
+<td><strong>Jan 2, 1942</strong></td>
+<td>Japanese enter Manila</td>
+</tr>
+<tr>
+<td><strong>Apr 9 / May 6, 1942</strong></td>
+<td>Bataan falls (Death March) / Corregidor falls</td>
+</tr>
+<tr>
+<td><strong>Dec 30, 1942</strong></td>
+<td><strong>KALIBAPI</strong> created</td>
+</tr>
+<tr>
+<td><strong>Oct 14, 1943</strong></td>
+<td><strong>Laurel</strong>&#39;s Second Republic</td>
+</tr>
+<tr>
+<td><strong>Oct 20, 1944</strong></td>
+<td><strong>MacArthur</strong> lands at Palo, Leyte</td>
+</tr>
+<tr>
+<td><strong>Oct 23–26, 1944</strong></td>
+<td><strong>Battle of Leyte Gulf</strong></td>
+</tr>
+<tr>
+<td><strong>Feb 3 – Mar 3, 1945</strong></td>
+<td><strong>Battle of Manila</strong></td>
+</tr>
+</tbody></table>
+<hr>
+<h2>UNIT 4 — MARTIAL LAW &amp; THE MARCOS YEARS</h2>
+<h3>4.1 What Is Martial Law?</h3>
+<p><strong>What it is:</strong> <strong>rule by the military.</strong> Normal civil rights and courts are <strong>put on hold</strong>.</p>
+<ul>
+<li>Declared by <strong>Pres. Ferdinand Marcos</strong> through <strong>Proclamation No. 1081</strong>, signed <strong>Sept 21, 1972</strong> (announced <strong>Sept 23</strong>).</li>
+<li><strong>Reasons given:</strong> communist rebellion, Muslim separatist unrest, rising violence (like the <strong>1971 Plaza Miranda bombing</strong>).</li>
+<li><strong>What critics say:</strong> Marcos&#39;s <strong>last allowed term was ending in 1973</strong>, so he wanted to <strong>stay in power</strong>.</li>
+<li>He called his program the <strong>&quot;Bagong Lipunan&quot;</strong> (New Society).</li>
+<li><strong>Lifted Jan 17, 1981</strong>, but his <strong>one-man rule</strong> went on until <strong>EDSA People Power, Feb 1986</strong>.</li>
+</ul>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> <strong>1081 → 1972 → 1981 → 1986.</strong> &quot;Signed 21, lifted 81, ousted 86.&quot;</p>
+</blockquote>
+<h3>4.2 🎯 Consequences of Martial Law</h3>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>What happened</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Politics</strong></td>
+<td><strong>Congress closed.</strong> Courts and <strong>media controlled</strong>. <strong>Habeas corpus suspended</strong> (you could be jailed without charges). <strong>Curfew</strong></td>
+</tr>
+<tr>
+<td><strong>Human rights</strong></td>
+<td>Critics <strong>jailed</strong> (like <strong>Ninoy Aquino</strong>). <strong>Abuses, torture, killings</strong></td>
+</tr>
+<tr>
+<td><strong>Economy</strong></td>
+<td><strong>Huge foreign debt</strong> (about <strong>$2 billion → over $26 billion</strong>)</td>
+</tr>
+<tr>
+<td><strong>Corruption</strong></td>
+<td><strong>Cronies</strong> got <strong>monopolies</strong>. <strong>Ill-gotten wealth</strong> estimated at <strong>$5–10 billion</strong></td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>Numbers often cited:</strong> about <strong>3,257 killed, 35,000 tortured, 70,000 jailed</strong>.</li>
+<li><strong>Turning point:</strong> <strong>Aug 21, 1983</strong>, <strong>Ninoy Aquino</strong> was <strong>assassinated</strong> → anger grew → <strong>People Power (EDSA), Feb 1986</strong>.</li>
+</ul>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> Martial law = <strong>less freedom, more debt, more abuse, and a few rich friends of the president.</strong> (<strong>P-H-E-C</strong>: Politics, Human rights, Economy, Corruption.)<br>📝 Note: sources split these numbers. <strong>70,000 jailed and about 34,000 tortured</strong> usually come from <strong>Amnesty International</strong>; <strong>3,257 killed</strong> comes from historian <strong>Alfred McCoy</strong>. Debt figures also vary by start year. On the exam, use the <strong>teacher&#39;s numbers</strong> above.</p>
+</blockquote>
+<h3>4.3 🎯 The 2 Dates of Philippine Independence</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>🎯 <strong>June 12, 1898</strong></th>
+<th>🎯 <strong>July 4, 1946</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Freedom from</strong></td>
+<td><strong>Spain</strong></td>
+<td><strong>the USA</strong></td>
+</tr>
+<tr>
+<td><strong>Who</strong></td>
+<td><strong>Gen. Emilio Aguinaldo</strong></td>
+<td><strong>Pres. Manuel Roxas</strong> (1st president of the Third Republic <strong>(added)</strong>)</td>
+</tr>
+<tr>
+<td><strong>Where</strong></td>
+<td>Aguinaldo&#39;s house, <strong>Kawit, Cavite</strong></td>
+<td><strong>Manila</strong> (Luneta <strong>(added)</strong>)</td>
+</tr>
+<tr>
+<td><strong>What happened</strong></td>
+<td>Independence <strong>declared</strong>; our <strong>flag raised</strong> and the national anthem (<em>Marcha Nacional Filipina</em>) played for the first time <strong>(added)</strong></td>
+<td>The USA <strong>gave</strong> independence, as promised by <strong>Tydings-McDuffie</strong>; Treaty of Manila signed <strong>(added)</strong></td>
+</tr>
+<tr>
+<td><strong>Recognized?</strong></td>
+<td><strong>No</strong>: Spain and the USA did <strong>not</strong> recognize it</td>
+<td><strong>Yes</strong>: recognized internationally</td>
+</tr>
+<tr>
+<td><strong>Status today</strong></td>
+<td><strong>Our Independence Day</strong> (since <strong>1962</strong>)</td>
+<td>Our <strong>old</strong> Independence Day (now Republic Day / Philippine-American Friendship Day <strong>(added)</strong>)</td>
+</tr>
+</tbody></table>
+<ul>
+<li>In <strong>1962</strong>, <strong>Pres. Diosdado Macapagal</strong> moved Independence Day to <strong>June 12</strong>. Made law in <strong>1964 (RA 4166)</strong>.</li>
+</ul>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> <strong>98 = Spain, 46 = America.</strong> We celebrate <strong>June 12</strong> because <strong>we declared it ourselves.</strong></p>
+</blockquote>
+<h3>4.4 🎯 Cronies</h3>
+<p><strong>What it is:</strong> <strong>friends and allies of Marcos</strong> who got <strong>special favors</strong>: monopolies, loans, and government contracts.</p>
+<ul>
+<li>This is <strong>crony capitalism</strong>: you win in business because <strong>you know the president</strong>, not because you are the best.</li>
+<li><strong>Often named:</strong></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Crony</th>
+<th>Business</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Eduardo &quot;Danding&quot; Cojuangco</strong></td>
+<td><strong>Coconut</strong> (coco levy)</td>
+</tr>
+<tr>
+<td><strong>Roberto Benedicto</strong></td>
+<td><strong>Sugar</strong></td>
+</tr>
+<tr>
+<td><strong>Herminio Disini</strong></td>
+<td><strong>Bataan Nuclear Power Plant</strong> deals</td>
+</tr>
+<tr>
+<td><strong>Lucio Tan</strong></td>
+<td>(tobacco, banking <strong>(added)</strong>)</td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>Effect:</strong> unfair competition, lost public money, corruption.</li>
+</ul>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> <strong>Cronies = &quot;Close friends, Cash, Contracts.&quot;</strong> Coconut = Cojuangco, Sugar = Benedicto.</p>
+</blockquote>
+<h3>4.5 🎯 IMF &amp; World Bank</h3>
+<p><strong>What it is:</strong> the <strong>International Monetary Fund</strong> + the <strong>World Bank</strong> = <strong>big international lenders</strong> that give loans to countries.</p>
+<ul>
+<li>Marcos <strong>borrowed heavily</strong> for projects (roads, buildings, the <strong>Bataan Nuclear Power Plant</strong>).</li>
+<li>Loans came with <strong>conditions</strong>: <strong>cut spending</strong>, <strong>open the economy</strong> to foreign business.</li>
+<li><strong>Effect: a debt trap.</strong> The Bataan plant <strong>never ran</strong>, yet Filipinos <strong>paid its loan until about 2007</strong>.</li>
+</ul>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> <strong>IMF/WB = &quot;borrow now, pay for decades.&quot;</strong></p>
+</blockquote>
+<h3>4.6 Timeline: Independence to EDSA</h3>
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Event</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>July 4, 1946</strong></td>
+<td>Independence from the USA (Roxas)</td>
+</tr>
+<tr>
+<td><strong>1962</strong></td>
+<td>Macapagal moves Independence Day to <strong>June 12</strong></td>
+</tr>
+<tr>
+<td><strong>1965</strong></td>
+<td>Marcos becomes president <strong>(added)</strong></td>
+</tr>
+<tr>
+<td><strong>1971</strong></td>
+<td>Plaza Miranda bombing</td>
+</tr>
+<tr>
+<td><strong>Sept 21, 1972</strong></td>
+<td><strong>Martial Law</strong> (Proc. 1081), announced Sept 23</td>
+</tr>
+<tr>
+<td><strong>Jan 17, 1981</strong></td>
+<td>Martial Law <strong>lifted</strong> (one-man rule continues)</td>
+</tr>
+<tr>
+<td><strong>Aug 21, 1983</strong></td>
+<td><strong>Ninoy Aquino assassinated</strong></td>
+</tr>
+<tr>
+<td><strong>Feb 1986</strong></td>
+<td><strong>EDSA People Power</strong>: Marcos ousted</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>UNIT 5 — THE SOUTH CHINA SEA</h2>
+<p><img src="../images/ge9-finals/scs-map.svg" alt="South China Sea with the 5 claimant countries, the Philippine 200-nautical-mile EEZ, a schematic 9-dash line, the Kalayaan Island Group, the Spratlys and Scarborough Shoal"></p>
+<h3>5.1 What Is It and Why Fight Over It?</h3>
+<ul>
+<li>A busy sea in Southeast Asia. The part <strong>inside our EEZ</strong> is called the <strong>West Philippine Sea</strong> (named by <strong>Administrative Order No. 29, Sept 5, 2012</strong>, Pres. <strong>Aquino III</strong>).</li>
+<li><strong>Why it matters:</strong> <strong>fish</strong>, <strong>oil and gas</strong>, major <strong>shipping lanes</strong>, and a strong <strong>military position</strong>.</li>
+</ul>
+<h3>5.2 🎯 EEZ (Exclusive Economic Zone)</h3>
+<p><strong>What it is:</strong> the sea area up to <strong>200 nautical miles</strong> from a country&#39;s coast.</p>
+<ul>
+<li>Set by <strong>UNCLOS</strong> (United Nations Convention on the Law of the Sea), <strong>1982</strong>.</li>
+<li>The coastal country has the <strong>sole right</strong> to its <strong>fish, oil, and gas</strong>.</li>
+<li>Other countries&#39; ships <strong>may still pass</strong> (<strong>freedom of navigation</strong>).</li>
+</ul>
+<p><img src="../images/ge9-finals/eez-zones.svg" alt="Sea zones from the coast: territorial sea to 12 nm, contiguous zone to 24 nm, EEZ to 200 nm"></p>
+<table>
+<thead>
+<tr>
+<th>Zone</th>
+<th>Distance from coast</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Territorial sea</strong></td>
+<td><strong>0–12 nm</strong></td>
+<td>Full sovereignty, like land</td>
+</tr>
+<tr>
+<td><strong>Contiguous zone</strong></td>
+<td><strong>12–24 nm</strong></td>
+<td>Can enforce customs, immigration, police laws <strong>(added)</strong></td>
+</tr>
+<tr>
+<td><strong>EEZ</strong></td>
+<td><strong>up to 200 nm</strong></td>
+<td>Sole right to the <strong>resources</strong></td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>nm = nautical mile</strong> (about <strong>1.85 km</strong>), so 200 nm ≈ <strong>370 km</strong>.</li>
+</ul>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> <strong>12 – 24 – 200.</strong> The EEZ is the far, big zone: <strong>200!</strong></p>
+</blockquote>
+<h3>5.3 🎯 The 5 Countries in the Dispute</h3>
+<p><strong>China · Vietnam · Philippines · Malaysia · Brunei</strong></p>
+<ul>
+<li><strong>Taiwan</strong> also claims parts of it (some books count it as the <strong>6th</strong> claimant).</li>
+</ul>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> <strong>C-V-P-M-B</strong> = <strong>China</strong> + the 4 neighbors its line crowds: <strong>Vietnam, Philippines, Malaysia, Brunei.</strong><br>⚠️ <strong>Indonesia</strong> is <strong>not</strong> one of the 5 (its Natuna waters touch the 9-dash line, but it does not claim the islands). <strong>(added)</strong></p>
+</blockquote>
+<h3>5.4 🎯 9-Dash Line</h3>
+<p><strong>What it is:</strong> <strong>China&#39;s U-shaped line</strong> on its maps that says <strong>&quot;this sea is mine.&quot;</strong></p>
+<ul>
+<li>First drawn with <strong>11 dashes (1947)</strong>, later cut to <strong>9</strong>.</li>
+<li>China uses it to claim about <strong>90%</strong> of the sea because of <strong>&quot;historic rights.&quot;</strong></li>
+<li>It <strong>overlaps the EEZs</strong> of the <strong>Philippines, Vietnam, Malaysia, and Brunei</strong>.</li>
+<li>The <strong>2016 arbitration</strong> ruled it has <strong>no legal basis</strong>.</li>
+</ul>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> <strong>9-dash line = China&#39;s own line on a map. Drawn by China, rejected by law.</strong><br>📝 Note: newer Chinese maps (2013, 2023) show a <strong>10th dash</strong> east of Taiwan. Exams still say <strong>&quot;9-dash line.&quot;</strong> <strong>(added)</strong></p>
+</blockquote>
+<h3>5.5 🎯 Tomás Cloma</h3>
+<p><strong>What it is:</strong> the <strong>Filipino who first claimed the Spratly islands</strong> for the Philippines.</p>
+<ul>
+<li>A Filipino <strong>lawyer and fishing businessman</strong> (founder of the Philippine Maritime Institute <strong>(added)</strong>).</li>
+<li><strong>1956:</strong> explored islands in the South China Sea and claimed them as <strong>&quot;Freedomland&quot;</strong> (<em>Kalayaan</em>).</li>
+<li><strong>1974:</strong> handed his claim to the <strong>Philippine government</strong>.</li>
+<li><strong>1978:</strong> Pres. <strong>Marcos</strong> made it the <strong>Kalayaan Island Group (KIG)</strong> by <strong>PD 1596</strong>, part of <strong>Palawan</strong>.</li>
+</ul>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> <strong>Cloma → &quot;Freedomland&quot; (1956) → Kalayaan → PD 1596 (1978).</strong> Freedom = Kalayaan.</p>
+</blockquote>
+<h3>5.6 🎯 Permanent Court of Arbitration (PCA)</h3>
+<p><strong>What it is:</strong> a <strong>court in The Hague, Netherlands</strong>, that settles disputes <strong>between countries</strong>.</p>
+<ul>
+<li>The Philippines <strong>filed the case against China</strong> on <strong>Jan 22, 2013</strong> (under <strong>UNCLOS</strong>).</li>
+<li><strong>Ruling: July 12, 2016. The Philippines won:</strong><ul>
+<li>The <strong>9-dash line</strong> has <strong>no legal basis</strong>.</li>
+<li><strong>Mischief Reef, Second Thomas Shoal (Ayungin), and Reed Bank</strong> are <strong>inside our EEZ</strong>.</li>
+<li><strong>Scarborough Shoal</strong> = a <strong>traditional fishing ground for all</strong>.</li>
+<li>China <strong>harmed the marine environment</strong> (island-building).</li>
+</ul>
+</li>
+<li><strong>China rejected the ruling.</strong> The PCA has <strong>no police</strong> to enforce it.</li>
+</ul>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> <strong>PCA: PH wins, China ignores. 7/12/16.</strong><br>📝 Note: strictly, the case was decided by an <strong>arbitral tribunal set up under UNCLOS</strong>, and the <strong>PCA served as its registry</strong> (it hosted the case). Exams just say &quot;the PCA ruled.&quot; <strong>(added)</strong></p>
+</blockquote>
+<h3>5.7 About &quot;IPMR&quot; in the pointer list</h3>
+<p>The student&#39;s pointer list put <strong>&quot;IPMR&quot;</strong> under the South China Sea, but the teacher&#39;s reviewer explains <strong>IPMR</strong> on the <strong>Indigenous Peoples</strong> page: <strong>Indigenous Peoples Mandatory Representative</strong>. It is <strong>not</strong> a South China Sea term. → See <strong>6.4</strong>.</p>
+<ul>
+<li>If your teacher actually meant a <strong>South China Sea</strong> term, the closest look-alikes are: <strong>PCA</strong> (the court), <strong>UNCLOS</strong> (the sea law), or <strong>KIG</strong> (Kalayaan Island Group). Ask your teacher if unsure.</li>
+</ul>
+<h3>5.8 Timeline: South China Sea</h3>
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Event</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>1947</strong></td>
+<td>China&#39;s map shows an <strong>11-dash</strong> line (later <strong>9</strong>)</td>
+</tr>
+<tr>
+<td><strong>1956</strong></td>
+<td><strong>Tomás Cloma</strong> claims <strong>&quot;Freedomland&quot;</strong></td>
+</tr>
+<tr>
+<td><strong>1974</strong></td>
+<td>Cloma hands his claim to the government</td>
+</tr>
+<tr>
+<td><strong>1978</strong></td>
+<td><strong>PD 1596</strong>: <strong>Kalayaan Island Group</strong> (Palawan)</td>
+</tr>
+<tr>
+<td><strong>1982</strong></td>
+<td><strong>UNCLOS</strong> sets the <strong>200 nm EEZ</strong></td>
+</tr>
+<tr>
+<td><strong>Sept 5, 2012</strong></td>
+<td><strong>AO 29</strong> names the <strong>West Philippine Sea</strong></td>
+</tr>
+<tr>
+<td><strong>Jan 22, 2013</strong></td>
+<td>PH files the case against China</td>
+</tr>
+<tr>
+<td><strong>July 12, 2016</strong></td>
+<td><strong>Arbitration ruling: PH wins</strong>; China rejects</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>UNIT 6 — INDIGENOUS PEOPLES</h2>
+<h3>6.1 🎯 IPRA Law (RA 8371)</h3>
+<p><strong>What it is:</strong> the law that says <strong>IPs have the right to their land, their own way of life, and fair treatment.</strong></p>
+<ul>
+<li><strong>Indigenous Peoples&#39; Rights Act of 1997</strong>, <strong>Republic Act No. 8371</strong>.</li>
+<li>Signed by <strong>Pres. Fidel V. Ramos</strong>, <strong>Oct 29, 1997</strong>.</li>
+<li>Protects the rights of <strong>Indigenous Cultural Communities / Indigenous Peoples (ICCs/IPs)</strong>.</li>
+<li>Created the <strong>NCIP</strong> (<strong>National Commission on Indigenous Peoples</strong>) to carry it out.</li>
+</ul>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> <strong>IPRA = 1997, RA 8371, Ramos, NCIP.</strong></p>
+</blockquote>
+<h3>6.2 🎯 The 4 Rights under IPRA (the &quot;4 bundles of rights&quot;)</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Right</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td><strong>Ancestral Domains &amp; Lands</strong></td>
+<td>They <strong>own and manage</strong> the land of their ancestors (<strong>CADT / CALT</strong> titles)</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Self-Governance &amp; Empowerment</strong></td>
+<td>They keep their <strong>own leaders, laws, and decision-making</strong></td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Social Justice &amp; Human Rights</strong></td>
+<td><strong>Equal treatment, no discrimination</strong>, services like <strong>education and health</strong></td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Cultural Integrity</strong></td>
+<td>They keep their <strong>language, beliefs, arts, and traditions</strong></td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>CADT</strong> = Certificate of Ancestral <strong>Domain</strong> Title; <strong>CALT</strong> = Certificate of Ancestral <strong>Land</strong> Title. <strong>(added)</strong></li>
+</ul>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> <strong>LAND – SELF-RULE – JUSTICE – CULTURE.</strong></p>
+</blockquote>
+<h3>6.3 Who Are Indigenous Peoples? (from the midterm, quick recap)</h3>
+<p>Groups who <strong>kept their distinct cultures, languages, traditions, and ancestral lands</strong> from pre-colonial times to today, often <strong>outside lowland, urban society</strong>.</p>
+<h3>6.4 🎯 IPMR (Indigenous Peoples Mandatory Representative)</h3>
+<p><strong>What it is:</strong> an <strong>IP representative</strong> who has a <strong>required (mandatory) seat</strong> in local law-making councils.</p>
+<ul>
+<li>Sits in the <strong>barangay, municipal, city, and provincial</strong> councils (Sanggunian), so IPs have a <strong>voice in decisions</strong> that affect them.</li>
+<li>Comes from IPRA&#39;s right to take part in <strong>decision-making</strong> (part of <strong>Self-Governance &amp; Empowerment</strong>; IPRA <strong>Section 16 (added)</strong>).</li>
+<li>The <strong>NCIP</strong> guides how the IPMR is chosen (by the IP community&#39;s own customs <strong>(added)</strong>).</li>
+</ul>
+<blockquote>
+<p>🔑 <strong>Memory hook:</strong> <strong>IPMR = &quot;IP Must be Represented.&quot;</strong><br>⚠️ IPMR is an <strong>Indigenous Peoples</strong> term, even though the pointer list placed it under the South China Sea.</p>
+</blockquote>
+<h3>6.5 🎯 Who Lives Where?</h3>
+<p><img src="../images/ge9-finals/ip-map.svg" alt="Map of the Philippines showing where the Igorot, Aeta, Dumagat/Agta, Mangyan, Tagbanua, Ati, Lumad, T'boli/B'laan and Bajau live"></p>
+<table>
+<thead>
+<tr>
+<th>🎯 Group</th>
+<th>🎯 Where</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Mangyan</strong></td>
+<td><strong>Mindoro</strong></td>
+<td><strong>M-M:</strong> Mangyan = Mindoro. <strong>8 tribes</strong>, all in Mindoro (e.g. Iraya, Hanunuo, Buhid <strong>(added)</strong>)</td>
+</tr>
+<tr>
+<td><strong>Dumagat / Agta</strong></td>
+<td><strong>Rizal, Aurora</strong></td>
+<td><strong>Sierra Madre</strong> mountains</td>
+</tr>
+<tr>
+<td><strong>Aeta</strong></td>
+<td><strong>Tarlac, Zambales, Pampanga</strong></td>
+<td><strong>Central Luzon</strong>; around <strong>Mt. Pinatubo (added)</strong></td>
+</tr>
+<tr>
+<td><strong>Ati</strong></td>
+<td><strong>Panay Island</strong></td>
+<td><strong>Ati-Atihan</strong> festival</td>
+</tr>
+<tr>
+<td><strong>Tagbanua</strong></td>
+<td><strong>Palawan</strong></td>
+<td><strong>T-P:</strong> Tagbanua = Palawan</td>
+</tr>
+<tr>
+<td><strong>T&#39;boli &amp; B&#39;laan</strong></td>
+<td><strong>Cotabato</strong></td>
+<td><strong>T&#39;nalak</strong> woven cloth (T&#39;boli &quot;dream weavers&quot;)</td>
+</tr>
+<tr>
+<td><strong>Igorot</strong></td>
+<td><strong>Cordillera Administrative Region (CAR)</strong></td>
+<td><strong>Rice terraces</strong> (Banaue)</td>
+</tr>
+<tr>
+<td><strong>Lumad</strong></td>
+<td><strong>Mindanao</strong></td>
+<td><strong>L-M:</strong> Lumad = Mindanao</td>
+</tr>
+<tr>
+<td><strong>Bajau</strong></td>
+<td><strong>Sulu, Tawi-Tawi, Zamboanga</strong></td>
+<td><strong>Sea nomads</strong>, boat homes</td>
+</tr>
+</tbody></table>
+<p><strong>Quick tips to remember</strong></p>
+<ul>
+<li><strong>Ati + Atihan</strong> both start with <strong>&quot;Ati.&quot;</strong> The Ati of Panay are honored in the <strong>Ati-Atihan</strong> (Kalibo, Aklan <strong>(added)</strong>).</li>
+<li><strong>Bajau = boats.</strong> They live <strong>on and by the sea</strong>.</li>
+<li><strong>Igorot = &quot;I got rice terraces&quot;</strong> in the Cordillera.</li>
+<li><strong>Lumad</strong> = a <strong>group name</strong> for the <strong>non-Muslim IPs of Mindanao</strong> (<em>lumad</em> = &quot;native&quot; in Cebuano <strong>(added)</strong>).</li>
+<li><strong>Mangyan</strong> = <strong>8 tribes</strong>, all in <strong>Mindoro</strong>.</li>
+<li><strong>Rizal + Aurora</strong> = <strong>Dumagat/Agta.</strong> <strong>Tarlac + Zambales + Pampanga</strong> = <strong>Aeta.</strong></li>
+</ul>
+<blockquote>
+<p>📝 Notes (added): the <strong>T&#39;boli</strong> live mostly around <strong>Lake Sebu, South Cotabato</strong>; the <strong>B&#39;laan</strong> are also in Sarangani and Davao del Sur. &quot;<strong>Igorot</strong>&quot; is an umbrella name for Cordillera groups (Ifugao, Bontoc, Kankanaey, Ibaloi, Kalinga…); the <strong>Banaue terraces</strong> were built by the <strong>Ifugao</strong>. The <strong>Dumagat/Agta</strong> also live in other Sierra Madre provinces (e.g. Quezon). For the exam, use the <strong>teacher&#39;s places</strong> in the table.</p>
+</blockquote>
+<hr>
+<h2>⚠️ EXAM TRAPS / EASY-TO-CONFUSE</h2>
+<table>
+<thead>
+<tr>
+<th>Confusing pair</th>
+<th>How to tell them apart</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Founder vs first president of the KKK</td>
+<td><strong>Founder / Supremo = Bonifacio</strong> · <strong>1st president = Deodato Arellano</strong></td>
+</tr>
+<tr>
+<td>Triumvirate vs co-founders</td>
+<td>Triumvirate = <strong>3</strong> (Bonifacio, Diwa, Plata) · Co-founders list adds Arellano, Díaz, Dizon</td>
+</tr>
+<tr>
+<td>Pío Valenzuela vs Rizal</td>
+<td><strong>Valenzuela</strong> asked; <strong>Rizal</strong> answered &quot;not yet&quot; (in <strong>Dapitan</strong>)</td>
+</tr>
+<tr>
+<td>Pinaglabanan vs Pugad Lawin</td>
+<td><strong>Pugad Lawin (Aug 23)</strong> = tearing of cedulas · <strong>Pinaglabanan (Aug 30)</strong> = first big <strong>battle</strong></td>
+</tr>
+<tr>
+<td>8 rays of the sun</td>
+<td>The <strong>8 provinces</strong> put under martial law by <strong>Blanco</strong> in 1896, <strong>not</strong> Marcos&#39;s martial law</td>
+</tr>
+<tr>
+<td>Treaty of Paris vs Tydings-McDuffie</td>
+<td><strong>1898</strong>: Spain sells PH to USA ($20M) · <strong>1934</strong>: USA promises independence after 10 years</td>
+</tr>
+<tr>
+<td>Thomasites vs Act No. 74</td>
+<td><strong>People</strong> (teachers on USS Thomas) vs <strong>law</strong> that created public schools (both 1901)</td>
+</tr>
+<tr>
+<td>Colonialism vs neocolonialism</td>
+<td>Direct rule with a flag vs <strong>indirect</strong> control <strong>after</strong> independence (money, bases, culture)</td>
+</tr>
+<tr>
+<td>Quezon vs Laurel</td>
+<td><strong>Quezon</strong> = Commonwealth (1935), exiled in the USA · <strong>Laurel</strong> = Second Republic (1943), under Japan</td>
+</tr>
+<tr>
+<td>Leyte landing vs Leyte Gulf</td>
+<td><strong>Oct 20, 1944</strong> = MacArthur <strong>lands</strong> · <strong>Oct 23–26, 1944</strong> = the <strong>naval battle</strong></td>
+</tr>
+<tr>
+<td>Leyte Gulf vs Battle of Manila</td>
+<td><strong>Sea</strong>, Oct 1944 vs <strong>city</strong>, Feb–Mar 1945 (~100,000 civilians)</td>
+</tr>
+<tr>
+<td>KALIBAPI head</td>
+<td><strong>Benigno Aquino Sr.</strong> (not Laurel, not Ninoy)</td>
+</tr>
+<tr>
+<td>Ninoy vs Aquino Sr.</td>
+<td><strong>Aquino Sr.</strong> = KALIBAPI (1942) · <strong>Ninoy</strong> = jailed under martial law, killed <strong>1983</strong></td>
+</tr>
+<tr>
+<td>Proc. 1081 dates</td>
+<td><strong>Signed Sept 21</strong>, <strong>announced Sept 23</strong>, 1972 · <strong>lifted Jan 17, 1981</strong> · Marcos out <strong>Feb 1986</strong></td>
+</tr>
+<tr>
+<td>June 12 vs July 4</td>
+<td><strong>June 12, 1898</strong> = from <strong>Spain</strong>, Aguinaldo, Kawit · <strong>July 4, 1946</strong> = from the <strong>USA</strong>, Roxas</td>
+</tr>
+<tr>
+<td>Who moved Independence Day</td>
+<td><strong>Macapagal, 1962</strong> (law: <strong>RA 4166, 1964</strong>)</td>
+</tr>
+<tr>
+<td>Cronies vs IMF/WB</td>
+<td>Cronies = <strong>Marcos&#39;s friends</strong> · IMF/WB = <strong>foreign lenders</strong></td>
+</tr>
+<tr>
+<td>Territorial sea vs EEZ</td>
+<td><strong>12 nm</strong> (full sovereignty) vs <strong>200 nm</strong> (resource rights only; others may sail through)</td>
+</tr>
+<tr>
+<td>5 claimants</td>
+<td>China, Vietnam, PH, Malaysia, Brunei. <strong>Taiwan</strong> = the &quot;6th&quot;; <strong>Indonesia</strong> is <strong>not</strong> a claimant</td>
+</tr>
+<tr>
+<td>West Philippine Sea vs South China Sea</td>
+<td>WPS = <strong>only the part inside our EEZ</strong></td>
+</tr>
+<tr>
+<td>Cloma vs PD 1596</td>
+<td><strong>Cloma (1956)</strong> = &quot;Freedomland&quot; · <strong>Marcos, PD 1596 (1978)</strong> = Kalayaan Island Group</td>
+</tr>
+<tr>
+<td>PCA dates</td>
+<td><strong>Filed Jan 22, 2013</strong> · <strong>ruled July 12, 2016</strong></td>
+</tr>
+<tr>
+<td>Scarborough in the ruling</td>
+<td><strong>Traditional fishing ground for all</strong> (not declared inside our EEZ in the ruling)</td>
+</tr>
+<tr>
+<td>IPRA vs NCIP</td>
+<td><strong>IPRA</strong> = the <strong>law</strong> (RA 8371) · <strong>NCIP</strong> = the <strong>agency</strong></td>
+</tr>
+<tr>
+<td>IPMR</td>
+<td><strong>IP representative</strong> with a required seat in local councils, an <strong>IPRA</strong> term (not South China Sea)</td>
+</tr>
+<tr>
+<td>Aeta vs Ati</td>
+<td><strong>Aeta</strong> = Central <strong>Luzon</strong> (Tarlac, Zambales, Pampanga) · <strong>Ati</strong> = <strong>Panay</strong> (Visayas)</td>
+</tr>
+<tr>
+<td>Lumad vs T&#39;boli/B&#39;laan</td>
+<td>Lumad = the <strong>umbrella name</strong> for non-Muslim Mindanao IPs; <strong>T&#39;boli and B&#39;laan are Lumad groups</strong></td>
+</tr>
+<tr>
+<td>Igorot vs Lumad</td>
+<td><strong>Igorot</strong> = Cordillera (<strong>north</strong>) · <strong>Lumad</strong> = Mindanao (<strong>south</strong>)</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>📝 PRACTICE QUIZ</h2>
+<div class="quiz" data-quiz><script type="application/json" class="quiz-data">[{"q":"Who founded the Katipunan (KKK)?","c":"Andrés Bonifacio","w":["Emilio Aguinaldo","José Rizal","Deodato Arellano"],"e":"Bonifacio was the founder and Supremo. Arellano was only the first president of the Supreme Council."},{"q":"When and where was the Katipunan founded?","c":"July 7, 1892, in Tondo, Manila","w":["August 23, 1896, in Pugad Lawin","June 12, 1898, in Kawit, Cavite","August 30, 1896, in San Juan del Monte"],"e":"It was founded on the same day Rizal was exiled to Dapitan."},{"q":"What does KKK stand for?","c":"Kataastaasang Kagalanggalangang Katipunan ng mga Anak ng Bayan","w":["Kapisanan sa Kalayaan ng Katagalugan","Kataastaasang Kapisanan ng Kalayaan","Katipunan ng mga Kawal ng Kalayaan"],"e":"Highest and Most Respectable Society of the Sons of the People."},{"q":"Who was the FIRST president of the Katipunan's Supreme Council?","c":"Deodato Arellano","w":["Andrés Bonifacio","Ladislao Diwa","Emilio Jacinto"],"e":"Trap item: Bonifacio is the founder/Supremo, but Arellano was the 1st president."},{"q":"The Triumvirate of the Katipunan was made up of:","c":"Bonifacio, Diwa, and Plata","w":["Bonifacio, Jacinto, and Valenzuela","Rizal, del Pilar, and Lopez Jaena","Aguinaldo, Mabini, and Luna"],"e":"B-D-P = \"Big Dreams, Plenty of Plans.\""},{"q":"Under the Katipunan's triangle method, each member:","c":"Recruited only 2 new members who did not know each other","w":["Recruited 3 members who all met together","Was assigned to a triangle of 3 provinces","Reported only to Rizal"],"e":"This kept the society secret."},{"q":"What was the Katipunan's newspaper?","c":"Kalayaan","w":["La Solidaridad","Diariong Tagalog","La Independencia"],"e":"La Solidaridad was the Propaganda Movement's paper, not the Katipunan's."},{"q":"Pío Valenzuela was a:","c":"Doctor from Polo, Bulacan","w":["Lawyer from Tondo, Manila","Priest from Cavite","Teacher from Dapitan"],"e":"Polo is now Valenzuela City, named after him."},{"q":"Why did Pío Valenzuela go to Dapitan in June 1896?","c":"To ask Rizal if the revolution should start","w":["To rescue Rizal from exile","To deliver weapons to the Katipunan","To print the newspaper Kalayaan"],"e":"Rizal said \"not yet\" because they had few weapons and were not ready."},{"q":"What was Rizal's answer to Pío Valenzuela?","c":"Not yet: the Katipunan had few weapons and was not ready","w":["Start the revolution at once","Ask Spain for reforms instead, forever","Join forces with the Americans"],"e":"Rizal thought an early revolt would fail."},{"q":"The Battle of Pinaglabanan took place on:","c":"August 30, 1896, in San Juan del Monte","w":["August 23, 1896, in Pugad Lawin","February 3, 1945, in Intramuros","July 7, 1892, in Tondo"],"e":"Now San Juan City."},{"q":"What was the target of the Katipuneros at Pinaglabanan?","c":"El Deposito, the Spanish water reservoir and gunpowder store","w":["Fort Santiago","Malacañang Palace","The Manila Cathedral"],"e":"Bonifacio led the attack. The Spanish won."},{"q":"Why is the Battle of Pinaglabanan important?","c":"It was the first major battle of the 1896 Revolution","w":["It was the last battle against Spain","It ended the Philippine-American War","It was where Rizal was captured"],"e":"Pinaglabanan means \"place of the fight.\""},{"q":"The 8 rays of the sun on the Philippine flag stand for:","c":"The 8 provinces Gov.-Gen. Blanco put under martial law in 1896","w":["The 8 founders of the Katipunan","The 8 Mangyan tribes","The 8 years of Marcos's martial law"],"e":"Blanco declared it on the same day as Pinaglabanan, Aug 30, 1896."},{"q":"Arrange in order: (1) Pinaglabanan (2) Katipunan founded (3) Katipunan discovered (4) Cry of Pugad Lawin","c":"2, 3, 4, 1","w":["2, 4, 3, 1","3, 2, 1, 4","2, 1, 3, 4"],"e":"1892 founded → Aug 19 discovered → Aug 23 Pugad Lawin → Aug 30 Pinaglabanan."},{"q":"In the Treaty of Paris (Dec 10, 1898), Spain gave the Philippines to the USA for:","c":"$20 million","w":["$2 million","$200 million","Nothing; it was a gift"],"e":"Spain \"sold\" the Philippines; Filipinos fought back in the Philippine-American War (1899–1902)."},{"q":"Who were the Thomasites?","c":"American teachers who came on the USS Thomas in 1901","w":["American soldiers who fought in the Philippine-American War","Filipino scholars sent to study in the USA","Spanish friars who ran the schools"],"e":"Named after their ship, the USS Thomas."},{"q":"What was the main job of the Thomasites?","c":"Open public schools, teach in English, and train Filipino teachers","w":["Build military bases","Write the 1935 Constitution","Run the Commonwealth government"],"e":"Literacy rose and English spread, but so did Americanization."},{"q":"Which law created the Philippine public school system in 1901?","c":"Act No. 74 (Education Act of 1901)","w":["RA 8371","PD 1596","RA 4166"],"e":"RA 8371 = IPRA, PD 1596 = Kalayaan, RA 4166 = June 12 Independence Day."},{"q":"Neocolonialism means:","c":"A strong country still controls a weaker one indirectly after giving it independence","w":["A colony gets a new flag and a new name","A country conquers new colonies by war","A country gives up all foreign relations"],"e":"\"Colony in disguise\": no flag, but still the boss."},{"q":"Which is an example of neocolonialism in the Philippines?","c":"Parity rights under the Bell Trade Act (1946)","w":["The Treaty of Paris (1898)","The Cry of Pugad Lawin (1896)","The IPRA Law (1997)"],"e":"Parity rights let Americans use our natural resources like Filipinos."},{"q":"The Tydings-McDuffie Act (1934) promised:","c":"A 10-year Commonwealth, then independence on July 4, 1946","w":["Immediate independence in 1934","Independence on June 12, 1898","That the Philippines would become a US state"],"e":"T-M = \"Ten More\" years."},{"q":"Which US president signed the Tydings-McDuffie Act?","c":"Franklin D. Roosevelt","w":["Theodore Roosevelt","Harry Truman","William McKinley"],"e":"Signed March 24, 1934."},{"q":"Under the Tydings-McDuffie Act, what did the USA keep controlling?","c":"Foreign affairs and military bases","w":["Philippine schools and churches","The election of barangay captains","Nothing at all"],"e":"Filipinos wrote the 1935 Constitution and elected a president, but not everything was theirs yet."},{"q":"Who was the first President of the Commonwealth?","c":"Manuel L. Quezon","w":["Sergio Osmeña","Manuel Roxas","Emilio Aguinaldo"],"e":"Inaugurated Nov 15, 1935."},{"q":"Manuel L. Quezon is known as the:","c":"Father of the National Language","w":["Father of the Katipunan","Father of Philippine Independence Day","Father of the Second Republic"],"e":"He pushed for a national language based on Tagalog (1937)."},{"q":"Where was Quezon's government during World War II?","c":"In exile in the USA","w":["In Manila, under Japan","In Dapitan","In Kawit, Cavite"],"e":"Laurel led the Japanese-sponsored government in Manila."},{"q":"Who said \"I shall return\"?","c":"Douglas MacArthur","w":["Manuel L. Quezon","José P. Laurel","Franklin D. Roosevelt"],"e":"He said it in March 1942 after leaving for Australia."},{"q":"Where and when did MacArthur keep his promise to return?","c":"Palo, Leyte, Oct 20, 1944","w":["Manila Bay, Dec 8, 1941","Corregidor, May 6, 1942","Kawit, Cavite, June 12, 1898"],"e":"\"I have returned.\""},{"q":"Japan attacked the Philippines on:","c":"Dec 8, 1941","w":["Dec 26, 1941","Jan 2, 1942","Apr 9, 1942"],"e":"Just hours after Pearl Harbor. Dec 26 = open city; Jan 2 = Japanese enter Manila."},{"q":"The slogan of the Greater East Asia Co-Prosperity Sphere was:","c":"\"Asia for Asians\"","w":["\"I shall return\"","\"Bagong Lipunan\"","\"Freedomland\""],"e":"Bagong Lipunan was Marcos's; Freedomland was Cloma's."},{"q":"In reality, the Greater East Asia Co-Prosperity Sphere meant:","c":"Japan was the boss and took Asia's resources","w":["All Asian countries shared wealth equally","Western powers ruled Asia together with Japan","Asia became a free trade zone with the USA"],"e":"It took rice, oil, rubber, and metals, used forced labor, and ran propaganda."},{"q":"What was the KALIBAPI?","c":"The only legal political party under Japanese rule","w":["A Katipunan newspaper","A Filipino guerrilla army","A Marcos-era crony company"],"e":"All other parties were banned."},{"q":"Who headed the KALIBAPI as Director-General?","c":"Benigno Aquino Sr.","w":["José P. Laurel","Ninoy Aquino","Manuel Roxas"],"e":"Trap: Aquino Sr. (1942), not his grandson Noynoy or his son Ninoy."},{"q":"José P. Laurel was the President of the:","c":"Second Republic, set up under Japan (1943)","w":["Commonwealth (1935)","First Republic (1899)","Third Republic (1946)"],"e":"Called a \"puppet government\" because Japan really controlled it."},{"q":"The Battle of Leyte Gulf (Oct 23–26, 1944) is known as:","c":"The largest naval battle of World War II","w":["The first battle of the 1896 Revolution","The battle that destroyed Intramuros","The battle where Bataan fell"],"e":"Japan's navy was crushed."},{"q":"What new tactic was first used by Japan at the Battle of Leyte Gulf?","c":"Kamikaze (suicide plane) attacks","w":["Submarines","Atomic bombs","Paratroopers"],"e":"The first organized kamikaze attacks."},{"q":"The Battle of Manila (Feb 3 – Mar 3, 1945) resulted in:","c":"The liberation of Manila, but about 100,000 civilian deaths","w":["Japan's capture of Manila","The founding of the Second Republic","The end of martial law"],"e":"Manila was one of the most destroyed Allied capitals after Warsaw."},{"q":"Arrange in order: (1) Battle of Manila (2) Laurel's Second Republic (3) Japan attacks (4) Battle of Leyte Gulf","c":"3, 2, 4, 1","w":["3, 4, 2, 1","2, 3, 4, 1","3, 2, 1, 4"],"e":"Dec 1941 → Oct 1943 → Oct 1944 → Feb 1945."},{"q":"Martial law was declared through:","c":"Proclamation No. 1081","w":["Proclamation No. 2045","PD 1596","AO 29"],"e":"Signed Sept 21, 1972, announced Sept 23."},{"q":"When was martial law officially lifted?","c":"Jan 17, 1981","w":["Sept 21, 1972","Aug 21, 1983","Feb 25, 1986"],"e":"But Marcos's one-man rule went on until EDSA, Feb 1986."},{"q":"What did Marcos call his martial law program?","c":"Bagong Lipunan (New Society)","w":["Bagong Pilipinas","Asia for Asians","Social Justice"],"e":"Bagong Pilipinas is in the KALIBAPI name; Social Justice was Quezon's program."},{"q":"Which is a POLITICAL consequence of martial law?","c":"Congress was closed and media were controlled","w":["Foreign debt grew to over $26 billion","Cronies got monopolies","The Bataan plant never ran"],"e":"The others are economic and corruption effects."},{"q":"Suspending the writ of habeas corpus meant that:","c":"People could be jailed without charges","w":["Congress could pass laws faster","Prices of goods were controlled","Elections were held every year"],"e":"One of the political consequences of martial law."},{"q":"According to the reviewer, Philippine foreign debt under Marcos rose from about:","c":"$2 billion to over $26 billion","w":["$26 million to $2 billion","$20 million to $200 million","$5 billion to $10 billion"],"e":"$5–10 billion is the estimate of ill-gotten wealth, not the debt."},{"q":"Which event in 1983 became the turning point that led to People Power?","c":"The assassination of Ninoy Aquino","w":["The lifting of martial law","The Plaza Miranda bombing","The PCA ruling"],"e":"Aug 21, 1983. EDSA followed in Feb 1986."},{"q":"June 12, 1898, marks independence from:","c":"Spain","w":["The USA","Japan","Britain"],"e":"Declared by Aguinaldo in Kawit, Cavite."},{"q":"July 4, 1946, marks independence from:","c":"The USA","w":["Spain","Japan","China"],"e":"Under Pres. Manuel Roxas, as promised by the Tydings-McDuffie Act."},{"q":"Who declared Philippine independence on June 12, 1898, and where?","c":"Emilio Aguinaldo, in Kawit, Cavite","w":["Andrés Bonifacio, in Tondo","Manuel Roxas, in Manila","Manuel L. Quezon, in Baguio"],"e":"The flag was raised there."},{"q":"Who was president when the USA granted independence on July 4, 1946?","c":"Manuel Roxas","w":["Manuel L. Quezon","Diosdado Macapagal","Ferdinand Marcos"],"e":"Roxas was the first president of the Third Republic."},{"q":"Who moved Philippine Independence Day from July 4 to June 12?","c":"Pres. Diosdado Macapagal, in 1962","w":["Pres. Manuel Roxas, in 1946","Pres. Ferdinand Marcos, in 1972","Pres. Fidel Ramos, in 1997"],"e":"Made law in 1964 by RA 4166."},{"q":"Marcos's cronies were:","c":"Friends and allies who got monopolies, loans, and contracts","w":["Foreign lenders like the IMF","Guerrillas who fought Japan","Military officers who led EDSA"],"e":"This is crony capitalism."},{"q":"Which crony is linked to the COCONUT industry?","c":"Eduardo \"Danding\" Cojuangco","w":["Roberto Benedicto","Herminio Disini","Tomás Cloma"],"e":"Benedicto = sugar; Disini = Bataan nuclear plant deals."},{"q":"Which crony is linked to the SUGAR industry?","c":"Roberto Benedicto","w":["Danding Cojuangco","Lucio Tan","Herminio Disini"],"e":"Coconut = Cojuangco, Sugar = Benedicto."},{"q":"The IMF and the World Bank are:","c":"International lenders that give loans to countries","w":["Philippine government banks for farmers","Courts that settle sea disputes","Agencies that protect indigenous peoples"],"e":"Marcos borrowed heavily from them."},{"q":"What usually came with IMF and World Bank loans?","c":"Conditions like cutting spending and opening the economy to foreign business","w":["Free gifts with nothing to repay","Control of the Philippine military","A seat in the UN Security Council"],"e":"The result was a debt trap."},{"q":"The Bataan Nuclear Power Plant is an example of:","c":"A debt trap: it never ran, but Filipinos paid its loan until about 2007","w":["A successful IMF project that powered Luzon","A Japanese-built plant from World War II","A project that ended martial law"],"e":"IMF/WB = \"borrow now, pay for decades.\""},{"q":"What is the EEZ?","c":"The sea area up to 200 nautical miles from a country's coast","w":["The sea area up to 12 nautical miles from the coast","China's claim inside the 9-dash line","A zone where no ships may pass"],"e":"The coastal country has the sole right to its fish, oil, and gas."},{"q":"Which law or treaty set the 200-nautical-mile EEZ?","c":"UNCLOS (1982)","w":["The Treaty of Paris (1898)","The Tydings-McDuffie Act (1934)","PD 1596 (1978)"],"e":"United Nations Convention on the Law of the Sea."},{"q":"Inside a country's EEZ, other countries' ships:","c":"May still pass through (freedom of navigation)","w":["Are never allowed","May fish freely","May drill for oil"],"e":"Only the resources belong to the coastal country."},{"q":"The territorial sea extends up to:","c":"12 nautical miles","w":["24 nautical miles","200 nautical miles","350 nautical miles"],"e":"12 – 24 – 200: territorial sea, contiguous zone, EEZ."},{"q":"Which are the 5 countries in the South China Sea dispute?","c":"China, Vietnam, Philippines, Malaysia, Brunei","w":["China, Japan, Philippines, Indonesia, Brunei","China, Vietnam, Philippines, Thailand, Singapore","China, Taiwan, Philippines, Indonesia, Malaysia"],"e":"Taiwan is sometimes counted as the 6th; Indonesia is not a claimant."},{"q":"Which is NOT one of the 5 claimants in the South China Sea dispute?","c":"Indonesia","w":["Brunei","Malaysia","Vietnam"],"e":"C-V-P-M-B."},{"q":"What is the 9-dash line?","c":"China's U-shaped line claiming about 90% of the South China Sea","w":["The Philippines' EEZ boundary","The border of the Kalayaan Island Group","A UNCLOS shipping lane"],"e":"China says it is based on \"historic rights.\""},{"q":"How many dashes did China's line have when first drawn in 1947?","c":"11","w":["9","7","12"],"e":"It was later cut to 9."},{"q":"The part of the South China Sea inside the Philippine EEZ is officially called:","c":"The West Philippine Sea","w":["The Kalayaan Sea","The Sulu Sea","The Freedomland Sea"],"e":"Named by AO 29 (Sept 5, 2012) under Pres. Aquino III."},{"q":"Who was Tomás Cloma?","c":"A Filipino lawyer and fishing businessman who claimed \"Freedomland\" in 1956","w":["The Filipino judge at the Permanent Court of Arbitration","A Katipunan general at Pinaglabanan","The Chinese official who drew the 9-dash line"],"e":"Freedomland = Kalayaan."},{"q":"Which decree made Cloma's \"Freedomland\" the Kalayaan Island Group, part of Palawan?","c":"PD 1596 (1978)","w":["Proclamation 1081 (1972)","RA 8371 (1997)","AO 29 (2012)"],"e":"Signed by Pres. Marcos."},{"q":"Where is the Permanent Court of Arbitration (PCA)?","c":"The Hague, Netherlands","w":["Geneva, Switzerland","New York, USA","Manila, Philippines"],"e":"It settles disputes between countries."},{"q":"When did the arbitration rule in favor of the Philippines?","c":"July 12, 2016","w":["Jan 22, 2013","Sept 5, 2012","June 12, 1898"],"e":"Memory hook: 7/12/16. The case was filed on Jan 22, 2013."},{"q":"Which was NOT part of the 2016 arbitration ruling?","c":"Scarborough Shoal belongs only to China","w":["The 9-dash line has no legal basis","Mischief Reef and Second Thomas Shoal are inside the PH EEZ","China harmed the marine environment"],"e":"Scarborough was ruled a traditional fishing ground for all."},{"q":"How did China respond to the 2016 ruling?","c":"It rejected the ruling","w":["It accepted and left the area","It paid damages to the Philippines","It joined the Philippine claim"],"e":"The PCA has no police to enforce its rulings."},{"q":"In the reviewer, \"IPMR\" stands for:","c":"Indigenous Peoples Mandatory Representative","w":["International Permanent Maritime Ruling","Indigenous Peoples Monetary Reserve","Island Protection and Maritime Rights"],"e":"It is an IPRA term, not a South China Sea term."},{"q":"What does the IPMR do?","c":"Holds a required seat for IPs in local law-making councils","w":["Represents the Philippines at the PCA","Patrols the West Philippine Sea","Gives loans to indigenous communities"],"e":"Barangay, municipal, city, and provincial councils, so IPs have a voice."},{"q":"The IPRA Law is:","c":"RA 8371, the Indigenous Peoples' Rights Act of 1997","w":["RA 4166 of 1964","PD 1596 of 1978","Act No. 74 of 1901"],"e":"Signed by Pres. Fidel Ramos on Oct 29, 1997."},{"q":"Which agency was created by IPRA to carry it out?","c":"NCIP (National Commission on Indigenous Peoples)","w":["PCA (Permanent Court of Arbitration)","IMF (International Monetary Fund)","KALIBAPI"],"e":"IPRA = the law, NCIP = the agency."},{"q":"Which is NOT one of the 4 rights under IPRA?","c":"Right to a separate national army","w":["Right to ancestral domains and lands","Right to self-governance and empowerment","Right to cultural integrity"],"e":"The 4: Land · Self-rule · Justice · Culture."},{"q":"The right of IPs to own and manage the land of their ancestors (CADT/CALT) is the right to:","c":"Ancestral domains and lands","w":["Cultural integrity","Social justice and human rights","Self-governance and empowerment"],"e":"CADT = Certificate of Ancestral Domain Title."},{"q":"The right of IPs to keep their language, beliefs, arts, and traditions is:","c":"Cultural integrity","w":["Self-governance and empowerment","Ancestral domains and lands","Social justice and human rights"],"e":"CULTURE in LAND – SELF-RULE – JUSTICE – CULTURE."},{"q":"The right of IPs to keep their own leaders, laws, and decision-making is:","c":"Self-governance and empowerment","w":["Cultural integrity","Social justice and human rights","Ancestral domains and lands"],"e":"The IPMR comes from this decision-making right."},{"q":"The Mangyan live in:","c":"Mindoro","w":["Palawan","Panay","Sulu"],"e":"M-M: Mangyan = Mindoro (8 tribes)."},{"q":"The Dumagat/Agta live mainly in:","c":"Rizal and Aurora","w":["Tarlac and Zambales","Sulu and Tawi-Tawi","Mindoro"],"e":"The Sierra Madre mountains."},{"q":"The Aeta live in:","c":"Tarlac, Zambales, and Pampanga","w":["Rizal and Aurora","Panay Island","The Cordillera"],"e":"Central Luzon."},{"q":"The Ati live on:","c":"Panay Island","w":["Mindoro","Palawan","Sulu"],"e":"Honored in the Ati-Atihan festival."},{"q":"The Tagbanua live in:","c":"Palawan","w":["Mindoro","Cotabato","Aurora"],"e":"T-P: Tagbanua = Palawan."},{"q":"The T'boli and B'laan live in:","c":"Cotabato","w":["The Cordillera","Panay","Zambales"],"e":"Famous for the T'nalak woven cloth."},{"q":"The Igorot live in:","c":"The Cordillera Administrative Region (CAR)","w":["Mindanao","Sulu and Tawi-Tawi","Panay"],"e":"\"I got rice terraces.\""},{"q":"\"Lumad\" refers to the non-Muslim indigenous peoples of:","c":"Mindanao","w":["The Cordillera","Mindoro","Palawan"],"e":"L-M: Lumad = Mindanao."},{"q":"The Bajau, known as sea nomads, live in:","c":"Sulu, Tawi-Tawi, and Zamboanga","w":["Rizal and Aurora","Tarlac and Pampanga","Mindoro"],"e":"Bajau = boats."},{"q":"Which pair is correctly matched?","c":"Ati – Panay","w":["Aeta – Panay","Mangyan – Palawan","Tagbanua – Mindoro"],"e":"Aeta = Central Luzon; Mangyan = Mindoro; Tagbanua = Palawan."}]</script></div>
+
+  </div>
+  <div class="note-nav">
+    <a href="Y1S1-GE6-finals.html" class="note-nav-prev">← GE6</a>
+    <a href="Y1S1-PATHFIT1-midterm.html" class="note-nav-next">PATHFIT1 →</a>
+  </div>
+</article>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <p class="footer-copyright">© 2026 DtvKuro, Tarub Corp.</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/dtvkuroo/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="https://github.com/DtvKuro?tab=repositories" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        </a>
+        <a href="https://www.facebook.com/joachimjade.japos" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+</body>
+</html>

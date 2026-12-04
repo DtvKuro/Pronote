@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="747pt" height="253.440062pt" viewBox="0 0 747 253.440062" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T22:52:11.005487</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 253.440062 
+L 747 253.440062 
+L 747 0 
+L 0 0 
+z
+" style="fill: #fbfbfa"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 28.492683 148.145662 
+L 143.495122 148.145662 
+Q 150.129878 148.145662 150.129878 136.133662 
+L 150.129878 132.930463 
+Q 150.129878 120.918463 143.495122 120.918463 
+L 28.492683 120.918463 
+Q 21.857927 120.918463 21.857927 132.930463 
+L 21.857927 136.133662 
+Q 21.857927 148.145662 28.492683 148.145662 
+z
+" clip-path="url(#p7996b71504)" style="fill: #b91c1c; opacity: 0.9"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 161.187805 148.145662 
+L 320.421951 148.145662 
+Q 327.056707 148.145662 327.056707 136.133662 
+L 327.056707 132.930463 
+Q 327.056707 120.918463 320.421951 120.918463 
+L 161.187805 120.918463 
+Q 154.553049 120.918463 154.553049 132.930463 
+L 154.553049 136.133662 
+Q 154.553049 148.145662 161.187805 148.145662 
+z
+" clip-path="url(#p7996b71504)" style="fill: #1d4ed8; opacity: 0.9"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 338.114634 148.145662 
+L 541.580488 148.145662 
+Q 548.215244 148.145662 548.215244 136.133662 
+L 548.215244 132.930463 
+Q 548.215244 120.918463 541.580488 120.918463 
+L 338.114634 120.918463 
+Q 331.479878 120.918463 331.479878 132.930463 
+L 331.479878 136.133662 
+Q 331.479878 148.145662 338.114634 148.145662 
+z
+" clip-path="url(#p7996b71504)" style="fill: #a16207; opacity: 0.9"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 559.273171 148.145662 
+L 718.507317 148.145662 
+Q 725.142073 148.145662 725.142073 136.133662 
+L 725.142073 132.930463 
+Q 725.142073 120.918463 718.507317 120.918463 
+L 559.273171 120.918463 
+Q 552.638415 120.918463 552.638415 132.930463 
+L 552.638415 136.133662 
+Q 552.638415 148.145662 559.273171 148.145662 
+z
+" clip-path="url(#p7996b71504)" style="fill: #7c3aed; opacity: 0.9"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 41.762195 120.918463 
+L 41.762195 99.777343 
+" clip-path="url(#p7996b71504)" style="fill: none; stroke: #b91c1c; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 85.993902 148.145662 
+L 85.993902 169.286782 
+" clip-path="url(#p7996b71504)" style="fill: none; stroke: #b91c1c; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 130.22561 120.918463 
+L 130.22561 99.777343 
+" clip-path="url(#p7996b71504)" style="fill: none; stroke: #b91c1c; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 174.457317 148.145662 
+L 174.457317 169.286782 
+" clip-path="url(#p7996b71504)" style="fill: none; stroke: #1d4ed8; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 218.689024 120.918463 
+L 218.689024 99.777343 
+" clip-path="url(#p7996b71504)" style="fill: none; stroke: #1d4ed8; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 262.920732 148.145662 
+L 262.920732 169.286782 
+" clip-path="url(#p7996b71504)" style="fill: none; stroke: #1d4ed8; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 307.152439 120.918463 
+L 307.152439 99.777343 
+" clip-path="url(#p7996b71504)" style="fill: none; stroke: #1d4ed8; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 351.384146 148.145662 
+L 351.384146 169.286782 
+" clip-path="url(#p7996b71504)" style="fill: none; stroke: #a16207; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 395.615854 120.918463 
+L 395.615854 99.777343 
+" clip-path="url(#p7996b71504)" style="fill: none; stroke: #a16207; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 439.847561 148.145662 
+L 439.847561 169.286782 
+" clip-path="url(#p7996b71504)" style="fill: none; stroke: #a16207; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 484.079268 120.918463 
+L 484.079268 99.777343 
+" clip-path="url(#p7996b71504)" style="fill: none; stroke: #a16207; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 528.310976 148.145662 
+L 528.310976 169.286782 
+" clip-path="url(#p7996b71504)" style="fill: none; stroke: #a16207; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 572.542683 120.918463 
+L 572.542683 99.777343 
+" clip-path="url(#p7996b71504)" style="fill: none; stroke: #7c3aed; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 616.77439 148.145662 
+L 616.77439 169.286782 
+" clip-path="url(#p7996b71504)" style="fill: none; stroke: #7c3aed; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 661.006098 120.918463 
+L 661.006098 99.777343 
+" clip-path="url(#p7996b71504)" style="fill: none; stroke: #7c3aed; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 705.237805 148.145662 
+L 705.237805 169.286782 
+" clip-path="url(#p7996b71504)" style="fill: none; stroke: #7c3aed; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ffffff" x="85.993902" y="137.083625" transform="rotate(-0 85.993902 137.083625)">Katipunan &amp; Revolution</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ffffff" x="240.804878" y="137.181379" transform="rotate(-0 240.804878 137.181379)">American Period</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ffffff" x="439.847561" y="137.071125" transform="rotate(-0 439.847561 137.071125)">Japanese Occupation</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ffffff" x="638.890244" y="137.083625" transform="rotate(-0 638.890244 137.083625)">Independence &amp; Martial Law</text>
+   </g>
+   <g id="line2d_17">
+    <defs>
+     <path id="m82c79e18ac" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: #b91c1c"/>
+    </defs>
+    <g clip-path="url(#p7996b71504)">
+     <use xlink:href="#m82c79e18ac" x="41.762195" y="99.777343" style="fill: #b91c1c; stroke: #b91c1c"/>
+    </g>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b91c1c" x="41.762195" y="78.18362" transform="rotate(-0 41.762195 78.18362)">Jul 7, 1892</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(21.671804 50.765189)">Katipunan</text>
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(24.970164 60.775755)">founded</text>
+   </g>
+   <g id="line2d_18">
+    <g clip-path="url(#p7996b71504)">
+     <use xlink:href="#m82c79e18ac" x="85.993902" y="169.286782" style="fill: #b91c1c; stroke: #b91c1c"/>
+    </g>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b91c1c" x="85.993902" y="195.538709" transform="rotate(-0 85.993902 195.538709)">Aug 1896</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(58.600152 213.057139)">Pugad Lawin ·</text>
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(59.200621 223.019893)">Pinaglabanan</text>
+   </g>
+   <g id="line2d_19">
+    <g clip-path="url(#p7996b71504)">
+     <use xlink:href="#m82c79e18ac" x="130.22561" y="99.777343" style="fill: #b91c1c; stroke: #b91c1c"/>
+    </g>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b91c1c" x="130.22561" y="78.18362" transform="rotate(-0 130.22561 78.18362)">Jun 12, 1898</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(101.950141 50.589232)">Independence</text>
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(108.54475 60.599798)">from Spain</text>
+   </g>
+   <g id="line2d_20">
+    <defs>
+     <path id="m4108b89cca" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: #1d4ed8"/>
+    </defs>
+    <g clip-path="url(#p7996b71504)">
+     <use xlink:href="#m4108b89cca" x="174.457317" y="169.286782" style="fill: #1d4ed8; stroke: #1d4ed8"/>
+    </g>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1d4ed8" x="174.457317" y="195.538709" transform="rotate(-0 174.457317 195.538709)">Dec 10, 1898</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(157.303176 213.152764)">Treaty of</text>
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(165.237942 223.031143)">Paris</text>
+   </g>
+   <g id="line2d_21">
+    <g clip-path="url(#p7996b71504)">
+     <use xlink:href="#m4108b89cca" x="218.689024" y="99.777343" style="fill: #1d4ed8; stroke: #1d4ed8"/>
+    </g>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1d4ed8" x="218.689024" y="78.18362" transform="rotate(-0 218.689024 78.18362)">1901</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(196.194649 51.121146)">Thomasites</text>
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(207.671759 60.775755)">arrive</text>
+   </g>
+   <g id="line2d_22">
+    <g clip-path="url(#p7996b71504)">
+     <use xlink:href="#m4108b89cca" x="262.920732" y="169.286782" style="fill: #1d4ed8; stroke: #1d4ed8"/>
+    </g>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1d4ed8" x="262.920732" y="195.538709" transform="rotate(-0 262.920732 195.538709)">1934</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(245.988075 213.057139)">Tydings-</text>
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(237.100575 223.115518)">McDuffie Act</text>
+   </g>
+   <g id="line2d_23">
+    <g clip-path="url(#p7996b71504)">
+     <use xlink:href="#m4108b89cca" x="307.152439" y="99.777343" style="fill: #1d4ed8; stroke: #1d4ed8"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1d4ed8" x="307.152439" y="78.18362" transform="rotate(-0 307.152439 78.18362)">Nov 15, 1935</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(275.736814 51.147337)">Commonwealth</text>
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(288.926033 60.775755)">(Quezon)</text>
+   </g>
+   <g id="line2d_24">
+    <defs>
+     <path id="m6613c153c8" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: #a16207"/>
+    </defs>
+    <g clip-path="url(#p7996b71504)">
+     <use xlink:href="#m6613c153c8" x="351.384146" y="169.286782" style="fill: #a16207; stroke: #a16207"/>
+    </g>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a16207" x="351.384146" y="195.538709" transform="rotate(-0 351.384146 195.538709)">Dec 8, 1941</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(340.006881 212.946573)">Japan</text>
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(337.530474 222.861514)">attacks</text>
+   </g>
+   <g id="line2d_25">
+    <g clip-path="url(#p7996b71504)">
+     <use xlink:href="#m6613c153c8" x="395.615854" y="99.777343" style="fill: #a16207; stroke: #a16207"/>
+    </g>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a16207" x="395.615854" y="78.18362" transform="rotate(-0 395.615854 78.18362)">Dec 1942</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f2937" x="395.615854" y="61.36682" transform="rotate(-0 395.615854 61.36682)">KALIBAPI</text>
+   </g>
+   <g id="line2d_26">
+    <g clip-path="url(#p7996b71504)">
+     <use xlink:href="#m6613c153c8" x="439.847561" y="169.286782" style="fill: #a16207; stroke: #a16207"/>
+    </g>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a16207" x="439.847561" y="195.538709" transform="rotate(-0 439.847561 195.538709)">Oct 14, 1943</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(418.054202 213.057139)">Laurel: 2nd</text>
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(422.837561 222.796124)">Republic</text>
+   </g>
+   <g id="line2d_27">
+    <g clip-path="url(#p7996b71504)">
+     <use xlink:href="#m6613c153c8" x="484.079268" y="99.777343" style="fill: #a16207; stroke: #a16207"/>
+    </g>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a16207" x="484.079268" y="78.18362" transform="rotate(-0 484.079268 78.18362)">Oct 1944</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(461.97794 50.813001)">Leyte Gulf ·</text>
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(447.777628 60.775755)">MacArthur returns</text>
+   </g>
+   <g id="line2d_28">
+    <g clip-path="url(#p7996b71504)">
+     <use xlink:href="#m6613c153c8" x="528.310976" y="169.286782" style="fill: #a16207; stroke: #a16207"/>
+    </g>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a16207" x="528.310976" y="195.649275" transform="rotate(-0 528.310976 195.649275)">Feb–Mar 1945</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(511.670819 213.152764)">Battle of</text>
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(514.96496 222.891749)">Manila</text>
+   </g>
+   <g id="line2d_29">
+    <defs>
+     <path id="m78c974d2ad" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: #7c3aed"/>
+    </defs>
+    <g clip-path="url(#p7996b71504)">
+     <use xlink:href="#m78c974d2ad" x="572.542683" y="99.777343" style="fill: #7c3aed; stroke: #7c3aed"/>
+    </g>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: middle; fill: #7c3aed" x="572.542683" y="78.18362" transform="rotate(-0 572.542683 78.18362)">Jul 4, 1946</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(544.267214 50.765189)">Independence</text>
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(545.781745 60.775755)">from the USA</text>
+   </g>
+   <g id="line2d_30">
+    <g clip-path="url(#p7996b71504)">
+     <use xlink:href="#m78c974d2ad" x="616.77439" y="169.286782" style="fill: #7c3aed; stroke: #7c3aed"/>
+    </g>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: middle; fill: #7c3aed" x="616.77439" y="195.538709" transform="rotate(-0 616.77439 195.538709)">Sep 21, 1972</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(593.99314 213.057139)">Martial Law</text>
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(593.347671 222.685557)">(Proc. 1081)</text>
+   </g>
+   <g id="line2d_31">
+    <g clip-path="url(#p7996b71504)">
+     <use xlink:href="#m78c974d2ad" x="661.006098" y="99.777343" style="fill: #7c3aed; stroke: #7c3aed"/>
+    </g>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: middle; fill: #7c3aed" x="661.006098" y="78.18362" transform="rotate(-0 661.006098 78.18362)">Jan 17, 1981</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(638.224848 50.941146)">Martial Law</text>
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(650.889535 60.775755)">lifted</text>
+   </g>
+   <g id="line2d_32">
+    <g clip-path="url(#p7996b71504)">
+     <use xlink:href="#m78c974d2ad" x="705.237805" y="169.286782" style="fill: #7c3aed; stroke: #7c3aed"/>
+    </g>
+   </g>
+   <g id="text_35">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: middle; fill: #7c3aed" x="705.237805" y="195.649275" transform="rotate(-0 705.237805 195.649275)">Feb 1986</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(679.847258 213.057139)">EDSA People</text>
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #1f2937" transform="translate(693.077961 222.861514)">Power</text>
+   </g>
+   <g id="text_37">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: start; fill: #1f2937" x="10.8" y="20.424063" transform="rotate(-0 10.8 20.424063)">From the Katipunan to EDSA (1892–1986)   ·   events in order, spacing not to scale</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7996b71504">
+   <rect x="10.8" y="26.424063" width="725.4" height="216.216"/>
+  </clipPath>
+ </defs>
+</svg>
